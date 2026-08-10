@@ -1,0 +1,5 @@
+DEPLOYMENT_ENV=development
+PUBLIC_APP_URL=http://127.0.0.1:8787
+PUBLIC_MEDIA_BASE_URL=https://hk-concept-store.storekitcdn.darjs.dev/
+# Required by the shared API environment. Checkout and payment routes remain blocked for this demo.
+QPAY_BASE_URL=https://merchant-sandbox.qpay.mn

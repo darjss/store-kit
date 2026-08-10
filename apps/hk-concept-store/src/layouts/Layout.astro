@@ -1,0 +1,118 @@
+---
+import { STORE_LOCALE } from '@store-kit/config'
+import '~/styles/global.css'
+
+import { StoreChrome } from '~/components/StoreChrome'
+import { radiusValues, store, theme } from '~/lib/store'
+import { onAccentColor } from '~/lib/theme'
+
+interface Props {
+  title: string
+  description: string
+  imagePath?: string
+  cacheHeader?: 'public' | 'private' | 'none'
+  noIndex?: boolean
+}
+
+const { title, description, imagePath, cacheHeader = 'public', noIndex = false } = Astro.props
+
+if (cacheHeader === 'public') {
+  Astro.response.headers.set('Cloudflare-CDN-Cache-Control', 'max-age=3600, stale-while-revalidate=60')
+  Astro.response.headers.set('Cache-Control', 'public, max-age=0, must-revalidate')
+}
+
+const pageTitle = title === store.name ? title : `${title} · ${store.name}`
+const canonicalUrl = new URL(Astro.url.pathname, store.publicBaseUrl)
+const onAccent = onAccentColor(theme.accent, theme.ink)
+const themeStyle = `:root{--store-accent:${theme.accent};--store-ink:${theme.ink};--store-surface:${theme.surface};--store-on-accent:${onAccent};--store-radius:${radiusValues[theme.radius]}}`
+---
+
+<!doctype html>
+<html lang={STORE_LOCALE}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{pageTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalUrl} />
+  {noIndex && <meta name="robots" content="noindex, nofollow" />}
+  <meta name="theme-color" content={theme.surface} />
+  <meta property="og:title" content={pageTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:type" content="website" />
+  {imagePath && <meta property="og:image" content={new URL(imagePath, store.publicBaseUrl)} />}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <style is:inline set:html={themeStyle} />
+</head>
+<body class="font-body text-ink bg-surface min-h-screen antialiased max-md:pb-[--spacing-nav-clear]">
+  <a
+    href="#main"
+    class="bg-lime text-ink sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:left-4 focus-visible:top-4 focus-visible:z-50 focus-visible:border-2 focus-visible:border-ink focus-visible:px-4 focus-visible:py-3 focus-visible:font-extrabold"
+  >
+    Үндсэн хэсэг рүү шилжих
+  </a>
+
+  <div class="bg-ink text-white border-ink border-b-2 px-gutter py-2 text-center text-xs font-extrabold md:text-sm">
+    <span class="text-lime">●</span>
+    ШИНЭ DROP · УЛААНБААТАР
+    <span class="text-accent">●</span>
+    7–14 ХОНОГИЙН ЗАХИАЛГА
+  </div>
+
+  <header class="bg-surface border-ink sticky top-0 z-40 border-b-2">
+    <div class="mx-auto flex h-16 max-w-[90rem] items-center justify-between px-gutter md:h-19">
+      <a href="/" class="flex items-center gap-2 text-lg font-black tracking-[-0.03em] no-underline md:text-xl" aria-label={store.name}>
+        <span class="bg-lime border-ink grid size-10 place-items-center border-2">HK</span>
+        <span>CONCEPT</span>
+      </a>
+      <nav class="flex items-center gap-5 text-sm font-extrabold" aria-label="Цэс">
+        <a class="hover:bg-lime px-2 py-2 max-lg:hidden" href="/products?category=sneakers">Sneaker</a>
+        <a class="hover:bg-lime px-2 py-2 max-lg:hidden" href="/products?category=kids-sneakers">Kids</a>
+        <a class="hover:bg-lime px-2 py-2 max-lg:hidden" href="/products?category=tracksuits">Streetwear</a>
+        <StoreChrome client:load />
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <slot />
+  </main>
+
+  <footer class="bg-ink text-white border-ink mt-20 border-t-2">
+    <div class="mx-auto grid max-w-[90rem] gap-10 px-gutter py-12 md:grid-cols-[1.4fr_1fr_1fr] md:py-16">
+      <div>
+        <p class="m-0 text-2xl font-black tracking-[-0.03em]">HK CONCEPT STORE</p>
+        <p class="text-white/70 mt-3 mb-0 max-w-sm leading-relaxed">{store.footer?.tagline}</p>
+      </div>
+      <div>
+        <p class="m-0 font-extrabold">Эндээс эхлэх</p>
+        <ul class="mt-3 space-y-2 p-0 text-sm text-white/70 [list-style:none]">
+          <li><a class="hover:text-lime" href="/products">Бүх бараа</a></li>
+          <li><a class="hover:text-lime" href="/products?category=sneakers">Sneaker</a></li>
+          <li><a class="hover:text-lime" href="/checkout">Демо захиалга</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="m-0 font-extrabold">Холбоо</p>
+        <ul class="mt-3 space-y-2 p-0 text-sm text-white/70 [list-style:none]">
+          {
+            store.contact?.instagram && (
+              <li>
+                <a class="hover:text-accent" href={store.contact.instagram} rel="noopener noreferrer" target="_blank">
+                  @hkstoremongolia ↗
+                </a>
+              </li>
+            )
+          }
+          <li>Улаанбаатар хот</li>
+          <li class="text-lime">Хувийн демо · Төлбөр идэвхгүй</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-white/20 border-t px-gutter py-4 text-center text-xs text-white/55">
+      HK CONCEPT STORE · PRIVATE STOREFRONT DEMO
+    </div>
+  </footer>
+</body>
+</html>

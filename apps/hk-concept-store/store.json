@@ -1,0 +1,20 @@
+{
+  "id": "hk-concept-store",
+  "name": "HK Concept Store",
+  "publicBaseUrl": "https://hk-concept-store-demo.storekit.darjs.dev",
+  "brand": {
+    "wordmark": "HK CONCEPT"
+  },
+  "theme": {
+    "accent": "#ff4fa3",
+    "ink": "#111111",
+    "surface": "#f5f4ef",
+    "radius": "sm"
+  },
+  "contact": {
+    "instagram": "https://www.instagram.com/hkstoremongolia/"
+  },
+  "footer": {
+    "tagline": "Хотын хэмнэлд таарсан sneaker & streetwear."
+  }
+}

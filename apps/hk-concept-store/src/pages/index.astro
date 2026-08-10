@@ -1,0 +1,153 @@
+---
+import { commerce } from '@store-kit/commerce'
+import { formatMnt } from '@store-kit/storefront/format'
+
+import ProductCard from '~/components/ProductCard.astro'
+import ProductImage from '~/components/ProductImage.astro'
+import Layout from '~/layouts/Layout.astro'
+import { categoryLabel } from '~/lib/catalog-links'
+import { store } from '~/lib/store'
+import { toPublicImage } from '~/public-image'
+
+const [featuredResult, latestResult, categories] = await Promise.all([
+  commerce.catalog.listProducts({ featured: true, limit: 4, sort: 'featured' }),
+  commerce.catalog.listProducts({ limit: 8, sort: 'recent' }),
+  commerce.catalog.listCategories(),
+])
+if (featuredResult.status === 'error' || latestResult.status === 'error') {
+  throw new Error('Catalog could not be loaded.')
+}
+const featured = featuredResult.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const latest = latestResult.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const hero = featured.find(product => product.slug === 'salomon-xt-whisper') ?? featured[0]
+const highlights = featured.filter(product => product.id !== hero?.id)
+const kidsPick = latest.find(product => product.category?.slug === 'kids-sneakers')
+const priceOf = (product: (typeof featured)[number]) => product.variants[0]?.priceMnt ?? 0
+---
+
+<Layout title={store.name} description="HK Concept Store — sneaker, streetwear болон хүүхдийн гутлын сонголт.">
+  {
+    hero ? (
+      <section class="bg-pink-soft border-ink border-b-2">
+        <div class="mx-auto grid max-w-[90rem] lg:min-h-[690px] lg:grid-cols-[0.88fr_1.12fr]">
+          <div class="flex flex-col justify-between px-gutter py-10 md:py-14 lg:py-18">
+            <div>
+              <span class="bg-lime border-ink street-shadow inline-flex border-2 px-3 py-2 text-sm font-black">
+                ШИНЭ DROP / 2026
+              </span>
+              <h1 class="mt-8 mb-0 max-w-[10ch] text-[clamp(3.25rem,7vw,5.5rem)] leading-[0.92] font-black tracking-[-0.04em] text-balance">
+                Өөрийн өнгөө хотын хэмнэлээр.
+              </h1>
+              <p class="mt-7 mb-0 max-w-[40ch] text-lg leading-relaxed font-semibold md:text-xl">
+                Өдөр тутмын sneaker, тод өнгө, цэвэр street fit. Улаанбаатарт бэлэн болон 7–14 хоногийн захиалгаар.
+              </p>
+            </div>
+            <div class="mt-10 flex flex-wrap gap-3">
+              <a class="bg-ink text-white hover:bg-accent border-ink min-h-12 border-2 px-6 py-3 font-extrabold no-underline" href="/products">
+                Бүх бараа үзэх →
+              </a>
+              <a class="bg-panel hover:bg-lime border-ink min-h-12 border-2 px-6 py-3 font-extrabold no-underline" href="/products?category=sneakers">
+                Sneaker сонгох
+              </a>
+            </div>
+          </div>
+          <a href={`/products/${hero.slug}`} class="group relative block min-h-[520px] overflow-hidden border-ink no-underline lg:border-l-2">
+            {hero.images[0] && (
+              <ProductImage
+                image={hero.images[0]}
+                layout="hero"
+                class="absolute inset-0 size-full object-cover transition-transform duration-300 group-hover:scale-[1.015] motion-reduce:transition-none"
+                priority
+              />
+            )}
+            <div class="bg-lime border-ink absolute right-4 bottom-4 left-4 flex items-center justify-between gap-4 border-2 p-4 md:right-6 md:bottom-6 md:left-6">
+              <span class="min-w-0">
+                <strong class="block truncate text-base md:text-lg">{hero.name}</strong>
+                <span class="text-sm font-semibold">{hero.variants.length} өнгөний сонголт</span>
+              </span>
+              <strong class="font-number shrink-0 text-lg md:text-xl">{formatMnt(priceOf(hero))}</strong>
+            </div>
+          </a>
+        </div>
+      </section>
+    ) : (
+      <section class="bg-pink-soft border-ink border-b-2 px-gutter py-20 text-center">
+        <h1 class="m-0 text-5xl font-black tracking-[-0.04em]">HK CONCEPT</h1>
+        <p class="mt-4 mb-0 font-semibold">Шинэ бараанууд удахгүй нэмэгдэнэ.</p>
+      </section>
+    )
+  }
+
+  {
+    categories.length > 0 && (
+      <nav class="bg-lime border-ink flex gap-2 overflow-x-auto border-b-2 px-gutter py-4 [scrollbar-width:none]" aria-label="Барааны ангилал">
+        <a class="bg-ink text-white border-ink shrink-0 border-2 px-5 py-2.5 text-sm font-black no-underline" href="/products">
+          БҮГД
+        </a>
+        {categories.map(category => (
+          <a class="bg-lime hover:bg-panel border-ink shrink-0 border-2 px-5 py-2.5 text-sm font-black no-underline" href={`/products?category=${category.slug}`}>
+            {categoryLabel(category)}
+          </a>
+        ))}
+      </nav>
+    )
+  }
+
+  {
+    highlights.length > 0 && (
+      <section class="mx-auto max-w-[90rem] px-gutter pt-14 md:pt-20" aria-labelledby="picks-title">
+        <div class="flex items-end justify-between gap-5 border-ink border-b-2 pb-4">
+          <div>
+            <h2 id="picks-title" class="m-0 text-3xl font-black tracking-[-0.03em] md:text-5xl">Яг одоо онцлох</h2>
+            <p class="text-muted mt-2 mb-0 font-semibold">Өнгө, хэлбэр хоёрын хамгийн шинэ сонголт.</p>
+          </div>
+          <a class="hover:bg-lime shrink-0 px-2 py-2 text-sm font-extrabold no-underline" href="/products">Бүгд →</a>
+        </div>
+        <div class="mt-7 grid grid-cols-2 gap-x-4 gap-y-9 lg:grid-cols-3 lg:gap-x-6">
+          {highlights.map((product, index) => <ProductCard product={product} index={index} />)}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    kidsPick && (
+      <section class="bg-ink text-white border-ink mt-16 border-y-2 md:mt-24">
+        <div class="mx-auto grid max-w-[90rem] md:grid-cols-2">
+          <a href={`/products/${kidsPick.slug}`} class="group relative block min-h-[440px] overflow-hidden border-white/25 md:border-r">
+            {kidsPick.images[0] && (
+              <ProductImage image={kidsPick.images[0]} layout="hero" class="absolute inset-0 size-full object-cover transition-transform duration-300 group-hover:scale-[1.02] motion-reduce:transition-none" />
+            )}
+          </a>
+          <div class="flex items-center px-gutter py-12 md:py-16">
+            <div>
+              <span class="bg-accent text-on-accent border-white inline-flex border-2 px-3 py-2 text-sm font-black">KIDS PICK</span>
+              <h2 class="mt-6 mb-0 max-w-[11ch] text-4xl leading-none font-black tracking-[-0.035em] text-balance md:text-6xl">Жижиг размер, том өнгө.</h2>
+              <p class="mt-5 mb-0 max-w-[40ch] text-white/70">Өдөр тутам өмсөхөд эвтэйхэн хүүхдийн Samba болон New Balance сонголтууд.</p>
+              <a class="bg-lime text-ink border-lime hover:bg-white mt-8 inline-flex min-h-12 items-center border-2 px-6 font-extrabold no-underline" href="/products?category=kids-sneakers">Хүүхдийн sneaker үзэх →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    latest.length > 0 && (
+      <section class="mx-auto max-w-[90rem] px-gutter pt-14 md:pt-20" aria-labelledby="latest-title">
+        <div class="border-ink border-b-2 pb-4">
+          <h2 id="latest-title" class="m-0 text-3xl font-black tracking-[-0.03em] md:text-5xl">Сүүлд нэмэгдсэн</h2>
+        </div>
+        <div class="mt-7 grid grid-cols-2 gap-x-4 gap-y-9 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-6">
+          {latest.map((product, index) => <ProductCard product={product} index={index} />)}
+        </div>
+      </section>
+    )
+  }
+</Layout>
