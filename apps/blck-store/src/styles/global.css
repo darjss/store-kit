@@ -1,0 +1,91 @@
+@import '@store-kit/ui/styles.css';
+@import '@fontsource-variable/golos-text';
+
+@theme inline {
+  --color-accent: var(--store-accent);
+  --color-on-accent: var(--store-on-accent);
+  --color-ink: var(--store-ink);
+  --color-surface: var(--store-surface);
+  --color-panel: color-mix(in oklch, var(--store-surface) 46%, white);
+  --color-line: color-mix(in oklch, var(--store-ink) 22%, transparent);
+  --color-muted: color-mix(in oklch, var(--store-ink) 68%, var(--store-surface));
+  --color-accent-strong: color-mix(in oklch, var(--store-accent) 84%, black);
+  --color-accent-soft: color-mix(in oklch, var(--store-accent) 13%, var(--store-surface));
+
+  --radius-action: var(--store-radius);
+
+  --font-body: 'Golos Text Variable', 'Arial Narrow', Arial, sans-serif;
+
+  --spacing-gutter: clamp(1rem, 3.4vw, 3.5rem);
+  --spacing-nav-clear: calc(4.5rem + env(safe-area-inset-bottom));
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--store-surface);
+    color: var(--store-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 3px solid var(--store-accent);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--store-accent);
+    color: var(--store-on-accent);
+  }
+}
+
+@utility font-number {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+@utility wordmark {
+  font-stretch: condensed;
+  font-weight: 900;
+  letter-spacing: -0.035em;
+  line-height: 0.82;
+  text-transform: uppercase;
+}
+
+@utility cut-corner {
+  clip-path: polygon(0 0, calc(100% - 1rem) 0, 100% 1rem, 100% 100%, 0 100%);
+}
+
+@keyframes strike-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) skewY(1deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) skewY(0);
+  }
+}
+
+@utility rise-in {
+  animation: strike-in 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--reveal-index, 0) * 45ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
