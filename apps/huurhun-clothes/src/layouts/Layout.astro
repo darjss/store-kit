@@ -1,0 +1,130 @@
+---
+import { STORE_LOCALE } from '@store-kit/config'
+import '~/styles/global.css'
+
+import { StoreChrome } from '~/components/StoreChrome'
+import { radiusValues, store, theme } from '~/lib/store'
+import { onAccentColor } from '~/lib/theme'
+
+interface Props {
+  title: string
+  description: string
+  imagePath?: string
+  cacheHeader?: 'public' | 'private' | 'none'
+  noIndex?: boolean
+}
+
+const { title, description, imagePath, cacheHeader = 'public', noIndex = false } = Astro.props
+
+if (cacheHeader === 'public') {
+  Astro.response.headers.set('Cloudflare-CDN-Cache-Control', 'max-age=3600, stale-while-revalidate=60')
+  Astro.response.headers.set('Cache-Control', 'public, max-age=0, must-revalidate')
+}
+
+const canonicalUrl = new URL(Astro.url.pathname, store.publicBaseUrl)
+const onAccent = onAccentColor(theme.accent, theme.ink)
+const pageTitle = title === store.name ? title : `${title} · ${store.name}`
+const themeStyle = `:root{--store-accent:${theme.accent};--store-ink:${theme.ink};--store-surface:${theme.surface};--store-on-accent:${onAccent};--store-radius:${radiusValues[theme.radius]}}`
+---
+
+<!doctype html>
+<html lang={STORE_LOCALE}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    {noIndex && <meta name="robots" content="noindex, nofollow" />}
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    {imagePath && <meta property="og:image" content={new URL(imagePath, store.publicBaseUrl)} />}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style is:inline set:html={themeStyle} />
+  </head>
+  <body class="font-body text-ink bg-surface min-h-screen antialiased max-md:pb-[--spacing-nav-clear]">
+    <a
+      href="#main"
+      class="bg-ink text-surface sr-only focus-visible:not-sr-only focus-visible:fixed focus-visible:top-3 focus-visible:left-3 focus-visible:z-50 focus-visible:px-4 focus-visible:py-3 focus-visible:font-extrabold"
+    >
+      Үндсэн хэсэг рүү шилжих
+    </a>
+
+    <div class="bg-accent text-on-accent px-gutter py-2 text-center text-xs font-extrabold">
+      Хувийн демо · Захиалга, төлбөр идэвхгүй
+    </div>
+
+    <header class="bg-surface/95 border-ink sticky top-0 z-40 border-b-2 backdrop-blur-sm">
+      <div class="mx-auto flex min-h-16 max-w-7xl items-center justify-between gap-6 px-gutter">
+        <a
+          href="/"
+          class="flex min-h-11 items-center gap-2 text-lg leading-none font-black tracking-[-0.03em] no-underline md:text-xl"
+          aria-label={store.name}
+        >
+          <span class="bg-ink text-surface px-2.5 py-2">huurhun</span>
+          <span>clothes</span>
+        </a>
+        <nav class="flex items-center gap-5 text-sm font-bold" aria-label="Цэс">
+          <a class="hover:text-accent max-md:hidden" href="/products">Бүх бараа</a>
+          {
+            store.contact?.instagram && (
+              <a
+                class="hover:text-accent max-md:hidden"
+                href={store.contact.instagram}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Instagram
+              </a>
+            )
+          }
+          <StoreChrome client:load />
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="bg-ink text-surface mt-20">
+      <div class="mx-auto max-w-7xl px-gutter py-12 md:py-16">
+        <div class="grid gap-10 md:grid-cols-[1.5fr_1fr_1fr]">
+          <div>
+            <p class="m-0 text-3xl font-black tracking-[-0.03em]">huurhun clothes</p>
+            <p class="mt-3 max-w-sm text-sm leading-relaxed text-surface/75">
+              Хичээл, хотын өдөр тутамд тохирох пүүз, цүнх, хувцасны сонголт.
+            </p>
+          </div>
+          <div>
+            <p class="m-0 font-extrabold">Холбоо барих</p>
+            {
+              store.contact?.instagram && (
+                <a
+                  class="mt-3 inline-flex min-h-11 items-center text-surface/75 underline decoration-surface/40 underline-offset-4 hover:text-surface"
+                  href={store.contact.instagram}
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  @huurhun_clothes
+                </a>
+              )
+            }
+          </div>
+          <div>
+            <p class="m-0 font-extrabold">Демо хувилбар</p>
+            <p class="mt-3 text-sm leading-relaxed text-surface/75">
+              Каталогийг үзэж, сагс болон төлбөрийн өмнөх алхмыг туршиж болно. Бодит захиалга үүсэхгүй.
+            </p>
+          </div>
+        </div>
+        <div class="mt-12 flex flex-wrap items-end justify-between gap-4 border-t border-surface/20 pt-5 text-xs text-surface/60">
+          <span>Улаанбаатар · 2026</span>
+          <span>Private Store Kit demo</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

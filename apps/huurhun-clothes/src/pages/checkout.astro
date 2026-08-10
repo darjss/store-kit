@@ -1,0 +1,19 @@
+---
+import { CheckoutView } from '~/components/CheckoutView'
+import Layout from '~/layouts/Layout.astro'
+---
+
+<Layout title="Демо захиалга" description="Хүргэлтийн мэдээллийн хувийн демо." cacheHeader="private" noIndex>
+  <header class="navy-grid border-ink border-b-2 px-gutter py-10 text-surface md:py-14">
+    <div class="mx-auto max-w-6xl">
+      <p class="m-0 text-sm font-extrabold text-surface/65">PRIVATE DEMO</p>
+      <h1 class="mt-2 mb-0 text-4xl font-black tracking-[-0.04em] md:text-5xl">Захиалгын алхам</h1>
+      <p class="mt-3 mb-0 max-w-[60ch] text-surface/75">
+        Сагс болон хүргэлтийн дэлгэцийг үзэж болно. Бодит захиалга, төлбөр үүсэхгүй.
+      </p>
+    </div>
+  </header>
+  <div class="px-gutter pb-24">
+    <CheckoutView client:only="solid-js" />
+  </div>
+</Layout>

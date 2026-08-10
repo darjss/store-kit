@@ -1,0 +1,869 @@
+{
+  "store": {
+    "name": "huurhun clothes",
+    "instagram_url": "https://www.instagram.com/huurhun_clothes/"
+  },
+  "generatedAt": "2026-08-10T07:14:39.872Z",
+  "sourceCatalog": ".private/huurhun-clothes-priced-single-products.json",
+  "imageDirectory": ".private/catalog-images/huurhun-clothes",
+  "pricingBasis": "Public Instagram price.",
+  "categorySlugs": [
+    "backpacks",
+    "handbags",
+    "cameras",
+    "sneakers",
+    "flats",
+    "boots",
+    "tops"
+  ],
+  "totalProducts": 11,
+  "seedReadyProducts": 11,
+  "needsReviewProducts": 0,
+  "products": [
+    {
+      "slug": "bow-ballerina-flats",
+      "name": "Bow Ballerina Flats",
+      "categorySlug": "flats",
+      "sourceCodes": [
+        "DYWzeE2E4Yh"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DYWzeE2E4Yh/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "publicColors": [],
+      "notes": "The caption does not state the product name.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DYWzeE2E4Yh/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "df92db64dfe2f48fc0dfaa05b8f3fcff4a921d9ded654b254fc119e295a93dbd"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DYWzeE2E4Yh/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "efbc8d04a69bae56204c4ed22aef6808cc8a347cee5679fca1ef5c01200aa00a"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DYWzeE2E4Yh/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "7569a4824b4d00c816f70b93a98326a0db3230eb3204f73e022f1dafc59a7bd0"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 36",
+          "options": {
+            "Size": "36"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 37",
+          "options": {
+            "Size": "37"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 38",
+          "options": {
+            "Size": "38"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 39",
+          "options": {
+            "Size": "39"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "burberry-check-rain-boots",
+      "name": "Burberry-Check Rain Boots",
+      "categorySlug": "boots",
+      "sourceCodes": [
+        "DZl0wYek7f5"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DZl0wYek7f5/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "publicColors": [],
+      "notes": "The caption calls these water shoes; the public image shows boots.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DZl0wYek7f5/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 1549,
+          "sha256": "adadaa41faadf7ab15317fe2e1dfdd76a2e808a074362ec008fb382c41f4d4c6"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DZl0wYek7f5/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1000,
+          "height": 1314,
+          "sha256": "1eb04dccb229cdb393fb35cdb2d01e03dc567110d09df83c129ed1f967dc4cbf"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DZl0wYek7f5/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 1549,
+          "sha256": "ca6b16040429dbe37a6be3a26fa552218c570230b015e707dc1a736d34dcb78a"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 36",
+          "options": {
+            "Size": "36"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 37",
+          "options": {
+            "Size": "37"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 38",
+          "options": {
+            "Size": "38"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 39",
+          "options": {
+            "Size": "39"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "chanel-style-bow-ballerina-flats",
+      "name": "Chanel-Style Bow Ballerina Flats",
+      "categorySlug": "flats",
+      "sourceCodes": [
+        "DbI2a5hCCKu"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbI2a5hCCKu/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbI2a5hCCKu/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1080,
+          "height": 1350,
+          "sha256": "2ee74d14d78cbc09b2b26b2ac00cbe5c0ea5ed805b63a73bebfda50f582c1f26"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbI2a5hCCKu/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1500,
+          "sha256": "5fca803a8346fb91dbca294b9c15e7bed9e93d16f7344dce88b3218fadc8df01"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbI2a5hCCKu/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 1473,
+          "sha256": "d2995eaaec39fb4e8c9f1e87649d3c0f8cb311de4a524a19a818f27d865445fc"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "compact-digital-camera",
+      "name": "Compact Digital Camera",
+      "categorySlug": "cameras",
+      "sourceCodes": [
+        "DbNoEmMCGqT"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbNoEmMCGqT/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbNoEmMCGqT/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1595,
+          "sha256": "f2ea3a7e1166960350ccf87f00f268c67b495fca52b51917fbcc894ea2125647"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbNoEmMCGqT/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 870,
+          "sha256": "9153f6e89c69e9f577e8ac9f249eafbe2248f959ec665dc05a27d44ae9aaa640"
+        }
+      ],
+      "variants": [
+        {
+          "name": "16 GB",
+          "options": {
+            "Storage": "16 GB"
+          },
+          "priceMnt": 385000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "32 GB",
+          "options": {
+            "Storage": "32 GB"
+          },
+          "priceMnt": 450000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "64 GB",
+          "options": {
+            "Storage": "64 GB"
+          },
+          "priceMnt": 530000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "dior-style-oblique-canvas-sneakers",
+      "name": "Dior-Style Oblique Canvas Sneakers",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZhRmBwE80P"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DZhRmBwE80P/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39"
+      ],
+      "publicColors": [],
+      "notes": "The caption does not state the model; Dior branding is visible in the public product image.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DZhRmBwE80P/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1080,
+          "height": 1080,
+          "sha256": "633e9393abe91d331277447cc2008b58d49ff3427a8d1429fb6fe6960db809d5"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DZhRmBwE80P/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1080,
+          "height": 1080,
+          "sha256": "601b3bd15ff6339838bbca5eccafe7e04f862f199cae4b7e070df97464044a01"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DZhRmBwE80P/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1200,
+          "sha256": "90457a765d9cf0334406872dc0e90c3635b20c10d707270825c47db1f2d88183"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 36",
+          "options": {
+            "Size": "36"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 37",
+          "options": {
+            "Size": "37"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 38",
+          "options": {
+            "Size": "38"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 39",
+          "options": {
+            "Size": "39"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "new-balance-9060-pink-gray",
+      "name": "New Balance 9060 Pink/Gray",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DXMo9gTk8nt",
+        "DXJ-LcEE23L"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DXMo9gTk8nt/",
+        "https://www.instagram.com/p/DXJ-LcEE23L/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "publicColors": [
+        "pink",
+        "gray"
+      ],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXMo9gTk8nt/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "bd8c29897369f8f14c92b677f727353b51a7223f784b7cdd989d346c1e0c9a45"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXJ-LcEE23L/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1255,
+          "height": 1194,
+          "sha256": "a245397999693a12eaf0d0dc38116f46f872cb3b0f053c738b3859e2997a6f47"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXJ-LcEE23L/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1145,
+          "sha256": "f0e9630d3ece5de7fc333d423da69798eb32792abca77ef7cfa102c9329505c4"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXJ-LcEE23L/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1145,
+          "sha256": "63ca9e4edd0e9b3e6f9cf60195e8c2dfeb012fc3f3feabd67129f064f362c4db"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Pink/Gray",
+          "options": {
+            "Color": "Pink/Gray"
+          },
+          "priceMnt": 158000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "new-balance-backpack",
+      "name": "New Balance backpack",
+      "categorySlug": "backpacks",
+      "sourceCodes": [
+        "DYotbmfEw0l"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DYotbmfEw0l/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": "The caption states only that the pictured product is in stock and costs 79,000 MNT.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DYotbmfEw0l/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "sha256": "6e38943196c54d8b4565ed6b2511cdfbb56a2501ac405442a69396f4fb610f3b"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DYotbmfEw0l/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "sha256": "89016a8f72815a6c7857f98764034300b9892e11e6e15d1d925fc53c558fd8ba"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DYotbmfEw0l/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "sha256": "dacc973515967185c28fc93f4ccd8ab0be383677d0b35d115a53e36c82a1aa68"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 79000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "printed-backpack",
+      "name": "Printed backpack",
+      "categorySlug": "backpacks",
+      "sourceCodes": [
+        "DbTiy1fE4UK"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbTiy1fE4UK/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": "Post shows more than one printed design; no design names were stated.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbTiy1fE4UK/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "sha256": "a53e7f2c384276d86b71085be3e7aa6dca9577599338b9736670d24badc7e0f6"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbTiy1fE4UK/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "sha256": "e643ef1ac50bcc929ba11e92f12506a440deb9552db1e2d9f44636d3967ec08e"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbTiy1fE4UK/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "sha256": "99ec5d827b206621c65211cef60b2798b0f4440699ccdc329b1ba4a6de674b49"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 79000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "quilted-double-c-tote-bag",
+      "name": "Quilted Double-C Tote Bag",
+      "categorySlug": "handbags",
+      "sourceCodes": [
+        "DbI2a5hCCKu"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbI2a5hCCKu/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbI2a5hCCKu/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1080,
+          "height": 1350,
+          "sha256": "2ee74d14d78cbc09b2b26b2ac00cbe5c0ea5ed805b63a73bebfda50f582c1f26"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbI2a5hCCKu/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1500,
+          "sha256": "5fca803a8346fb91dbca294b9c15e7bed9e93d16f7344dce88b3218fadc8df01"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbI2a5hCCKu/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 1473,
+          "sha256": "d2995eaaec39fb4e8c9f1e87649d3c0f8cb311de4a524a19a818f27d865445fc"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 95000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "salomon-logo-t-shirt",
+      "name": "Salomon Logo T-Shirt",
+      "categorySlug": "tops",
+      "sourceCodes": [
+        "DY8__5_geJS"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DY8__5_geJS/"
+      ],
+      "publicSizes": [
+        "M",
+        "L",
+        "XL",
+        "2XL"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DY8__5_geJS/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "3aa489bbce831f724b7e3def8a518245232c7d4a5afad9759255102bd3690503"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DY8__5_geJS/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "1772dc7f86d22f62acd88b211851ecd5a1995c5907cba9cd816fc066e7af175b"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DY8__5_geJS/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "sha256": "1b04a49b09f9766e9e7e27fa61949424dec48d305906d6a3691207585156196f"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size M",
+          "options": {
+            "Size": "M"
+          },
+          "priceMnt": 69000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size L",
+          "options": {
+            "Size": "L"
+          },
+          "priceMnt": 69000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size XL",
+          "options": {
+            "Size": "XL"
+          },
+          "priceMnt": 69000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 2XL",
+          "options": {
+            "Size": "2XL"
+          },
+          "priceMnt": 69000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "salomon-xt-6",
+      "name": "Salomon XT-6",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DbLB0-eCLdo",
+        "DZpqsQSzkm2",
+        "DYMFwp2TyL0",
+        "DXLa1OzE68g",
+        "DXGXnz-EjxZ",
+        "DW_MrEDk3NL",
+        "DW8qoA6E0sT"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbLB0-eCLdo/",
+        "https://www.instagram.com/reel/DZpqsQSzkm2/",
+        "https://www.instagram.com/reel/DYMFwp2TyL0/",
+        "https://www.instagram.com/p/DXLa1OzE68g/",
+        "https://www.instagram.com/p/DXGXnz-EjxZ/",
+        "https://www.instagram.com/p/DW_MrEDk3NL/",
+        "https://www.instagram.com/reel/DW8qoA6E0sT/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "36-45",
+        "36-42"
+      ],
+      "publicColors": [
+        "black/silver",
+        "black/white",
+        "black/brown",
+        "white/green",
+        "light blue/silver"
+      ],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbLB0-eCLdo/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1270,
+          "height": 1595,
+          "sha256": "9cb08fd4ff8e38ba66983c015bfbe3c1d06998476d7223af74c1fd6c99c272a2"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DbLB0-eCLdo/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1650,
+          "sha256": "b12ab0233c226d2a8625d106a9b1b23b5b062a59a8a41c03c718d6dd18f689dd"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DZpqsQSzkm2/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "78c3da461343e9ee531ee2979d2885ea94cfa79280767429d9e01ac3a35e2dbd"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DYMFwp2TyL0/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "166f456888bce6fc987a9589fe1319b47a6a719b525af7ed59ef816396a35977"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXLa1OzE68g/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 675,
+          "height": 900,
+          "sha256": "6cbbd8e79df76e74b100f6309b9cf98f58200e2f5cbfe74e01138e8e7cdf379d"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXLa1OzE68g/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 828,
+          "height": 1104,
+          "sha256": "24190abd84d4bc3a8fdf76f66d4f6ffd30bda57716259227bbd1c219c3d1bf4a"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXGXnz-EjxZ/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1320,
+          "sha256": "5b0a24b057ecac74d3c399a7836c741f354197c39caaf0c0205746a1d9f538c7"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXGXnz-EjxZ/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1320,
+          "sha256": "50dc1ef895167dbffbe760fd253a0f88cf537d011987e21a4b7a958b153f2fb7"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DXGXnz-EjxZ/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1319,
+          "sha256": "4f3d8557c3a35271fea7e4fbb15d5185cdfb58e32326622cb725b93bde222ca4"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DW_MrEDk3NL/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1061,
+          "height": 1349,
+          "sha256": "a8f865ee8fe9e599ac7eb6be5cc2bde9a09473bc5429c7ce67666ebddd99bf65"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DW_MrEDk3NL/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 736,
+          "height": 935,
+          "sha256": "da93b3e593060010f3783cc40a25e74bb25d5acba32648aa9027cf315f8c273f"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DW_MrEDk3NL/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1530,
+          "sha256": "14e42d5d8e4a6e401d903ee43534163a0c9d54d2a29bbf36784fc25dcafb2136"
+        },
+        {
+          "sourcePath": ".private/catalog-images/huurhun-clothes/DW8qoA6E0sT/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "a736f5c2629895055836e2b73a21e649e2963f15b669de50841acf07984f2919"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Black/Silver",
+          "options": {
+            "Color": "Black/Silver"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Black/White",
+          "options": {
+            "Color": "Black/White"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Black/Brown",
+          "options": {
+            "Color": "Black/Brown"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "White/Green",
+          "options": {
+            "Color": "White/Green"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Light Blue/Silver",
+          "options": {
+            "Color": "Light Blue/Silver"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    }
+  ],
+  "excludedSourceItems": []
+}
