@@ -1,0 +1,102 @@
+---
+import { commerce } from '@store-kit/commerce'
+import { formatMnt } from '@store-kit/storefront/format'
+
+import { PurchasePanel } from '~/components/PurchasePanel'
+import Layout from '~/layouts/Layout.astro'
+import { toPublicImage } from '~/public-image'
+
+const result = await commerce.catalog.getProduct(Astro.params.slug ?? '')
+if (result.status === 'error') return new Response(null, { status: 404 })
+
+const product = result.value
+const purchaseProduct = { ...product, images: product.images.map(toPublicImage) }
+const prices = product.variants.map(variant => variant.priceMnt)
+const priceRange = Math.min(...prices) === Math.max(...prices)
+  ? formatMnt(Math.min(...prices))
+  : `${formatMnt(Math.min(...prices))} – ${formatMnt(Math.max(...prices))}`
+const categoryName =
+  product.category?.name === 'Sneakers'
+    ? 'Өдөр тутмын пүүз'
+    : product.category?.name === 'Running Shoes'
+      ? 'Гүйлтийн пүүз'
+      : product.category?.name ?? 'Бүх пүүз'
+const detailLabels: Record<string, string> = {
+  material: 'Материал',
+  fabric: 'Даавуу',
+  fit: 'Загвар',
+  care: 'Арчлал',
+  madeIn: 'Үйлдвэрлэсэн',
+  weightGrams: 'Жин',
+}
+const detailEntries = Object.entries(product.details ?? {}).filter(
+  ([, value]) => value !== null && value !== undefined && value !== '',
+)
+const formatDetail = (value: unknown) => {
+  if (Array.isArray(value)) return value.join(' · ')
+  if (typeof value === 'boolean') return value ? 'Тийм' : 'Үгүй'
+  return String(value)
+}
+---
+
+<Layout
+  title={product.name}
+  description={`${product.name} · ${categoryName} · Keen Store Mongolia хувийн демо каталог.`}
+  imagePath={product.images[0] ? toPublicImage(product.images[0]).url : undefined}
+>
+  <div class="mx-auto max-w-7xl px-gutter pt-6">
+    <nav class="mb-7 flex items-center gap-2 text-sm" aria-label="Зам">
+      <a class="font-bold text-muted no-underline hover:text-accent" href="/products">Бүх пүүз</a>
+      <span class="text-muted" aria-hidden="true">/</span>
+      <a
+        class="font-bold text-muted no-underline hover:text-accent"
+        href={product.category ? `/products?category=${product.category.slug}` : '/products'}
+      >
+        {categoryName}
+      </a>
+    </nav>
+
+    <PurchasePanel product={purchaseProduct} client:only="solid-js" />
+
+    <section class="mt-16 grid gap-10 border-t border-line pt-10 md:grid-cols-[minmax(0,1fr)_22rem]" aria-labelledby="details-title">
+      <div>
+        <h2 id="details-title" class="m-0 text-2xl font-extrabold tracking-[-0.02em]">Загварын мэдээлэл</h2>
+        {product.shortDescription && (
+          <p class="mt-4 max-w-[58ch] text-lg leading-relaxed font-medium text-pretty">{product.shortDescription}</p>
+        )}
+        {product.description && (
+          <p class="mt-4 max-w-[68ch] leading-relaxed text-pretty text-muted">{product.description}</p>
+        )}
+
+        <dl class="mt-7 divide-y divide-line border-y border-line">
+          <div class="grid grid-cols-[8rem_minmax(0,1fr)] gap-4 py-3 text-sm">
+            <dt class="font-bold text-muted">Ангилал</dt>
+            <dd class="m-0 font-medium">{categoryName}</dd>
+          </div>
+          <div class="grid grid-cols-[8rem_minmax(0,1fr)] gap-4 py-3 text-sm">
+            <dt class="font-bold text-muted">Сонголт</dt>
+            <dd class="font-number m-0 font-medium">{product.variants.length}</dd>
+          </div>
+          <div class="grid grid-cols-[8rem_minmax(0,1fr)] gap-4 py-3 text-sm">
+            <dt class="font-bold text-muted">Үнийн хүрээ</dt>
+            <dd class="font-number m-0 font-medium">{priceRange}</dd>
+          </div>
+          {detailEntries.map(([key, value]) => (
+            <div class="grid grid-cols-[8rem_minmax(0,1fr)] gap-4 py-3 text-sm">
+              <dt class="font-bold text-muted">{detailLabels[key] ?? key}</dt>
+              <dd class="m-0 font-medium">{formatDetail(value)}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      <aside class="h-fit border border-accent/50 bg-accent-soft p-5 md:sticky md:top-28">
+        <p class="m-0 text-sm font-bold text-accent">Хувийн демо</p>
+        <h2 class="mt-2 mb-0 text-lg font-extrabold">Төлбөр идэвхгүй</h2>
+        <p class="mt-3 mb-0 text-sm leading-relaxed text-muted">
+          Загвар, зураг, үнэ, сонголтыг танилцуулах хувилбар. Сагсанд нэмэх боломжтой ч бодит захиалга болон төлбөр үүсэхгүй.
+        </p>
+      </aside>
+    </section>
+  </div>
+</Layout>

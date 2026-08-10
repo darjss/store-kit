@@ -1,0 +1,67 @@
+---
+import type { PublicImage } from '@store-kit/contracts'
+import { formatMnt } from '@store-kit/storefront/format'
+
+import ProductImage from './ProductImage.astro'
+
+interface Props {
+  product: {
+    slug: string
+    name: string
+    shortDescription?: string | null
+    images: (PublicImage & { id: string })[]
+    variants: { priceMnt: number; stockQuantity: number; compareAtPriceMnt?: number | null }[]
+    category?: { name: string } | null
+  }
+  index?: number
+}
+
+const { product, index = 0 } = Astro.props
+const image = product.images[0]
+const price = Math.min(...product.variants.map(variant => variant.priceMnt))
+const compareAt = product.variants.find(variant => variant.compareAtPriceMnt)?.compareAtPriceMnt
+const totalStock = product.variants.reduce((sum, variant) => sum + variant.stockQuantity, 0)
+const categoryName =
+  product.category?.name === 'Sneakers'
+    ? 'Өдөр тутмын пүүз'
+    : product.category?.name === 'Running Shoes'
+      ? 'Гүйлтийн пүүз'
+      : product.category?.name
+---
+
+<a
+  href={`/products/${product.slug}`}
+  class="group rise-in grid grid-cols-[5.25rem_minmax(0,1fr)] gap-x-4 gap-y-2 py-4 no-underline transition-colors hover:bg-panel md:grid-cols-[2.5rem_7rem_minmax(0,1fr)_auto] md:items-center md:gap-5 md:px-3"
+  style={`--reveal-index:${index}`}
+>
+  <span class="font-number hidden text-sm text-muted md:block">{String(index + 1).padStart(2, '0')}</span>
+  {
+    image ? (
+      <ProductImage
+        image={image}
+        layout="row"
+        class="row-span-2 aspect-[4/5] w-full object-cover outline outline-white/10 md:row-span-1"
+      />
+    ) : (
+      <span class="row-span-2 aspect-[4/5] w-full bg-panel-strong md:row-span-1" aria-hidden="true" />
+    )
+  }
+  <span class="min-w-0 self-center">
+    {categoryName && <small class="block text-xs font-bold text-accent">{categoryName}</small>}
+    <h3 class="mt-1 mb-0 text-base leading-snug font-bold tracking-[-0.01em] wrap-break-word group-hover:text-accent md:text-lg">
+      {product.name}
+    </h3>
+    <span class="mt-1 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted">
+      <span>{product.variants.length} сонголт</span>
+      <span>{totalStock > 0 ? 'Үлдэгдэлтэй' : 'Дууссан'}</span>
+    </span>
+  </span>
+  <span class="col-start-2 flex items-baseline gap-2 self-start md:col-start-4 md:row-start-1 md:block md:self-center md:text-right">
+    <strong class="font-number text-base md:text-lg">{formatMnt(price)}</strong>
+    {
+      compareAt && compareAt > price ? (
+        <s class="font-number text-xs text-muted md:block">{formatMnt(compareAt)}</s>
+      ) : null
+    }
+  </span>
+</a>

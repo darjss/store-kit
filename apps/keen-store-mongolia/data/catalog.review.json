@@ -1,0 +1,1298 @@
+{
+  "store": {
+    "name": "Keen Store Mongolia",
+    "instagram_url": "https://www.instagram.com/keenstoremongolia/"
+  },
+  "generatedAt": "2026-08-10T07:14:40.058Z",
+  "sourceCatalog": ".private/keen-store-mongolia-catalog.json",
+  "imageDirectory": ".private/catalog-images/keen-store-mongolia",
+  "pricingBasis": "Demo-only inferred price; no public single-product price was available.",
+  "categorySlugs": [
+    "sneakers",
+    "running-shoes"
+  ],
+  "totalProducts": 15,
+  "seedReadyProducts": 15,
+  "needsReviewProducts": 0,
+  "products": [
+    {
+      "slug": "adidas-samba-atmos-tuxedo",
+      "name": "Adidas Samba Atmos Tuxedo",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZ9SRe0KNsC"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZ9SRe0KNsC/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZ9SRe0KNsC/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "efc50e1b699ef1b56126b4b749be5a2475a97db302d1eed88710776f9570abee"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "asics-gel-nyc-gray",
+      "name": "ASICS Gel-NYC Gray",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZw_NmmKeF5"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZw_NmmKeF5/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZw_NmmKeF5/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "34b264f111d909c2e3989d30e081c91065649d32ff99a0989027e6f2ccc63508"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "converse-x-noritake",
+      "name": "Converse x Noritake",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZWwJkdqdaL"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZWwJkdqdaL/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWwJkdqdaL/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "d3c73c415ce4c81d4f4a874e7850dfc535c63a6a18e65635d24270a73ff2be85"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "golden-goose-ball-star",
+      "name": "Golden Goose Ball Star",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZWte4eq7ck"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZWte4eq7ck/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWte4eq7ck/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "a538cd9e6f9ef0863d39cc4a024c589d4119c9f93540801e2dfc0acc1e393a47"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "golden-goose-super-star",
+      "name": "Golden Goose Super-Star",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZWuB2OqZV8",
+        "DZWswiDqWiY"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZWuB2OqZV8/",
+        "https://www.instagram.com/reel/DZWswiDqWiY/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWuB2OqZV8/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "f613ccdfab6f1ca73dba4d503de752d6eeebe52b4fce82a1603c802d17b5a2a3"
+        },
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWswiDqWiY/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "536c4001a64ae478c84a5560b2f13617f2ee35cc6d2c2db24b1d3fbcb31be6db"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Gold Glitter Star",
+          "options": {
+            "Colorway": "Gold Glitter Star"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "White Star",
+          "options": {
+            "Colorway": "White Star"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "keen-jasper-beige-black",
+      "name": "KEEN Jasper Beige/Black",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZWsEQ-qOFa"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZWsEQ-qOFa/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [
+        "beige/black"
+      ],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWsEQ-qOFa/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "ddfa7e13ac69275f20d79f977a0c25ebb25f3f78fd4954d5f55304dcedd0334f"
+        }
+      ],
+      "variants": [
+        {
+          "name": "beige/black / Size 40",
+          "options": {
+            "Color": "beige/black",
+            "Size": "40"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "beige/black / Size 41",
+          "options": {
+            "Color": "beige/black",
+            "Size": "41"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "beige/black / Size 42",
+          "options": {
+            "Color": "beige/black",
+            "Size": "42"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "beige/black / Size 43",
+          "options": {
+            "Color": "beige/black",
+            "Size": "43"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "beige/black / Size 44",
+          "options": {
+            "Color": "beige/black",
+            "Size": "44"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "beige/black / Size 45",
+          "options": {
+            "Color": "beige/black",
+            "Size": "45"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "new-balance-530-black-white-grey",
+      "name": "New Balance 530 Black White Grey",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZWr0fhKuEg"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZWr0fhKuEg/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWr0fhKuEg/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "4d0e36b551146617fb7ec6f1f47b17db28029f082c54a26fa3677326eb16cf7d"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 36",
+          "options": {
+            "Size": "36"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 37",
+          "options": {
+            "Size": "37"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 38",
+          "options": {
+            "Size": "38"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 39",
+          "options": {
+            "Size": "39"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "new-balance-603-black-magnet",
+      "name": "New Balance 603 Black/Magnet",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZWdqHmz4Ax"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZWdqHmz4Ax/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWdqHmz4Ax/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "401c0d6b13c20951723e0c2b40ea0292f2df39ab02a3365651b50eceea3c46e2"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-air-max-plus",
+      "name": "Nike Air Max Plus",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZw-9hOKYM1",
+        "DZWrMRWqu5T"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZw-9hOKYM1/",
+        "https://www.instagram.com/reel/DZWrMRWqu5T/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZw-9hOKYM1/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "92288a671c364a0149a892fa055150c9d48f7cd6408bb7359de5b3e9edca0135"
+        },
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWrMRWqu5T/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "3ab0835d19604e95cc11b4793e81b72d49bf8d4991c3f94421d2c947c38fec00"
+        }
+      ],
+      "variants": [
+        {
+          "name": "OG FFF Blue",
+          "options": {
+            "Colorway": "OG FFF Blue"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Black/Green",
+          "options": {
+            "Colorway": "Black/Green"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-dunk-low-brown-white",
+      "name": "Nike Dunk Low Brown/White",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZWvLGdK-UV"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZWvLGdK-UV/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "42",
+        "44"
+      ],
+      "publicColors": [
+        "brown/white"
+      ],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWvLGdK-UV/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "3e5536f9782a6931f7df8fc0441f88949153016ab274d2064a96babbdbe27344"
+        }
+      ],
+      "variants": [
+        {
+          "name": "brown/white / Size 36",
+          "options": {
+            "Color": "brown/white",
+            "Size": "36"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "brown/white / Size 37",
+          "options": {
+            "Color": "brown/white",
+            "Size": "37"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "brown/white / Size 38",
+          "options": {
+            "Color": "brown/white",
+            "Size": "38"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "brown/white / Size 39",
+          "options": {
+            "Color": "brown/white",
+            "Size": "39"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "brown/white / Size 40",
+          "options": {
+            "Color": "brown/white",
+            "Size": "40"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "brown/white / Size 42",
+          "options": {
+            "Color": "brown/white",
+            "Size": "42"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "brown/white / Size 44",
+          "options": {
+            "Color": "brown/white",
+            "Size": "44"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-p-6000",
+      "name": "Nike P-6000",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZw9R4fqodA",
+        "DZWq9PpK0Rh",
+        "DZWqrbBK_4N"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZw9R4fqodA/",
+        "https://www.instagram.com/reel/DZWq9PpK0Rh/",
+        "https://www.instagram.com/reel/DZWqrbBK_4N/"
+      ],
+      "publicSizes": [
+        "36",
+        "37.5",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZw9R4fqodA/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "0eba40104eb4b0e815549ac7dd0895c87503e23032a9ec2f17a5fcd7368afd09"
+        },
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWq9PpK0Rh/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "4b0e1b6e5e1635735bef5ee23f96cf793ba60277dc0ca540df57006d513a60ac"
+        },
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWqrbBK_4N/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "a99d14c7c3fca945f92a292de308fb9bf9edc2d92e92a77bdbd1b70631c484de"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Fauna Brown",
+          "options": {
+            "Colorway": "Fauna Brown"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Black/Brown",
+          "options": {
+            "Colorway": "Black/Brown"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Thunder Blue",
+          "options": {
+            "Colorway": "Thunder Blue"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-sb-dunk-low-tightbooth",
+      "name": "Nike SB Dunk Low Tightbooth",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZw8_q_K0yT"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZw8_q_K0yT/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZw8_q_K0yT/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "6f28ef248ad2b1c9b3b2537e28642ebd3b1ee82b76bbe7fe9c1f56121268d9fb"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-vomero-18",
+      "name": "Nike Vomero 18",
+      "categorySlug": "running-shoes",
+      "sourceCodes": [
+        "DZw-ftVK8oC"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZw-ftVK8oC/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZw-ftVK8oC/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "279911dc2d29ddea90d52acdb7ade01dd0f056632f2a64dc687e111e3ef26e56"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "onitsuka-tiger-mexico-66-white-blue",
+      "name": "Onitsuka Tiger Mexico 66 White Blue",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZWveAEqo5P"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZWveAEqo5P/"
+      ],
+      "publicSizes": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "publicColors": [],
+      "notes": "No public price was stated in the reviewed feed caption.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWveAEqo5P/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "d68add3cc4b5bc43e5526a714f6a659f8fb82ba95a3112a1fb851cba9ce6e242"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 36",
+          "options": {
+            "Size": "36"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 37",
+          "options": {
+            "Size": "37"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 38",
+          "options": {
+            "Size": "38"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 39",
+          "options": {
+            "Size": "39"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 40",
+          "options": {
+            "Size": "40"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "salomon-xt-6",
+      "name": "Salomon XT-6",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZw7QFLqQtI",
+        "DZWdPx3z3Mi"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZw7QFLqQtI/",
+        "https://www.instagram.com/reel/DZWdPx3z3Mi/"
+      ],
+      "publicSizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZw7QFLqQtI/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "5266c9c4c068033236b9ef28bba383a6c663dfefe78635c2cbd7ca848c41e7d6"
+        },
+        {
+          "sourcePath": ".private/catalog-images/keen-store-mongolia/DZWdPx3z3Mi/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "7bbc89b9f8dd27296fa2b618464a58ff1c8c23079193466296815711abbe47bf"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Goodbai White/Blue",
+          "options": {
+            "Colorway": "Goodbai White/Blue"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Gore-Tex White/Gray",
+          "options": {
+            "Colorway": "Gore-Tex White/Gray"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    }
+  ],
+  "excludedSourceItems": []
+}
