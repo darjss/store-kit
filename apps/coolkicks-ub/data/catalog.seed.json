@@ -1,0 +1,861 @@
+{
+  "brands": [],
+  "categories": [
+    {
+      "id": "cat_247kfkk48c96wbfvpsvtkt19zb",
+      "slug": "basketball-shoes",
+      "name": "Basketball Shoes",
+      "description": null,
+      "sortOrder": 10,
+      "active": true
+    },
+    {
+      "id": "cat_22g2vz0c7x80bbsb1xtvcp30qd",
+      "slug": "lifestyle-sneakers",
+      "name": "Lifestyle Sneakers",
+      "description": null,
+      "sortOrder": 20,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_0waswbqrpm84eb547re0f3sjyt",
+      "slug": "ja-3-daybreak",
+      "categorySlug": "basketball-shoes",
+      "name": "Ja 3 DayBreak",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_1vd3yr2xvb93ssfs73k972p4bj",
+          "source": "data/images/catalog/ja-3-daybreak/1.jpg",
+          "r2Key": "products/coolkicks-ub/ja-3-daybreak/0824d4b209abeab3ebff0d0622504204846f12ab3e0ecc3f398811708424fb1a.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Ja 3 DayBreak product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7h1phmjzwx9c1tfyym5qtz1mzt",
+          "sku": "CKU-JA-3-DAYBREAK-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_16rzdybtxr9t2sfe6zht96ebmh",
+      "slug": "jordan-1-low-og-game-royal-blue",
+      "categorySlug": "lifestyle-sneakers",
+      "name": "Jordan 1 Low OG Game Royal Blue",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5xtrtkk40w874bperct2085bd2",
+          "source": "data/images/catalog/jordan-1-low-og-game-royal-blue/1.jpg",
+          "r2Key": "products/coolkicks-ub/jordan-1-low-og-game-royal-blue/263f900d67c8756581019170556ac7e18d2ba319378a04ae3bde732d45442c00.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Jordan 1 Low OG Game Royal Blue product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_350vd2tzcf8gqvecz9g63fhwrd",
+          "sku": "CKU-JORDAN-1-LOW-OG-GAME-ROYAL-BLUE-01",
+          "name": "Хэмжээ 42.5",
+          "options": {
+            "Хэмжээ": "42.5"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2hdd6pdh29850rdqmg92wr1hh7",
+          "sku": "CKU-JORDAN-1-LOW-OG-GAME-ROYAL-BLUE-02",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7y33ntz0m48sarwhfhm91kabza",
+          "sku": "CKU-JORDAN-1-LOW-OG-GAME-ROYAL-BLUE-03",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1kkk2j7j5x9c7t83vv12gxvy88",
+          "sku": "CKU-JORDAN-1-LOW-OG-GAME-ROYAL-BLUE-04",
+          "name": "Хэмжээ 44.5",
+          "options": {
+            "Хэмжээ": "44.5"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_338kyt43j497tbkvabvvctz6z3",
+          "sku": "CKU-JORDAN-1-LOW-OG-GAME-ROYAL-BLUE-05",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1kjcysm1188g1rfd3t9hcc6dzj",
+          "sku": "CKU-JORDAN-1-LOW-OG-GAME-ROYAL-BLUE-06",
+          "name": "Хэмжээ 46",
+          "options": {
+            "Хэмжээ": "46"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_492eyeggww9dps17sy1q3gehmj",
+      "slug": "jordan-1-low-og-x-travis-scott-shy-pink",
+      "categorySlug": "lifestyle-sneakers",
+      "name": "Jordan 1 Low OG x Travis Scott Shy Pink",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_1gxwad7ame85rrs0ymjggkkz9s",
+          "source": "data/images/catalog/jordan-1-low-og-x-travis-scott-shy-pink/1.jpg",
+          "r2Key": "products/coolkicks-ub/jordan-1-low-og-x-travis-scott-shy-pink/f249c826d71bede00e9b44e2226884554df716636f582a40b1601e9836d62bf4.jpg",
+          "contentType": "image/jpeg",
+          "width": 1215,
+          "height": 2160,
+          "alt": "Jordan 1 Low OG x Travis Scott Shy Pink product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_0dsnvy4pdc9f6a80hg51w7nxdt",
+          "sku": "CKU-JORDAN-1-LOW-OG-X-TRAVIS-SCOTT-SHY-PINK-01",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 349000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_13sdbm2gzr9kqv6wgsahvwcrhk",
+      "slug": "jordan-4-white-cement-2025",
+      "categorySlug": "lifestyle-sneakers",
+      "name": "Jordan 4 White Cement (2025)",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2z8w380e988n6bq1ysv62tyt79",
+          "source": "data/images/catalog/jordan-4-white-cement-2025/1.jpg",
+          "r2Key": "products/coolkicks-ub/jordan-4-white-cement-2025/7e85c73d798a917924c05ed85e2a55635abdd9f6217f1482f704c8ca32b8708e.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Jordan 4 White Cement (2025) product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1cs0pe86s49w4857sq2s9h9ayh",
+          "sku": "CKU-JORDAN-4-WHITE-CEMENT-2025-01",
+          "name": "Хэмжээ 42.5",
+          "options": {
+            "Хэмжээ": "42.5"
+          },
+          "priceMnt": 319000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4zgpz78se68dgb12sxyzp76wxb",
+          "sku": "CKU-JORDAN-4-WHITE-CEMENT-2025-02",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 319000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_0e6xdpzc4z8bnb0hwkw1pmzrk7",
+      "slug": "kd-4-christmas",
+      "categorySlug": "basketball-shoes",
+      "name": "KD 4 Christmas",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_49457hd5f18dbab9tsajm7x844",
+          "source": "data/images/catalog/kd-4-christmas/1.jpg",
+          "r2Key": "products/coolkicks-ub/kd-4-christmas/79c9c97d592460ebd4547c75aa0f17e0dcb6b4761cd0803bf3f9c293e251962b.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "KD 4 Christmas product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7gznwnrada9gkv5zmtfw95yv88",
+          "sku": "CKU-KD-4-CHRISTMAS-01",
+          "name": "Хэмжээ 42.5",
+          "options": {
+            "Хэмжээ": "42.5"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0pscdjyc9t83daedxnker43727",
+          "sku": "CKU-KD-4-CHRISTMAS-02",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_6e2xmm5yhm8cga24bge4wyxp22",
+      "slug": "kd-6-all-star",
+      "categorySlug": "basketball-shoes",
+      "name": "KD 6 All Star",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_7atas5eznz8hjsyjqyjb1438xc",
+          "source": "data/images/catalog/kd-6-all-star/1.jpg",
+          "r2Key": "products/coolkicks-ub/kd-6-all-star/cb8dada9fe6b77cc95fde95a24db12e56e4125c70915d4cd4d4c8ad3c283a41f.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "KD 6 All Star product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1bpccs4p448eytqey7rbxckztd",
+          "sku": "CKU-KD-6-ALL-STAR-01",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3c5qmrfg3b85abehzta1s9gn1e",
+          "sku": "CKU-KD-6-ALL-STAR-02",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4ef73hkk838hj905gd8fdjhvv7",
+          "sku": "CKU-KD-6-ALL-STAR-03",
+          "name": "Хэмжээ 42.5",
+          "options": {
+            "Хэмжээ": "42.5"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4qnmbca42k9zfbb8eamccrjgy2",
+          "sku": "CKU-KD-6-ALL-STAR-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_04s2zazxrj8fpaj67xyfvt8nhe",
+          "sku": "CKU-KD-6-ALL-STAR-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_607j0y0pv89xpt19rspa3fevtd",
+          "sku": "CKU-KD-6-ALL-STAR-06",
+          "name": "Хэмжээ 44.5",
+          "options": {
+            "Хэмжээ": "44.5"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1n6eee4w9e8x6sbd3amvgtwdmk",
+          "sku": "CKU-KD-6-ALL-STAR-07",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 70,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_3jx95pkhan95j92mp4rn9pvnj6",
+      "slug": "li-ning-wade-808-5-ultra-v2-fireworks",
+      "categorySlug": "basketball-shoes",
+      "name": "Li-Ning Wade 808 5 Ultra V2 Fireworks",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_6rhppcmna08qzr4ja8pre1tcxy",
+          "source": "data/images/catalog/li-ning-wade-808-5-ultra-v2-fireworks/1.jpg",
+          "r2Key": "products/coolkicks-ub/li-ning-wade-808-5-ultra-v2-fireworks/fbd8a4e53528d0a02fbfeb7b4465e1b913c3f668c1c84a1060bee343f3884fca.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Li-Ning Wade 808 5 Ultra V2 Fireworks product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_3emc1rsdth8zkap8rawxze36hz",
+          "sku": "CKU-LI-NING-WADE-808-5-ULTRA-V2-FIREWORKS-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_5k84n6ymbs9y19p9fxny5ats8h",
+      "slug": "li-ning-wade-808-ultra-6",
+      "categorySlug": "basketball-shoes",
+      "name": "Li-Ning Wade 808 Ultra 6",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5nkncbxca09p99hqzh40z84y35",
+          "source": "data/images/catalog/li-ning-wade-808-ultra-6/1.jpg",
+          "r2Key": "products/coolkicks-ub/li-ning-wade-808-ultra-6/8e2973a42e1640323cb6d284028c283e567719fd45fc922bfcc341a5a905218f.jpg",
+          "contentType": "image/jpeg",
+          "width": 1190,
+          "height": 2110,
+          "alt": "Li-Ning Wade 808 Ultra 6 product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_3j76gdyw158qmrbgtqaqfa12rs",
+          "sku": "CKU-LI-NING-WADE-808-ULTRA-6-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_6y5r4a0kt28y09vpm2gmc9d1px",
+      "slug": "nike-dunk-low-medium-olive",
+      "categorySlug": "lifestyle-sneakers",
+      "name": "Nike Dunk Low Medium Olive",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_6t818zrwkb9k6s237zf9wmvh3d",
+          "source": "data/images/catalog/nike-dunk-low-medium-olive/1.jpg",
+          "r2Key": "products/coolkicks-ub/nike-dunk-low-medium-olive/f6a6a05e5bd84ceb8a59d636bda7f06df857a18ce10139f3d0b9070431445489.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Nike Dunk Low Medium Olive product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_2z4famc8qv93a9vesh25xdx8cq",
+          "sku": "CKU-NIKE-DUNK-LOW-MEDIUM-OLIVE-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 279000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_2am8a4nxcy8z8vf2efyx881prg",
+      "slug": "nike-kobe-6-protro",
+      "categorySlug": "basketball-shoes",
+      "name": "Nike Kobe 6 Protro",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_66pxe5e9m18srtat691qgr6080",
+          "source": "data/images/catalog/nike-kobe-6-protro/1.jpg",
+          "r2Key": "products/coolkicks-ub/nike-kobe-6-protro/3cf61f62c3189d481aa8dda622008caf1d392422aa33a6545164efea5c3d0077.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Nike Kobe 6 Protro product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_136rhz55k486xvamx6jkmfk2nq",
+          "source": "data/images/catalog/nike-kobe-6-protro/2.jpg",
+          "r2Key": "products/coolkicks-ub/nike-kobe-6-protro/13475efd5b2a5c951bd7fc5bbae153d3b2e45be32d7b96ed34f6acb0dd158914.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "alt": "Nike Kobe 6 Protro product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_74h1kxsp3r86bs7krx7vk076nq",
+          "source": "data/images/catalog/nike-kobe-6-protro/3.jpg",
+          "r2Key": "products/coolkicks-ub/nike-kobe-6-protro/1a7551afe649f9c6903c9d4ff83574c6ce3f34537e683374be3c7028eabac2cd.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "alt": "Nike Kobe 6 Protro product image 3",
+          "sortOrder": 30
+        },
+        {
+          "id": "img_7st3dmckn991v8m181py2mry30",
+          "source": "data/images/catalog/nike-kobe-6-protro/4.jpg",
+          "r2Key": "products/coolkicks-ub/nike-kobe-6-protro/e831b76e6b283fd60df158292b2f206fb79cbc1a346cf0f4890b767cba2419af.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "alt": "Nike Kobe 6 Protro product image 4",
+          "sortOrder": 40
+        },
+        {
+          "id": "img_4d4c9bycrc94tt49t511vt6ysr",
+          "source": "data/images/catalog/nike-kobe-6-protro/5.jpg",
+          "r2Key": "products/coolkicks-ub/nike-kobe-6-protro/3ad69c1c53df834bba2a396ff2faa1c1afa1db1a43bf0ecdf5bec7f8925cc1a3.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "alt": "Nike Kobe 6 Protro product image 5",
+          "sortOrder": 50
+        },
+        {
+          "id": "img_5cw7e17zvn90vrmfv3fbvg72j3",
+          "source": "data/images/catalog/nike-kobe-6-protro/6.jpg",
+          "r2Key": "products/coolkicks-ub/nike-kobe-6-protro/c23c0844c224d7409026a3ad38103411d3211dcc56993ecce4ac85d30a1dbeff.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "alt": "Nike Kobe 6 Protro product image 6",
+          "sortOrder": 60
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_32kw6d4y1j9xxb7r0w05fw0qx8",
+          "sku": "CKU-NIKE-KOBE-6-PROTRO-01",
+          "name": "Total Orange",
+          "options": {
+            "Өнгө": "Total Orange"
+          },
+          "priceMnt": 329000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5tnkzhtrhm8ztarht76pnk72kx",
+          "sku": "CKU-NIKE-KOBE-6-PROTRO-02",
+          "name": "3D Hollywood",
+          "options": {
+            "Өнгө": "3D Hollywood"
+          },
+          "priceMnt": 339000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3fdca2x2ph8nxanvb0wb7785v3",
+          "sku": "CKU-NIKE-KOBE-6-PROTRO-03",
+          "name": "Italian Camo",
+          "options": {
+            "Өнгө": "Italian Camo"
+          },
+          "priceMnt": 329000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_714dg2cdwj9az9338px9ky5e5v",
+      "slug": "rigorer-bp1",
+      "categorySlug": "basketball-shoes",
+      "name": "Rigorer BP1",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_4j4kazza9z8kk9jb230cvhte75",
+          "source": "data/images/catalog/rigorer-bp1/1.jpg",
+          "r2Key": "products/coolkicks-ub/rigorer-bp1/37a25c765a05657d55de8a840f20d479a1da760b3bf3bcc40c580e7b6189fc11.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Rigorer BP1 product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_4jbpppwxd88v8axv7anbcz93r7",
+          "sku": "CKU-RIGORER-BP1-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 249000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1kazcftw3w8yyvnn4h4eg9ztkb",
+      "slug": "sabrina-2-court-vision",
+      "categorySlug": "basketball-shoes",
+      "name": "Sabrina 2 Court Vision",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_7z0r6mt27t80yanvrcqw9varsh",
+          "source": "data/images/catalog/sabrina-2-court-vision/1.jpg",
+          "r2Key": "products/coolkicks-ub/sabrina-2-court-vision/cd3ced785620a1153618eeb27b48a8fb6e89e0c3f456464e6f60c6f6f621cb27.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Sabrina 2 Court Vision product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_4dmjtbc03s9e9rfms733rgpcks",
+          "sku": "CKU-SABRINA-2-COURT-VISION-01",
+          "name": "Хэмжээ 40.5",
+          "options": {
+            "Хэмжээ": "40.5"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7assgdn3nx9rjt8w4x4gb7bppm",
+          "sku": "CKU-SABRINA-2-COURT-VISION-02",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7sj5cjg3wa81d8hgn433cc3qq0",
+          "sku": "CKU-SABRINA-2-COURT-VISION-03",
+          "name": "Хэмжээ 42.5",
+          "options": {
+            "Хэмжээ": "42.5"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3ymr37qe6q82qbw2tvpcwmbq4f",
+          "sku": "CKU-SABRINA-2-COURT-VISION-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3jp8x68ws08trbp5t72ck4e912",
+          "sku": "CKU-SABRINA-2-COURT-VISION-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_11jsp1yxr797n8nebryn4121j8",
+          "sku": "CKU-SABRINA-2-COURT-VISION-06",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1shcw00syn959tyfj7k76tsbzj",
+      "slug": "sabrina-3-blue-print",
+      "categorySlug": "basketball-shoes",
+      "name": "Sabrina 3 Blue Print",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_0xzjpbxdhs9k49wxmsa20jhk6x",
+          "source": "data/images/catalog/sabrina-3-blue-print/1.jpg",
+          "r2Key": "products/coolkicks-ub/sabrina-3-blue-print/b3c244240368e552eba6295ca62154bb4b96ba7b3f307a2688fc8ec9fe1f5840.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Sabrina 3 Blue Print product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_5m8b2539969snt03km28r2tb5v",
+          "sku": "CKU-SABRINA-3-BLUE-PRINT-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 269000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    }
+  ]
+}

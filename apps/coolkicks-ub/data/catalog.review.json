@@ -1,0 +1,756 @@
+{
+  "store": {
+    "name": "CoolKicksUb",
+    "instagram_url": "https://www.instagram.com/coolkicksub/"
+  },
+  "generatedAt": "2026-08-10T07:14:37.747Z",
+  "sourceCatalog": ".private/coolkicks-ub-catalog.json",
+  "imageDirectory": ".private/catalog-images/coolkicks-ub",
+  "pricingBasis": "Public Instagram prices where posted; demo-only inferred prices for all other products.",
+  "categorySlugs": [
+    "basketball-shoes",
+    "lifestyle-sneakers"
+  ],
+  "totalProducts": 13,
+  "seedReadyProducts": 13,
+  "needsReviewProducts": 0,
+  "products": [
+    {
+      "slug": "ja-3-daybreak",
+      "name": "Ja 3 DayBreak",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbVEr7vz9jy"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbVEr7vz9jy/"
+      ],
+      "publicSizes": [
+        "40.5–45"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbVEr7vz9jy/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "0824d4b209abeab3ebff0d0622504204846f12ab3e0ecc3f398811708424fb1a"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "jordan-1-low-og-game-royal-blue",
+      "name": "Jordan 1 Low OG Game Royal Blue",
+      "categorySlug": "lifestyle-sneakers",
+      "sourceCodes": [
+        "DbNFkNsziNE"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbNFkNsziNE/"
+      ],
+      "publicSizes": [
+        "42.5",
+        "43",
+        "44",
+        "44.5",
+        "45",
+        "46"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbNFkNsziNE/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "263f900d67c8756581019170556ac7e18d2ba319378a04ae3bde732d45442c00"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 42.5",
+          "options": {
+            "Size": "42.5"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44.5",
+          "options": {
+            "Size": "44.5"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 46",
+          "options": {
+            "Size": "46"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "jordan-1-low-og-x-travis-scott-shy-pink",
+      "name": "Jordan 1 Low OG x Travis Scott Shy Pink",
+      "categorySlug": "lifestyle-sneakers",
+      "sourceCodes": [
+        "DbkuVToz88j"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbkuVToz88j/"
+      ],
+      "publicSizes": [
+        "43"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbkuVToz88j/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1215,
+          "height": 2160,
+          "sha256": "f249c826d71bede00e9b44e2226884554df716636f582a40b1601e9836d62bf4"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 349000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "jordan-4-white-cement-2025",
+      "name": "Jordan 4 White Cement (2025)",
+      "categorySlug": "lifestyle-sneakers",
+      "sourceCodes": [
+        "DbLDiZ3z3DA"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbLDiZ3z3DA/"
+      ],
+      "publicSizes": [
+        "42.5",
+        "43"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbLDiZ3z3DA/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "7e85c73d798a917924c05ed85e2a55635abdd9f6217f1482f704c8ca32b8708e"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 42.5",
+          "options": {
+            "Size": "42.5"
+          },
+          "priceMnt": 319000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 319000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "kd-4-christmas",
+      "name": "KD 4 Christmas",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbVadBGTvlS"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbVadBGTvlS/"
+      ],
+      "publicSizes": [
+        "42.5",
+        "43"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbVadBGTvlS/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "79c9c97d592460ebd4547c75aa0f17e0dcb6b4761cd0803bf3f9c293e251962b"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 42.5",
+          "options": {
+            "Size": "42.5"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "kd-6-all-star",
+      "name": "KD 6 All Star",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbNHYGiTUSR"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbNHYGiTUSR/"
+      ],
+      "publicSizes": [
+        "41",
+        "42",
+        "42.5",
+        "43",
+        "44",
+        "44.5",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbNHYGiTUSR/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "cb8dada9fe6b77cc95fde95a24db12e56e4125c70915d4cd4d4c8ad3c283a41f"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42",
+          "options": {
+            "Size": "42"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42.5",
+          "options": {
+            "Size": "42.5"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44.5",
+          "options": {
+            "Size": "44.5"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "li-ning-wade-808-5-ultra-v2-fireworks",
+      "name": "Li-Ning Wade 808 5 Ultra V2 Fireworks",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbkhVKJTaFS"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbkhVKJTaFS/"
+      ],
+      "publicSizes": [
+        "39–45"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbkhVKJTaFS/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "fbd8a4e53528d0a02fbfeb7b4465e1b913c3f668c1c84a1060bee343f3884fca"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "li-ning-wade-808-ultra-6",
+      "name": "Li-Ning Wade 808 Ultra 6",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "Dbr9IYTzNa9"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/Dbr9IYTzNa9/"
+      ],
+      "publicSizes": [
+        "39–47.5"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/Dbr9IYTzNa9/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1190,
+          "height": 2110,
+          "sha256": "8e2973a42e1640323cb6d284028c283e567719fd45fc922bfcc341a5a905218f"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 299000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-dunk-low-medium-olive",
+      "name": "Nike Dunk Low Medium Olive",
+      "categorySlug": "lifestyle-sneakers",
+      "sourceCodes": [
+        "DbsK0JQzT2L"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbsK0JQzT2L/"
+      ],
+      "publicSizes": [
+        "38.5–45"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbsK0JQzT2L/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "f6a6a05e5bd84ceb8a59d636bda7f06df857a18ce10139f3d0b9070431445489"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 279000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-kobe-6-protro",
+      "name": "Nike Kobe 6 Protro",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbszFb8TRKR",
+        "Dbm8Yh5k7PR",
+        "DbVIIzEk1Ig"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbszFb8TRKR/",
+        "https://www.instagram.com/p/Dbm8Yh5k7PR/",
+        "https://www.instagram.com/p/DbVIIzEk1Ig/"
+      ],
+      "publicSizes": [
+        "40",
+        "40.5",
+        "41",
+        "42",
+        "45.5",
+        "47",
+        "42.5",
+        "43",
+        "44",
+        "44.5",
+        "46",
+        "47.5"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbszFb8TRKR/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "3cf61f62c3189d481aa8dda622008caf1d392422aa33a6545164efea5c3d0077"
+        },
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/Dbm8Yh5k7PR/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "sha256": "13475efd5b2a5c951bd7fc5bbae153d3b2e45be32d7b96ed34f6acb0dd158914"
+        },
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/Dbm8Yh5k7PR/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "sha256": "1a7551afe649f9c6903c9d4ff83574c6ce3f34537e683374be3c7028eabac2cd"
+        },
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbVIIzEk1Ig/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "sha256": "e831b76e6b283fd60df158292b2f206fb79cbc1a346cf0f4890b767cba2419af"
+        },
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbVIIzEk1Ig/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "sha256": "3ad69c1c53df834bba2a396ff2faa1c1afa1db1a43bf0ecdf5bec7f8925cc1a3"
+        },
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbVIIzEk1Ig/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 3024,
+          "height": 4032,
+          "sha256": "c23c0844c224d7409026a3ad38103411d3211dcc56993ecce4ac85d30a1dbeff"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Total Orange",
+          "options": {
+            "Colorway": "Total Orange"
+          },
+          "priceMnt": 329000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "3D Hollywood",
+          "options": {
+            "Colorway": "3D Hollywood"
+          },
+          "priceMnt": 339000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Italian Camo",
+          "options": {
+            "Colorway": "Italian Camo"
+          },
+          "priceMnt": 329000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "rigorer-bp1",
+      "name": "Rigorer BP1",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DZmSEFmTqTb"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DZmSEFmTqTb/"
+      ],
+      "publicSizes": [
+        "41–46"
+      ],
+      "publicColors": [],
+      "notes": "Public sale price: 249,000 MNT.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DZmSEFmTqTb/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "37a25c765a05657d55de8a840f20d479a1da760b3bf3bcc40c580e7b6189fc11"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 249000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "sabrina-2-court-vision",
+      "name": "Sabrina 2 Court Vision",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbcxvJdzlqC"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbcxvJdzlqC/"
+      ],
+      "publicSizes": [
+        "40.5",
+        "41",
+        "42.5",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbcxvJdzlqC/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "cd3ced785620a1153618eeb27b48a8fb6e89e0c3f456464e6f60c6f6f621cb27"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 40.5",
+          "options": {
+            "Size": "40.5"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 41",
+          "options": {
+            "Size": "41"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 42.5",
+          "options": {
+            "Size": "42.5"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 43",
+          "options": {
+            "Size": "43"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 44",
+          "options": {
+            "Size": "44"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 45",
+          "options": {
+            "Size": "45"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "sabrina-3-blue-print",
+      "name": "Sabrina 3 Blue Print",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbkgZwszJbb"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbkgZwszJbb/"
+      ],
+      "publicSizes": [
+        "40.5–43"
+      ],
+      "publicColors": [],
+      "notes": "Caption states sizes but no price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/coolkicks-ub/DbkgZwszJbb/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "sha256": "b3c244240368e552eba6295ca62154bb4b96ba7b3f307a2688fc8ec9fe1f5840"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 269000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    }
+  ],
+  "excludedSourceItems": []
+}

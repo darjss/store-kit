@@ -1,0 +1,26 @@
+---
+import { CheckoutView } from '~/components/CheckoutView'
+import Layout from '~/layouts/Layout.astro'
+---
+
+<Layout
+  title="Хувийн демо"
+  description="CoolKicksUb хувийн демо сагс. Бодит захиалга, төлбөр үүсгэхгүй."
+  cacheHeader="private"
+  noIndex
+>
+  <header class="bg-accent text-on-accent">
+    <div class="mx-auto max-w-7xl px-gutter py-9 md:py-12">
+      <p class="m-0 text-sm font-extrabold">Checkout preview</p>
+      <h1 class="mt-2 mb-0 max-w-[14ch] text-4xl leading-none font-extrabold tracking-[-0.035em] md:text-6xl">
+        Хувийн демо сагс
+      </h1>
+      <p class="mt-4 mb-0 max-w-[58ch] leading-relaxed font-medium">
+        Сонгосон бараа, тоо ширхэг, үнийн дүнг шалгаж болно. Захиалга болон бодит төлбөр хаалттай.
+      </p>
+    </div>
+  </header>
+  <div class="mx-auto max-w-7xl px-gutter pt-9 pb-24 md:pt-12">
+    <CheckoutView client:only="solid-js" />
+  </div>
+</Layout>

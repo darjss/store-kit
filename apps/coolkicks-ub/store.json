@@ -1,0 +1,20 @@
+{
+  "id": "coolkicks-ub",
+  "name": "CoolKicksUb",
+  "publicBaseUrl": "https://coolkicks-ub.storekit.darjs.dev",
+  "brand": {
+    "wordmark": "COOLKICKS UB"
+  },
+  "theme": {
+    "accent": "#c83f20",
+    "ink": "#11130f",
+    "surface": "#f7f7f3",
+    "radius": "sm"
+  },
+  "contact": {
+    "instagram": "https://www.instagram.com/coolkicksub/"
+  },
+  "footer": {
+    "tagline": "Талбайд хурд · Хотод өнгө"
+  }
+}
