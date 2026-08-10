@@ -70,14 +70,11 @@ export const catalogSeedTarget = (
     throw new Error(`${bucketVariable} must name the selected remote R2 bucket.`)
   }
 
-  const developmentBucket = developmentMediaBuckets[app]
-  if (selectedEnvironment === 'development') {
-    if (!developmentBucket) {
-      throw new Error(`No development media bucket pin for app: ${app}`)
-    }
-    if (bucket !== developmentBucket) {
-      throw new Error(`Development media must use ${developmentBucket}.`)
-    }
+  const developmentBuckets = new Set(
+    [developmentMediaBuckets[app], `${app}-media`].filter(value => value !== undefined),
+  )
+  if (selectedEnvironment === 'development' && !developmentBuckets.has(bucket)) {
+    throw new Error(`Development media must use ${[...developmentBuckets].join(' or ')}.`)
   }
 
   if (selectedEnvironment === 'production') {
