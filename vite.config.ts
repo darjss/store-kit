@@ -31,6 +31,11 @@ export default defineConfig({
         cwd: 'packages/db',
         cache: false,
       },
+      'store:ship': {
+        command: 'node --experimental-strip-types store-ship.ts',
+        cwd: 'packages/tooling',
+        cache: false,
+      },
       'db:migrate:plugged:local': {
         command: 'vp exec wrangler d1 migrations apply DB --local',
         cwd: 'apps/plugged',

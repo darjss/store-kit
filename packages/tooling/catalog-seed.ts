@@ -736,11 +736,15 @@ const main = async () => {
     )
   }
   const mediaBaseUrl = remoteMediaBaseUrl(environmentConfig.vars.PUBLIC_MEDIA_BASE_URL)
-  const pinnedMediaOrigin = mediaOriginPins[target.app]?.[target.environment]
-  if (!pinnedMediaOrigin) {
+  const allowedMediaOrigins = new Set([
+    mediaOriginPins[target.app]?.[target.environment],
+    target.environment === 'development' ? `https://${target.app}.storekit.darjs.dev/` : undefined,
+  ])
+  allowedMediaOrigins.delete(undefined)
+  if (allowedMediaOrigins.size === 0) {
     throw new Error(`No media origin pin for apps/${target.app} (${target.environment}).`)
   }
-  if (mediaBaseUrl !== pinnedMediaOrigin) {
+  if (!allowedMediaOrigins.has(mediaBaseUrl)) {
     throw new Error(`env.${target.environment} has an invalid media origin: ${mediaBaseUrl}`)
   }
   if (target.scope === 'data') {

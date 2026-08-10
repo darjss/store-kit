@@ -48,3 +48,14 @@ entirely for media + data. Production seeding requires
 
 To clone this app for a customer: see `docs/design/storefront-directions.md`
 and `plans/006-clone-pipeline.md`.
+
+## Ship a cloned store
+
+From the workspace root, ship an existing `apps/<id>` with:
+
+```sh
+vp run store:ship -- <id>
+```
+
+The command reuses or creates that store's isolated Cloudflare resources, updates its Wrangler
+bindings, migrates and seeds it, builds only that Astro app, deploys it, and prints its URL.

@@ -96,9 +96,10 @@ export const validateTemplateEnvironment = (
   assertCompleteGroup(environment, 'Telegram', telegramCredentialNames)
 
   const mediaBaseUrl = remoteMediaBaseUrl(environment.PUBLIC_MEDIA_BASE_URL)
-  if (mediaBaseUrl !== templateMediaBaseUrl) {
+  const appOrigin = `${new URL(environment.PUBLIC_APP_URL).origin}/`
+  if (mediaBaseUrl !== templateMediaBaseUrl && mediaBaseUrl !== appOrigin) {
     throw new Error(
-      `PUBLIC_MEDIA_BASE_URL must use the template media domain. Expected: ${templateMediaBaseUrl}`,
+      `PUBLIC_MEDIA_BASE_URL must use the app origin or template media domain. App origin: ${appOrigin}`,
     )
   }
   if (options.localDevelopment && environment.DEPLOYMENT_ENV !== 'development') {
