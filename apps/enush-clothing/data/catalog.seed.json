@@ -1,0 +1,557 @@
+{
+  "brands": [],
+  "categories": [
+    {
+      "id": "cat_0hgvx8w3te82ztze5gv8m249h0",
+      "slug": "outerwear",
+      "name": "Outerwear",
+      "description": null,
+      "sortOrder": 10,
+      "active": true
+    },
+    {
+      "id": "cat_0hmvvmkg048xx8g0npngfk10rp",
+      "slug": "tops",
+      "name": "Tops",
+      "description": null,
+      "sortOrder": 20,
+      "active": true
+    },
+    {
+      "id": "cat_49d3ks904w8h8ttmavq2fca4d1",
+      "slug": "bottoms",
+      "name": "Bottoms",
+      "description": null,
+      "sortOrder": 30,
+      "active": true
+    },
+    {
+      "id": "cat_4qqz8e1m818fxvj7n1gs2b24w0",
+      "slug": "dresses",
+      "name": "Dresses",
+      "description": null,
+      "sortOrder": 40,
+      "active": true
+    },
+    {
+      "id": "cat_1f3ad3jwmk8yz8vjk15zka3r8f",
+      "slug": "sets",
+      "name": "Sets",
+      "description": null,
+      "sortOrder": 50,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_230y65xp058csrx9ctvs4c86ng",
+      "slug": "black-satin-mini-skirt",
+      "categorySlug": "bottoms",
+      "name": "Black Satin Mini Skirt",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_1r35rd0f51911bm861vvbrk061",
+          "source": "data/images/catalog/black-satin-mini-skirt/1.jpg",
+          "r2Key": "products/enush-clothing/black-satin-mini-skirt/9ab0891fe8928fccd8f3f09f50983ee5f3f3898c85d431c7d624f3051a3a15fa.jpg",
+          "contentType": "image/jpeg",
+          "width": 1690,
+          "height": 2163,
+          "alt": "Black Satin Mini Skirt product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_3kn1qgthdj98rryg64yxhbb8ae",
+          "sku": "ENU-BLACK-SATIN-MINI-SKIRT-01",
+          "name": "black",
+          "options": {
+            "Өнгө": "black"
+          },
+          "priceMnt": 149000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_7nsqtre1zs8xpv8ggbpdbwk822",
+      "slug": "bronze-satin-button-up-shirt",
+      "categorySlug": "tops",
+      "name": "Bronze Satin Button-Up Shirt",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_1h9vbw6aj399za2x0e4npq351v",
+          "source": "data/images/catalog/bronze-satin-button-up-shirt/1.jpg",
+          "r2Key": "products/enush-clothing/bronze-satin-button-up-shirt/65bfc3f4157ff24be26c5951b7b93612d0341098113ffa416e87e7b1cfc855a9.jpg",
+          "contentType": "image/jpeg",
+          "width": 1626,
+          "height": 2025,
+          "alt": "Bronze Satin Button-Up Shirt product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_75yp9m70q58ttscq9rqbpxqv8m",
+          "sku": "ENU-BRONZE-SATIN-BUTTON-UP-SHIRT-01",
+          "name": "bronze",
+          "options": {
+            "Өнгө": "bronze"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_58wz5kzczk93v92nkmmg6ccqwm",
+      "slug": "brown-suede-bomber-jacket",
+      "categorySlug": "outerwear",
+      "name": "Brown Suede Bomber Jacket",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_30cjjyf4ed904r1edtd00998ea",
+          "source": "data/images/catalog/brown-suede-bomber-jacket/1.jpg",
+          "r2Key": "products/enush-clothing/brown-suede-bomber-jacket/4d18b661e06feaefa8bf94141283612a08da6d4d248b7a2778d6faa14d0dcd18.jpg",
+          "contentType": "image/jpeg",
+          "width": 1760,
+          "height": 2347,
+          "alt": "Brown Suede Bomber Jacket product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_6p092w92kp8t2v4pvq3a99gj4j",
+          "source": "data/images/catalog/brown-suede-bomber-jacket/2.jpg",
+          "r2Key": "products/enush-clothing/brown-suede-bomber-jacket/488fd64690f3dbef2fa6383fbeecc8dc77fcb6ed871debac23d93961be5ee564.jpg",
+          "contentType": "image/jpeg",
+          "width": 1760,
+          "height": 2347,
+          "alt": "Brown Suede Bomber Jacket product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_0xd1k1ncnw8zsvxzvd303ssk59",
+          "source": "data/images/catalog/brown-suede-bomber-jacket/3.jpg",
+          "r2Key": "products/enush-clothing/brown-suede-bomber-jacket/30a06215ca84754d3a7bb1fd0196a9ab9adc64bcac8a09d024bbcff1de867d13.jpg",
+          "contentType": "image/jpeg",
+          "width": 1669,
+          "height": 2152,
+          "alt": "Brown Suede Bomber Jacket product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_2rpsrnkk1r8gvs4yy21zpdv5xd",
+          "sku": "ENU-BROWN-SUEDE-BOMBER-JACKET-01",
+          "name": "Brown",
+          "options": {
+            "Өнгө": "Brown"
+          },
+          "priceMnt": 329000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1cht9g4ew09hsa0s62mq2hbz7t",
+      "slug": "cream-collarless-leather-jacket",
+      "categorySlug": "outerwear",
+      "name": "Cream Collarless Leather Jacket",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5m9dvmz7mw9y1a8bh2mf66yn58",
+          "source": "data/images/catalog/cream-collarless-leather-jacket/1.jpg",
+          "r2Key": "products/enush-clothing/cream-collarless-leather-jacket/4399c21e2173a3177f3faf96ea2af999c05f57689708a9bd7838f6ea41eda962.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1745,
+          "alt": "Cream Collarless Leather Jacket product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_2575xqwbvr9519vm8hah743pf4",
+          "source": "data/images/catalog/cream-collarless-leather-jacket/2.jpg",
+          "r2Key": "products/enush-clothing/cream-collarless-leather-jacket/16fbfe9aa8109935445387f8e9b35a19f9c892e6a57184da1dc970ada0a9a8cb.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1740,
+          "alt": "Cream Collarless Leather Jacket product image 2",
+          "sortOrder": 20
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7w2at3gebc99ea1hg2zdrgkxz1",
+          "sku": "ENU-CREAM-COLLARLESS-LEATHER-JACKET-01",
+          "name": "cream",
+          "options": {
+            "Өнгө": "cream"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_7z7sz4q2659pdtqwzgygtvp6fy",
+      "slug": "distressed-barrel-leg-jeans",
+      "categorySlug": "bottoms",
+      "name": "Distressed Barrel-Leg Jeans",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_34ntzfqr0x8dqtw75k1sga13b9",
+          "source": "data/images/catalog/distressed-barrel-leg-jeans/1.jpg",
+          "r2Key": "products/enush-clothing/distressed-barrel-leg-jeans/90ba58b3d4b6866dfb304790b97c6925bdce1619d92d3d1d1eade140852e8429.jpg",
+          "contentType": "image/jpeg",
+          "width": 2341,
+          "height": 3121,
+          "alt": "Distressed Barrel-Leg Jeans product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_66fn8f89ks99tr8pe5qvqtxdn9",
+          "sku": "ENU-DISTRESSED-BARREL-LEG-JEANS-01",
+          "name": "blue denim",
+          "options": {
+            "Өнгө": "blue denim"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_42xawgap7q9f1te3e47wp0z7f5",
+      "slug": "military-braid-cropped-jacket",
+      "categorySlug": "outerwear",
+      "name": "Military-Braid Cropped Jacket",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2mcej4kv478vfa4p8vczc80t8y",
+          "source": "data/images/catalog/military-braid-cropped-jacket/1.jpg",
+          "r2Key": "products/enush-clothing/military-braid-cropped-jacket/bd153d31f16d50593236fc426ffbc7c3d4b185651a09dbcbbe9124a15ed2e5d8.jpg",
+          "contentType": "image/jpeg",
+          "width": 1680,
+          "height": 2139,
+          "alt": "Military-Braid Cropped Jacket product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_61qhgxc20x8jav2es6scf8e5b7",
+          "sku": "ENU-MILITARY-BRAID-CROPPED-JACKET-01",
+          "name": "black/gold",
+          "options": {
+            "Өнгө": "black/gold"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1m4s1d6ypa8xr9v2749jeprst7",
+      "slug": "pleated-pinstripe-shirt-dress",
+      "categorySlug": "dresses",
+      "name": "Pleated Pinstripe Shirt Dress",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_36et8nn6y39hn813t2fty2betf",
+          "source": "data/images/catalog/pleated-pinstripe-shirt-dress/1.jpg",
+          "r2Key": "products/enush-clothing/pleated-pinstripe-shirt-dress/a3e898a23f9436c3cb89ba2b326910ee536a801d2fab20b030971961c6ff147e.jpg",
+          "contentType": "image/jpeg",
+          "width": 1700,
+          "height": 2267,
+          "alt": "Pleated Pinstripe Shirt Dress product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1yndpwzx628kmr4ckzvj2sq96b",
+          "sku": "ENU-PLEATED-PINSTRIPE-SHIRT-DRESS-01",
+          "name": "blue/white",
+          "options": {
+            "Өнгө": "blue/white"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_32qhh62nze8amtprjtxf07zmp2",
+      "slug": "ruched-rosette-mini-dress",
+      "categorySlug": "dresses",
+      "name": "Ruched Rosette Mini Dress",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_23071edyt28kkbvxn9gyf9tkra",
+          "source": "data/images/catalog/ruched-rosette-mini-dress/1.jpg",
+          "r2Key": "products/enush-clothing/ruched-rosette-mini-dress/e6e458934cdd12802affe8fef52dd9699cb62f841db616ba76afaa7437cc068b.jpg",
+          "contentType": "image/jpeg",
+          "width": 1728,
+          "height": 2261,
+          "alt": "Ruched Rosette Mini Dress product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1mgnf77c029tr95gf4nnd2hn54",
+          "sku": "ENU-RUCHED-ROSETTE-MINI-DRESS-01",
+          "name": "white",
+          "options": {
+            "Өнгө": "white"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_2snrecs80p88jbvdde22cjp3rh",
+      "slug": "tan-relaxed-blazer-and-trouser-set",
+      "categorySlug": "sets",
+      "name": "Tan Relaxed Blazer and Trouser Set",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2sb8nfd2yf93pt1sj9hn2nys86",
+          "source": "data/images/catalog/tan-relaxed-blazer-and-trouser-set/1.jpg",
+          "r2Key": "products/enush-clothing/tan-relaxed-blazer-and-trouser-set/4b8fc48657f24ca94f8c5e442632bb9fb05eaaf835531a02b7459d971130ee49.jpg",
+          "contentType": "image/jpeg",
+          "width": 862,
+          "height": 1143,
+          "alt": "Tan Relaxed Blazer and Trouser Set product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_2bcdpytzfw80ntbaep1zz23wf0",
+          "sku": "ENU-TAN-RELAXED-BLAZER-AND-TROUSER-SET-01",
+          "name": "tan",
+          "options": {
+            "Өнгө": "tan"
+          },
+          "priceMnt": 319000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_52jzm6wkx99379vdwxpb1ytpsf",
+      "slug": "white-lace-button-up-blouse",
+      "categorySlug": "tops",
+      "name": "White Lace Button-Up Blouse",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2v40sdnre08r2vk34jpkb3nma5",
+          "source": "data/images/catalog/white-lace-button-up-blouse/1.jpg",
+          "r2Key": "products/enush-clothing/white-lace-button-up-blouse/da71aace02c6a1077e8d1493dfd4b836baa8ec069837cafc34aef4abbb341fa8.jpg",
+          "contentType": "image/jpeg",
+          "width": 1673,
+          "height": 2139,
+          "alt": "White Lace Button-Up Blouse product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_5j5fjkw6yq8sr9gx2szjj5db62",
+          "sku": "ENU-WHITE-LACE-BUTTON-UP-BLOUSE-01",
+          "name": "white",
+          "options": {
+            "Өнгө": "white"
+          },
+          "priceMnt": 149000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_5p2dynza259s8t9mjs4jzjabs9",
+      "slug": "white-lace-midi-skirt",
+      "categorySlug": "bottoms",
+      "name": "White Lace Midi Skirt",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_3mz5mr1jdm8hmary5795gk305n",
+          "source": "data/images/catalog/white-lace-midi-skirt/1.jpg",
+          "r2Key": "products/enush-clothing/white-lace-midi-skirt/22d1fe388452782e4baf49097ba288550bdf233dc1a460721497c4f53a58aecf.jpg",
+          "contentType": "image/jpeg",
+          "width": 1598,
+          "height": 1935,
+          "alt": "White Lace Midi Skirt product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7dqkwjhxdm9x2s3tk549bfqnjr",
+          "sku": "ENU-WHITE-LACE-MIDI-SKIRT-01",
+          "name": "white",
+          "options": {
+            "Өнгө": "white"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_3kq28vrw6w9pma5jcc48kc57d0",
+      "slug": "white-tweed-cardigan-jacket",
+      "categorySlug": "outerwear",
+      "name": "White Tweed Cardigan Jacket",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_4r88qn0rf59rmtywh0z3btxf7q",
+          "source": "data/images/catalog/white-tweed-cardigan-jacket/1.jpg",
+          "r2Key": "products/enush-clothing/white-tweed-cardigan-jacket/29251d5e1504abb72ea815de8dc390655c0a442e22a840f6a052b558bf83ebca.jpg",
+          "contentType": "image/jpeg",
+          "width": 1565,
+          "height": 1855,
+          "alt": "White Tweed Cardigan Jacket product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_4n7vcbvsr59qptqt5ewtf8jn90",
+          "sku": "ENU-WHITE-TWEED-CARDIGAN-JACKET-01",
+          "name": "white",
+          "options": {
+            "Өнгө": "white"
+          },
+          "priceMnt": 239000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    }
+  ]
+}

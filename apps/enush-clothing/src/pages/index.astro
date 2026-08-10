@@ -1,0 +1,144 @@
+---
+import { commerce } from '@store-kit/commerce'
+import { formatMnt } from '@store-kit/storefront/format'
+
+import ProductCard from '~/components/ProductCard.astro'
+import ProductImage from '~/components/ProductImage.astro'
+import Layout from '~/layouts/Layout.astro'
+import { store } from '~/lib/store'
+import { toPublicImage } from '~/public-image'
+
+const [featuredResult, latestResult, categories] = await Promise.all([
+  commerce.catalog.listProducts({ featured: true, limit: 4, sort: 'featured' }),
+  commerce.catalog.listProducts({ limit: 9, sort: 'recent' }),
+  commerce.catalog.listCategories(),
+])
+if (featuredResult.status === 'error' || latestResult.status === 'error') {
+  throw new Error('Catalog could not be loaded.')
+}
+
+const featured = featuredResult.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const latest = latestResult.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const hero = featured[0]
+const edit = featured.slice(1)
+const priceOf = (product: (typeof featured)[number]) => product.variants[0]?.priceMnt ?? 0
+const categoryNames: Record<string, string> = {
+  outerwear: 'Гадуур хувцас',
+  tops: 'Цамц',
+  bottoms: 'Өмд, юбка',
+  dresses: 'Даашинз',
+  sets: 'Хослол',
+}
+---
+
+<Layout title={store.name} description="Enush Clothing-ийн сонгомол хувцасны хувийн демо каталог.">
+  {
+    hero ? (
+      <section class="bg-accent text-on-accent">
+        <div class="mx-auto grid max-w-7xl md:min-h-[calc(100svh-7rem)] md:grid-cols-[0.8fr_1.2fr]">
+          <div class="flex flex-col justify-between gap-16 px-gutter py-12 md:py-16 lg:py-20">
+            <p class="m-0 text-base font-bold">Enush Clothing · Улаанбаатар</p>
+            <div>
+              <h1 class="m-0 max-w-[10ch] text-[clamp(3.2rem,7vw,5.8rem)] leading-[0.94] font-black tracking-[-0.04em] text-balance">
+                Өөрийн өнгөөр өмс.
+              </h1>
+              <p class="mt-6 max-w-md text-base leading-relaxed text-on-accent/75 md:text-lg">
+                Тод эсгүүр, зөөлөн материал, өдөр бүрт үлдэх сонголтууд.
+              </p>
+              <a
+                href="/products"
+                class="mt-8 inline-flex min-h-12 items-center border border-on-accent bg-on-accent px-6 font-bold text-accent no-underline transition-colors hover:bg-transparent hover:text-on-accent"
+              >
+                Коллекц үзэх
+              </a>
+            </div>
+            <a class="text-sm font-bold text-on-accent/75 hover:text-on-accent" href={`/products/${hero.slug}`}>
+              {hero.name} · {formatMnt(priceOf(hero))}
+            </a>
+          </div>
+          <a href={`/products/${hero.slug}`} class="group block min-h-[58svh] overflow-hidden bg-gallery no-underline md:min-h-full">
+            {hero.images[0] && (
+              <ProductImage
+                image={hero.images[0]}
+                layout="hero"
+                class="h-full min-h-[58svh] w-full object-cover transition-transform duration-500 group-hover:scale-[1.015] motion-reduce:transition-none md:min-h-full"
+                priority
+              />
+            )}
+          </a>
+        </div>
+      </section>
+    ) : (
+      <section class="mx-auto max-w-7xl px-gutter py-24">
+        <h1 class="m-0 text-5xl font-black tracking-[-0.04em]">ENUSH</h1>
+        <p class="mt-4 text-muted">Каталог удахгүй нэмэгдэнэ.</p>
+      </section>
+    )
+  }
+
+  {
+    categories.length > 0 && (
+      <nav class="border-b border-line" aria-label="Ангилал">
+        <div class="mx-auto flex max-w-7xl gap-7 overflow-x-auto px-gutter py-5 [scrollbar-width:none] md:justify-center md:gap-12">
+          {categories.map(category => (
+            <a
+              href={`/products?category=${category.slug}`}
+              class="shrink-0 text-sm font-bold no-underline decoration-2 underline-offset-8 hover:text-accent hover:underline"
+            >
+              {categoryNames[category.slug] ?? category.name}
+            </a>
+          ))}
+        </div>
+      </nav>
+    )
+  }
+
+  {
+    edit.length > 0 && (
+      <section class="mx-auto max-w-7xl px-gutter pt-20 md:pt-32" aria-labelledby="edit-title">
+        <div class="mb-9 flex items-end justify-between gap-6 border-b border-line pb-5 md:mb-12">
+          <h2 id="edit-title" class="m-0 max-w-[12ch] text-3xl leading-none font-black tracking-[-0.035em] md:text-5xl">
+            Enush сонголт
+          </h2>
+          <a href="/products" class="shrink-0 text-sm font-bold text-accent no-underline hover:underline">
+            Бүгдийг үзэх
+          </a>
+        </div>
+        <div class="grid gap-x-5 gap-y-12 md:grid-cols-3 md:gap-x-8">
+          {edit.map((product, index) => <ProductCard product={product} index={index} />)}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="mx-auto max-w-7xl px-gutter pt-24 md:pt-40" aria-label="Enush Clothing-ийн тухай">
+    <div class="grid border-y border-line py-12 md:grid-cols-[1fr_1.7fr] md:gap-20 md:py-20">
+      <p class="m-0 text-lg font-bold text-accent">ENUSH / 2026</p>
+      <p class="m-0 mt-8 max-w-[20ch] text-3xl leading-tight font-black tracking-[-0.035em] text-balance md:mt-0 md:text-5xl">
+        Хувцас олон биш. Сонголт тод байх нь чухал.
+      </p>
+    </div>
+  </section>
+
+  {
+    latest.length > 0 && (
+      <section class="mx-auto max-w-7xl px-gutter pt-24 md:pt-36" aria-labelledby="latest-title">
+        <div class="flex items-end justify-between gap-6">
+          <h2 id="latest-title" class="m-0 text-3xl font-black tracking-[-0.035em] md:text-5xl">
+            Шинээр нэмэгдсэн
+          </h2>
+          <span class="font-number text-sm text-muted">{latest.length} загвар</span>
+        </div>
+        <div class="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 md:gap-x-8 md:gap-y-16">
+          {latest.map((product, index) => <ProductCard product={product} index={index} />)}
+        </div>
+      </section>
+    )
+  }
+</Layout>
