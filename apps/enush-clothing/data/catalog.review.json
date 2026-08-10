@@ -1,0 +1,535 @@
+{
+  "store": {
+    "name": "Enush clothing",
+    "instagram_url": "https://www.instagram.com/enush_clothing/"
+  },
+  "generatedAt": "2026-08-10T07:14:38.537Z",
+  "sourceCatalog": ".private/enush-clothing-catalog.json",
+  "imageDirectory": ".private/catalog-images/enush-clothing",
+  "pricingBasis": "Demo-only inferred price; no public single-product price was available.",
+  "categorySlugs": [
+    "outerwear",
+    "tops",
+    "bottoms",
+    "dresses",
+    "sets"
+  ],
+  "totalProducts": 12,
+  "seedReadyProducts": 12,
+  "needsReviewProducts": 0,
+  "products": [
+    {
+      "slug": "black-satin-mini-skirt",
+      "name": "Black Satin Mini Skirt",
+      "categorySlug": "bottoms",
+      "sourceCodes": [
+        "DbnCbiCRvmA"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbnCbiCRvmA/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "black"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbnCbiCRvmA/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1690,
+          "height": 2163,
+          "sha256": "9ab0891fe8928fccd8f3f09f50983ee5f3f3898c85d431c7d624f3051a3a15fa"
+        }
+      ],
+      "variants": [
+        {
+          "name": "black",
+          "options": {
+            "Color": "black"
+          },
+          "priceMnt": 149000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "bronze-satin-button-up-shirt",
+      "name": "Bronze Satin Button-Up Shirt",
+      "categorySlug": "tops",
+      "sourceCodes": [
+        "DbnBhj-RF77"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbnBhj-RF77/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "bronze"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbnBhj-RF77/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1626,
+          "height": 2025,
+          "sha256": "65bfc3f4157ff24be26c5951b7b93612d0341098113ffa416e87e7b1cfc855a9"
+        }
+      ],
+      "variants": [
+        {
+          "name": "bronze",
+          "options": {
+            "Color": "bronze"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "brown-suede-bomber-jacket",
+      "name": "Brown Suede Bomber Jacket",
+      "categorySlug": "outerwear",
+      "sourceCodes": [
+        "DbdFB6gynYH",
+        "DbdE5KvyG_K",
+        "DbdE1qVyRTk"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbdFB6gynYH/",
+        "https://www.instagram.com/p/DbdE5KvyG_K/",
+        "https://www.instagram.com/p/DbdE1qVyRTk/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "brown"
+      ],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbdFB6gynYH/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1760,
+          "height": 2347,
+          "sha256": "4d18b661e06feaefa8bf94141283612a08da6d4d248b7a2778d6faa14d0dcd18"
+        },
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbdE5KvyG_K/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1760,
+          "height": 2347,
+          "sha256": "488fd64690f3dbef2fa6383fbeecc8dc77fcb6ed871debac23d93961be5ee564"
+        },
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbdE1qVyRTk/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1669,
+          "height": 2152,
+          "sha256": "30a06215ca84754d3a7bb1fd0196a9ab9adc64bcac8a09d024bbcff1de867d13"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Brown",
+          "options": {
+            "Color": "Brown"
+          },
+          "priceMnt": 329000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "cream-collarless-leather-jacket",
+      "name": "Cream Collarless Leather Jacket",
+      "categorySlug": "outerwear",
+      "sourceCodes": [
+        "DbpmTBZkS5x"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbpmTBZkS5x/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "cream"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbpmTBZkS5x/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1745,
+          "sha256": "4399c21e2173a3177f3faf96ea2af999c05f57689708a9bd7838f6ea41eda962"
+        },
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbpmTBZkS5x/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1740,
+          "sha256": "16fbfe9aa8109935445387f8e9b35a19f9c892e6a57184da1dc970ada0a9a8cb"
+        }
+      ],
+      "variants": [
+        {
+          "name": "cream",
+          "options": {
+            "Color": "cream"
+          },
+          "priceMnt": 289000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "distressed-barrel-leg-jeans",
+      "name": "Distressed Barrel-Leg Jeans",
+      "categorySlug": "bottoms",
+      "sourceCodes": [
+        "DbciTkWx6Pc"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbciTkWx6Pc/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "blue denim"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbciTkWx6Pc/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 2341,
+          "height": 3121,
+          "sha256": "90ba58b3d4b6866dfb304790b97c6925bdce1619d92d3d1d1eade140852e8429"
+        }
+      ],
+      "variants": [
+        {
+          "name": "blue denim",
+          "options": {
+            "Color": "blue denim"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "military-braid-cropped-jacket",
+      "name": "Military-Braid Cropped Jacket",
+      "categorySlug": "outerwear",
+      "sourceCodes": [
+        "DbnAF3hR_FG"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbnAF3hR_FG/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "black/gold"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbnAF3hR_FG/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1680,
+          "height": 2139,
+          "sha256": "bd153d31f16d50593236fc426ffbc7c3d4b185651a09dbcbbe9124a15ed2e5d8"
+        }
+      ],
+      "variants": [
+        {
+          "name": "black/gold",
+          "options": {
+            "Color": "black/gold"
+          },
+          "priceMnt": 259000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "pleated-pinstripe-shirt-dress",
+      "name": "Pleated Pinstripe Shirt Dress",
+      "categorySlug": "dresses",
+      "sourceCodes": [
+        "DbkvCuyyTBl"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbkvCuyyTBl/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "blue/white"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbkvCuyyTBl/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1700,
+          "height": 2267,
+          "sha256": "a3e898a23f9436c3cb89ba2b326910ee536a801d2fab20b030971961c6ff147e"
+        }
+      ],
+      "variants": [
+        {
+          "name": "blue/white",
+          "options": {
+            "Color": "blue/white"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "ruched-rosette-mini-dress",
+      "name": "Ruched Rosette Mini Dress",
+      "categorySlug": "dresses",
+      "sourceCodes": [
+        "Dbc_Sq5SDV_"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/Dbc_Sq5SDV_/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "white"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/Dbc_Sq5SDV_/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1728,
+          "height": 2261,
+          "sha256": "e6e458934cdd12802affe8fef52dd9699cb62f841db616ba76afaa7437cc068b"
+        }
+      ],
+      "variants": [
+        {
+          "name": "white",
+          "options": {
+            "Color": "white"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "tan-relaxed-blazer-and-trouser-set",
+      "name": "Tan Relaxed Blazer and Trouser Set",
+      "categorySlug": "sets",
+      "sourceCodes": [
+        "DbclgkWxmjk"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbclgkWxmjk/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "tan"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/DbclgkWxmjk/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 862,
+          "height": 1143,
+          "sha256": "4b8fc48657f24ca94f8c5e442632bb9fb05eaaf835531a02b7459d971130ee49"
+        }
+      ],
+      "variants": [
+        {
+          "name": "tan",
+          "options": {
+            "Color": "tan"
+          },
+          "priceMnt": 319000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "white-lace-button-up-blouse",
+      "name": "White Lace Button-Up Blouse",
+      "categorySlug": "tops",
+      "sourceCodes": [
+        "Dbc8OHVxznd"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/Dbc8OHVxznd/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "white"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/Dbc8OHVxznd/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1673,
+          "height": 2139,
+          "sha256": "da71aace02c6a1077e8d1493dfd4b836baa8ec069837cafc34aef4abbb341fa8"
+        }
+      ],
+      "variants": [
+        {
+          "name": "white",
+          "options": {
+            "Color": "white"
+          },
+          "priceMnt": 149000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "white-lace-midi-skirt",
+      "name": "White Lace Midi Skirt",
+      "categorySlug": "bottoms",
+      "sourceCodes": [
+        "Dbc9XkPx6z4"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/Dbc9XkPx6z4/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "white"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/Dbc9XkPx6z4/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1598,
+          "height": 1935,
+          "sha256": "22d1fe388452782e4baf49097ba288550bdf233dc1a460721497c4f53a58aecf"
+        }
+      ],
+      "variants": [
+        {
+          "name": "white",
+          "options": {
+            "Color": "white"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "white-tweed-cardigan-jacket",
+      "name": "White Tweed Cardigan Jacket",
+      "categorySlug": "outerwear",
+      "sourceCodes": [
+        "Dbc9x8ixNDl"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/Dbc9x8ixNDl/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "white"
+      ],
+      "notes": "Image-only post; the reviewed caption did not name the item or state a price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/enush-clothing/Dbc9x8ixNDl/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1565,
+          "height": 1855,
+          "sha256": "29251d5e1504abb72ea815de8dc390655c0a442e22a840f6a052b558bf83ebca"
+        }
+      ],
+      "variants": [
+        {
+          "name": "white",
+          "options": {
+            "Color": "white"
+          },
+          "priceMnt": 239000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    }
+  ],
+  "excludedSourceItems": [
+    "DbLZL9ySpLe",
+    "DPV7TqskYLP",
+    "DOP9nYGEeUA",
+    "DbsI9iejWB5",
+    "DbsHOWjDTM2",
+    "DbsHHZQjXQm"
+  ]
+}

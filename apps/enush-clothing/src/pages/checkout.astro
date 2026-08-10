@@ -1,0 +1,21 @@
+---
+import { CheckoutView } from '~/components/CheckoutView'
+import Layout from '~/layouts/Layout.astro'
+---
+
+<Layout
+  title="Хувийн демо захиалга"
+  description="Enush Clothing-ийн төлбөр идэвхгүй хувийн демо захиалгын алхам."
+  cacheHeader="private"
+  noIndex
+>
+  <div class="mx-auto max-w-7xl px-gutter pt-10 pb-24 md:pt-16">
+    <div class="mb-10 grid gap-6 border-b border-line pb-8 md:grid-cols-[1fr_1fr] md:items-end">
+      <h1 class="m-0 text-4xl leading-none font-black tracking-[-0.04em] md:text-6xl">Захиалгын демо</h1>
+      <p class="m-0 max-w-xl text-base leading-relaxed text-muted md:justify-self-end">
+        Энэ хэсэг зөвхөн танилцуулах зориулалттай. Мэдээлэл илгээхгүй, захиалга үүсгэхгүй, төлбөр авахгүй.
+      </p>
+    </div>
+    <CheckoutView client:only="solid-js" />
+  </div>
+</Layout>

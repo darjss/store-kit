@@ -1,0 +1,86 @@
+---
+import { commerce } from '@store-kit/commerce'
+
+import { PurchasePanel } from '~/components/PurchasePanel'
+import Layout from '~/layouts/Layout.astro'
+import { toPublicImage } from '~/public-image'
+
+const result = await commerce.catalog.getProduct(Astro.params.slug ?? '')
+if (result.status === 'error') return new Response(null, { status: 404 })
+
+const product = result.value
+const purchaseProduct = { ...product, images: product.images.map(toPublicImage) }
+const detailLabels: Record<string, string> = {
+  material: 'Материал',
+  fabric: 'Даавуу',
+  fit: 'Эсгүүр',
+  care: 'Арчилгаа',
+  madeIn: 'Үйлдвэрлэсэн',
+  weightGrams: 'Жин',
+}
+const detailEntries = Object.entries(product.details ?? {}).filter(
+  ([, value]) => value !== null && value !== undefined && value !== '',
+)
+const formatDetail = (value: unknown) => {
+  if (Array.isArray(value)) return value.join(' · ')
+  if (typeof value === 'boolean') return value ? 'Тийм' : 'Үгүй'
+  return String(value)
+}
+---
+
+<Layout
+  title={product.name}
+  description={product.shortDescription ?? product.name}
+  imagePath={product.images[0] ? toPublicImage(product.images[0]).url : undefined}
+>
+  <div class="mx-auto max-w-7xl px-gutter pt-6 md:pt-9">
+    <nav class="mb-7 text-sm" aria-label="Зам">
+      <a class="font-bold text-muted no-underline hover:text-accent" href={product.category ? `/products?category=${product.category.slug}` : '/products'}>
+        ← Коллекц руу буцах
+      </a>
+    </nav>
+
+    <PurchasePanel product={purchaseProduct} client:only="solid-js" />
+
+    <section class="mt-20 border-t border-line pt-10 md:mt-32 md:grid md:grid-cols-[1fr_1.3fr] md:gap-20 md:pt-16" aria-label="Дэлгэрэнгүй">
+      <h2 class="m-0 text-3xl font-black tracking-[-0.035em] md:text-5xl">Загварын тухай</h2>
+      <div class="mt-8 md:mt-0">
+        {product.shortDescription ? (
+          <p class="m-0 max-w-[58ch] text-lg leading-relaxed font-medium text-pretty">{product.shortDescription}</p>
+        ) : (
+          <p class="m-0 max-w-[58ch] text-lg leading-relaxed font-medium text-pretty">
+            Enush Clothing-ийн сонгосон загвар. Өнгө болон үлдэгдлийг захиалахын өмнө лавлана уу.
+          </p>
+        )}
+        {product.description && <p class="mt-5 max-w-[68ch] leading-relaxed text-muted text-pretty">{product.description}</p>}
+        {
+          detailEntries.length > 0 && (
+            <dl class="mt-8 border-y border-line">
+              {detailEntries.map(([key, value]) => (
+                <div class="grid grid-cols-[130px_minmax(0,1fr)] gap-4 border-b border-line py-4 text-sm last:border-b-0">
+                  <dt class="font-bold text-muted">{detailLabels[key] ?? key}</dt>
+                  <dd class="m-0 font-medium">{formatDetail(value)}</dd>
+                </div>
+              ))}
+            </dl>
+          )
+        }
+      </div>
+    </section>
+
+    <aside class="mt-16 grid gap-8 border-y border-line py-8 md:grid-cols-3 md:py-10" aria-label="Үйлчилгээний мэдээлэл">
+      <div>
+        <h2 class="m-0 text-base font-black">Үлдэгдэл</h2>
+        <p class="mt-2 text-sm leading-relaxed text-muted">Сонгосон хувилбарын үлдэгдлийг сагсанд шалгана.</p>
+      </div>
+      <div>
+        <h2 class="m-0 text-base font-black">Хүргэлт</h2>
+        <p class="mt-2 text-sm leading-relaxed text-muted">Хүргэлтийн нөхцөлийг Enush Clothing-ээс шууд лавлана уу.</p>
+      </div>
+      <div>
+        <h2 class="m-0 text-base font-black">Хувийн демо</h2>
+        <p class="mt-2 text-sm leading-relaxed text-muted">Энэ сайтаар бодит захиалга, төлбөр хийхгүй.</p>
+      </div>
+    </aside>
+  </div>
+</Layout>

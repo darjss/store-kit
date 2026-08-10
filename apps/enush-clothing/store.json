@@ -1,0 +1,20 @@
+{
+  "id": "enush-clothing",
+  "name": "Enush Clothing",
+  "publicBaseUrl": "https://enush-clothing.storekit.darjs.dev",
+  "brand": {
+    "wordmark": "ENUSH"
+  },
+  "theme": {
+    "accent": "#18563f",
+    "ink": "#10231b",
+    "surface": "#f6f7f3",
+    "radius": "sm"
+  },
+  "contact": {
+    "instagram": "https://www.instagram.com/enush_clothing/"
+  },
+  "footer": {
+    "tagline": "Сонгомол хувцас · Улаанбаатар"
+  }
+}
