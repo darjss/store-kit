@@ -1,0 +1,943 @@
+{
+  "store": {
+    "name": "HK Concept Store",
+    "instagram_url": "https://www.instagram.com/hkstoremongolia/"
+  },
+  "generatedAt": "2026-08-10T07:14:39.582Z",
+  "sourceCatalog": ".private/hk-concept-store-catalog.json",
+  "imageDirectory": ".private/catalog-images/hk-concept-store",
+  "pricingBasis": "Public Instagram prices where posted; demo-only inferred prices for all other products.",
+  "categorySlugs": [
+    "sneakers",
+    "kids-sneakers",
+    "tracksuits",
+    "sets"
+  ],
+  "totalProducts": 11,
+  "seedReadyProducts": 11,
+  "needsReviewProducts": 0,
+  "products": [
+    {
+      "slug": "adidas-samba-kids-white-blue",
+      "name": "Adidas Samba Kids White/Blue",
+      "categorySlug": "kids-sneakers",
+      "sourceCodes": [
+        "DbsLE68KmAr"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbsLE68KmAr/"
+      ],
+      "publicSizes": [
+        "22"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DbsLE68KmAr/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "351eb333713a51bf6eaae9959e8343af6b0d9c8f3a72918e38199578c6f58bc0"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 22",
+          "options": {
+            "Size": "22"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "adidas-samba-kids-white-red",
+      "name": "Adidas Samba Kids White/Red",
+      "categorySlug": "kids-sneakers",
+      "sourceCodes": [
+        "DbsOIICqF0r"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbsOIICqF0r/"
+      ],
+      "publicSizes": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32"
+      ],
+      "publicColors": [
+        "white/red"
+      ],
+      "notes": "Post says new color but does not state a product name.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DbsOIICqF0r/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "2c8f24f0b186fbe5972854fcb673bae74de197dd532e43209111edb9eaca763d"
+        }
+      ],
+      "variants": [
+        {
+          "name": "white/red / Size 26",
+          "options": {
+            "Color": "white/red",
+            "Size": "26"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white/red / Size 27",
+          "options": {
+            "Color": "white/red",
+            "Size": "27"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white/red / Size 28",
+          "options": {
+            "Color": "white/red",
+            "Size": "28"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white/red / Size 29",
+          "options": {
+            "Color": "white/red",
+            "Size": "29"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white/red / Size 30",
+          "options": {
+            "Color": "white/red",
+            "Size": "30"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white/red / Size 31",
+          "options": {
+            "Color": "white/red",
+            "Size": "31"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white/red / Size 32",
+          "options": {
+            "Color": "white/red",
+            "Size": "32"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "corteiz-royale-superior-tracksuit",
+      "name": "Corteiz Royale Superior Tracksuit",
+      "categorySlug": "tracksuits",
+      "sourceCodes": [
+        "DaaSJ0tB1Zy"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DaaSJ0tB1Zy/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DaaSJ0tB1Zy/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "759fbbcb2d0d472534cf8a3edc071df42d251117a1c26c504730f84dd547ab7a"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 229000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "corteiz-royale-superior-tracksuit-and-tee",
+      "name": "Corteiz Royale Superior Tracksuit and Tee",
+      "categorySlug": "sets",
+      "sourceCodes": [
+        "DaaP_HlBom5"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DaaP_HlBom5/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": "Post does not name the colors.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DaaP_HlBom5/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "19f94eb0f1f50cf1b8fb9fbb389a497acf1fc3dffe8abea118cf6e22e70b0217"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 279000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "jordan-1-low-travis-scott-shy-pink-tropical-pink",
+      "name": "Jordan 1 Low Travis Scott Shy Pink / Tropical Pink",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DbKFQ7KP6X-"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbKFQ7KP6X-/"
+      ],
+      "publicSizes": [
+        "36-48"
+      ],
+      "publicColors": [
+        "Shy Pink",
+        "Tropical Pink"
+      ],
+      "notes": "Price available only by DM.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DbKFQ7KP6X-/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "8d18c434b2562f35da6e204fa53641ad21aed918ba0c062ade2fab51da098a39"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Shy Pink",
+          "options": {
+            "Color": "Shy Pink"
+          },
+          "priceMnt": 269000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Tropical Pink",
+          "options": {
+            "Color": "Tropical Pink"
+          },
+          "priceMnt": 269000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "new-balance-1906r-silver",
+      "name": "New Balance 1906R Silver",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DbqV3cGRGNf"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbqV3cGRGNf/"
+      ],
+      "publicSizes": [
+        "36-45"
+      ],
+      "publicColors": [
+        "silver"
+      ],
+      "notes": "Price available only by DM.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DbqV3cGRGNf/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "b97374c87b03dd06108ed4c4f723d6a438c6fa35fd9d0b757715c4f6c8ff1e4e"
+        }
+      ],
+      "variants": [
+        {
+          "name": "silver",
+          "options": {
+            "Color": "silver"
+          },
+          "priceMnt": 209000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "new-balance-530",
+      "name": "New Balance 530",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DbqWCSix7GQ",
+        "DbqVmX9RzoK"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbqWCSix7GQ/",
+        "https://www.instagram.com/reel/DbqVmX9RzoK/"
+      ],
+      "publicSizes": [
+        "36-45",
+        "36-40"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DbqWCSix7GQ/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "9bd00543f8eb931e59eb8c63a4a1c91214f972d65bb37a1452c37a411ca71ee6"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DbqVmX9RzoK/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "684298c33ee75dd0368dfc541e01c76072eb22d712e6c18164c9e5db5e2761e0"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Silver Metallic",
+          "options": {
+            "Colorway": "Silver Metallic"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Silver Polka Dot",
+          "options": {
+            "Colorway": "Silver Polka Dot"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "new-balance-kids-white-black",
+      "name": "New Balance Kids White/Black",
+      "categorySlug": "kids-sneakers",
+      "sourceCodes": [
+        "DbsQkqEqykk"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbsQkqEqykk/"
+      ],
+      "publicSizes": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DbsQkqEqykk/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "68573e76dd28616ecee60a03c758f912ac71885ade26b96dc2aad324f8663a8f"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Size 26",
+          "options": {
+            "Size": "26"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 27",
+          "options": {
+            "Size": "27"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 28",
+          "options": {
+            "Size": "28"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 29",
+          "options": {
+            "Size": "29"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 30",
+          "options": {
+            "Size": "30"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 31",
+          "options": {
+            "Size": "31"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 32",
+          "options": {
+            "Size": "32"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Size 33",
+          "options": {
+            "Size": "33"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-air-force-1-low-triple-white-black",
+      "name": "Nike Air Force 1 Low Triple White & Black",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DJHOcX1vxjY"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DJHOcX1vxjY/"
+      ],
+      "publicSizes": [
+        "36",
+        "37.5",
+        "38",
+        "39",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "publicColors": [
+        "white",
+        "black"
+      ],
+      "notes": "Price available only by DM.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DJHOcX1vxjY/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "42506090091cf76aa19bffc2195416730895794fbd7ba39944d3ef14a972fae2"
+        }
+      ],
+      "variants": [
+        {
+          "name": "white / Size 36",
+          "options": {
+            "Color": "white",
+            "Size": "36"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 37.5",
+          "options": {
+            "Color": "white",
+            "Size": "37.5"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 38",
+          "options": {
+            "Color": "white",
+            "Size": "38"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 39",
+          "options": {
+            "Color": "white",
+            "Size": "39"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 40",
+          "options": {
+            "Color": "white",
+            "Size": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 41",
+          "options": {
+            "Color": "white",
+            "Size": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 42",
+          "options": {
+            "Color": "white",
+            "Size": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 43",
+          "options": {
+            "Color": "white",
+            "Size": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 44",
+          "options": {
+            "Color": "white",
+            "Size": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "white / Size 45",
+          "options": {
+            "Color": "white",
+            "Size": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 36",
+          "options": {
+            "Color": "black",
+            "Size": "36"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 37.5",
+          "options": {
+            "Color": "black",
+            "Size": "37.5"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 38",
+          "options": {
+            "Color": "black",
+            "Size": "38"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 39",
+          "options": {
+            "Color": "black",
+            "Size": "39"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 40",
+          "options": {
+            "Color": "black",
+            "Size": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 41",
+          "options": {
+            "Color": "black",
+            "Size": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 42",
+          "options": {
+            "Color": "black",
+            "Size": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 43",
+          "options": {
+            "Color": "black",
+            "Size": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 44",
+          "options": {
+            "Color": "black",
+            "Size": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "black / Size 45",
+          "options": {
+            "Color": "black",
+            "Size": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "nike-shox-z-se-rose-burgundy-crush",
+      "name": "Nike Shox Z SE Rose Burgundy Crush",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DaNrTQUvxnk"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DaNrTQUvxnk/"
+      ],
+      "publicSizes": [
+        "37.5",
+        "38"
+      ],
+      "publicColors": [
+        "Rose Burgundy Crush"
+      ],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DaNrTQUvxnk/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "2a72b4644bb8882dcc4310fc7a58d04eb1db136309e1797fcaf213a4f0e51d1b"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Rose Burgundy Crush / Size 37.5",
+          "options": {
+            "Color": "Rose Burgundy Crush",
+            "Size": "37.5"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Rose Burgundy Crush / Size 38",
+          "options": {
+            "Color": "Rose Burgundy Crush",
+            "Size": "38"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "salomon-xt-whisper",
+      "name": "Salomon XT-Whisper",
+      "categorySlug": "sneakers",
+      "sourceCodes": [
+        "DZ5BxsPvI1r",
+        "DZ2jA-tPyPq",
+        "DZ2gL7mPmKr",
+        "DZ2gDmxv61q",
+        "DZ2f9-1vppc",
+        "DZ2fzn9v1xw",
+        "DZ2fuMBvbxf",
+        "DZ2fmyGvRYn",
+        "DZ2feQMvm87"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DZ5BxsPvI1r/",
+        "https://www.instagram.com/reel/DZ2jA-tPyPq/",
+        "https://www.instagram.com/reel/DZ2gL7mPmKr/",
+        "https://www.instagram.com/reel/DZ2gDmxv61q/",
+        "https://www.instagram.com/reel/DZ2f9-1vppc/",
+        "https://www.instagram.com/reel/DZ2fzn9v1xw/",
+        "https://www.instagram.com/reel/DZ2fuMBvbxf/",
+        "https://www.instagram.com/reel/DZ2fmyGvRYn/",
+        "https://www.instagram.com/reel/DZ2feQMvm87/"
+      ],
+      "publicSizes": [
+        "36",
+        "39",
+        "38",
+        "37",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "publicColors": [],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ5BxsPvI1r/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "aef7a5ade4fa48f09855557be8a5bd2e28bdfe26336dc0719daf48142844ee44"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ2jA-tPyPq/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "sha256": "5cf31673f915f26f6691d0deba23f8b5d33816d0bce738a8d909966877e4cae4"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ2gL7mPmKr/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "186ffef82d4052cfea99818e2f31f85f058a52f8078eaf8c5ad64d78e08db1c1"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ2gDmxv61q/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "cc4e2d0f93343d515ad1151d3d532b9ab7c8f084d7e5e90ebac2e2e4fde5a239"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ2f9-1vppc/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "5e58afaadf9044eee249c833d33993f9ff0f6c35b65c89ed6a37c5f87eef8721"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ2fzn9v1xw/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "6bdd0d5df4e68f6d9de9a8da14f84e524857970027c5d792ae74850eda45cd21"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ2fuMBvbxf/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "597445063e535ff23f1ace3d5dac919ca54928c49513ab322586243df5af6a04"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ2fmyGvRYn/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "0c4b52e374cdf231edd4a2c4a011bb1f25d8ffa07fec049bafa723a6e36de180"
+        },
+        {
+          "sourcePath": ".private/catalog-images/hk-concept-store/DZ2feQMvm87/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "sha256": "d2106f911a8b3ff8b649122f250bee59401f6b816148b5a50c8fad7540ecd6bd"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Void Green/Black",
+          "options": {
+            "Colorway": "Void Green/Black"
+          },
+          "priceMnt": 229000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Pink/Orange/Black",
+          "options": {
+            "Colorway": "Pink/Orange/Black"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Sandy Liang Pink/Silver",
+          "options": {
+            "Colorway": "Sandy Liang Pink/Silver"
+          },
+          "priceMnt": 249000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "White/Pink/Black",
+          "options": {
+            "Colorway": "White/Pink/Black"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Gray/Blue",
+          "options": {
+            "Colorway": "Gray/Blue"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Orange/White",
+          "options": {
+            "Colorway": "Orange/White"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Black/Neon Green",
+          "options": {
+            "Colorway": "Black/Neon Green"
+          },
+          "priceMnt": 229000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Void Silver/Gray",
+          "options": {
+            "Colorway": "Void Silver/Gray"
+          },
+          "priceMnt": 229000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    }
+  ],
+  "excludedSourceItems": []
+}

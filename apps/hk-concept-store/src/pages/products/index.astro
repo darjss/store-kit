@@ -1,0 +1,111 @@
+---
+import { commerce } from '@store-kit/commerce'
+import type { ProductListFilters } from '@store-kit/contracts/catalog'
+import { cn } from '@store-kit/ui/utils'
+
+import ProductCard from '~/components/ProductCard.astro'
+import Layout from '~/layouts/Layout.astro'
+import { catalogHref, categoryLabel } from '~/lib/catalog-links'
+import { toPublicImage } from '~/public-image'
+
+const params = Astro.url.searchParams
+const filters: ProductListFilters = {
+  ...(params.get('category') ? { category: params.get('category')! } : {}),
+  ...(params.get('query')?.trim() ? { query: params.get('query')!.trim() } : {}),
+  limit: 50,
+}
+const [result, categories] = await Promise.all([
+  commerce.catalog.listProducts(filters),
+  commerce.catalog.listCategories(),
+])
+if (result.status === 'error') throw new Error('Catalog could not be loaded.')
+const products = result.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const activeCategory = filters.category
+  ? categories.find(category => category.slug === filters.category)
+  : undefined
+const heading = activeCategory ? categoryLabel(activeCategory) : 'Бүх бараа'
+---
+
+<Layout title={heading} description="HK Concept Store-ийн sneaker болон streetwear каталог.">
+  <header class="bg-ink text-white border-ink border-b-2">
+    <div class="mx-auto max-w-[90rem] px-gutter py-10 md:py-14">
+      <div class="flex flex-wrap items-end justify-between gap-5">
+        <h1 class="m-0 text-4xl font-black tracking-[-0.04em] md:text-6xl">{heading}</h1>
+        <p class="bg-lime text-ink border-white m-0 border-2 px-3 py-2 text-sm font-black">{result.value.total} БАРАА</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-[90rem] px-gutter pt-7">
+    <form action="/products" method="get" role="search" class="grid grid-cols-[minmax(0,1fr)_auto] gap-2">
+      {filters.category && <input type="hidden" name="category" value={filters.category} />}
+      <label class="sr-only" for="catalog-search">Бараа хайх</label>
+      <input
+        class="border-ink bg-panel min-h-13 min-w-0 border-2 px-4 text-base font-bold placeholder:text-muted"
+        id="catalog-search"
+        name="query"
+        value={filters.query ?? ''}
+        placeholder="Nike, Salomon, New Balance…"
+        autocomplete="off"
+      />
+      <button class="bg-accent text-on-accent hover:bg-lime border-ink min-h-13 cursor-pointer border-2 px-5 font-black md:px-8" type="submit">
+        ХАЙХ
+      </button>
+    </form>
+
+    <nav class="mt-4 flex gap-2 overflow-x-auto pb-2 [scrollbar-width:none]" aria-label="Ангиллаар шүүх">
+      <a
+        class={cn(
+          'border-ink shrink-0 border-2 px-4 py-2.5 text-sm font-black no-underline',
+          !filters.category ? 'bg-ink text-white' : 'bg-panel hover:bg-lime',
+        )}
+        href={catalogHref(params, { category: undefined })}
+        aria-current={!filters.category ? 'page' : undefined}
+      >
+        Бүгд
+      </a>
+      {categories.map(category => (
+        <a
+          class={cn(
+            'border-ink shrink-0 border-2 px-4 py-2.5 text-sm font-black no-underline',
+            filters.category === category.slug ? 'bg-lime text-ink' : 'bg-panel hover:bg-lime',
+          )}
+          href={catalogHref(params, { category: category.slug })}
+          aria-current={filters.category === category.slug ? 'page' : undefined}
+        >
+          {categoryLabel(category)}
+        </a>
+      ))}
+    </nav>
+
+    {
+      filters.query && (
+        <p class="border-ink mt-5 border-y-2 py-3 text-sm font-bold">
+          {`“${filters.query}” хайлтын үр дүн · `}
+          <a class="bg-lime px-1 font-black" href={catalogHref(params, { query: undefined })}>арилгах</a>
+        </p>
+      )
+    }
+
+    {
+      products.length === 0 ? (
+        <div class="bg-panel border-ink mt-8 grid min-h-72 place-items-center gap-3 border-2 p-8 text-center">
+          <div>
+            <p class="m-0 text-xl font-black">Тохирох бараа олдсонгүй.</p>
+            <p class="text-muted mt-2 mb-5">Өөр нэрээр хайх эсвэл бүх барааг үзнэ үү.</p>
+            <a href="/products" class="bg-lime border-ink inline-flex min-h-11 items-center border-2 px-5 text-sm font-black no-underline">
+              Бүх бараа
+            </a>
+          </div>
+        </div>
+      ) : (
+        <div class="mt-8 grid grid-cols-2 gap-x-4 gap-y-9 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-6">
+          {products.map((product, index) => <ProductCard product={product} index={index} />)}
+        </div>
+      )
+    }
+  </div>
+</Layout>

@@ -1,0 +1,1182 @@
+{
+  "brands": [],
+  "categories": [
+    {
+      "id": "cat_5pm9zd6xpy8f2as6frjkcq7qjy",
+      "slug": "sneakers",
+      "name": "Sneakers",
+      "description": null,
+      "sortOrder": 10,
+      "active": true
+    },
+    {
+      "id": "cat_229y33kyy08gbb7j9q0tdwxf3d",
+      "slug": "kids-sneakers",
+      "name": "Kids’ Sneakers",
+      "description": null,
+      "sortOrder": 20,
+      "active": true
+    },
+    {
+      "id": "cat_29t662dqry8cxbpqp1ktcpc31a",
+      "slug": "tracksuits",
+      "name": "Tracksuits",
+      "description": null,
+      "sortOrder": 30,
+      "active": true
+    },
+    {
+      "id": "cat_2y03zbkh0g9ccst3vm5gznvgd7",
+      "slug": "sets",
+      "name": "Clothing Sets",
+      "description": null,
+      "sortOrder": 40,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_661fszkbh38khbv3ehx2h5kfwj",
+      "slug": "adidas-samba-kids-white-blue",
+      "categorySlug": "kids-sneakers",
+      "name": "Adidas Samba Kids White/Blue",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_082tt9sjv79hh9v9ygeddsrm5j",
+          "source": "data/images/catalog/adidas-samba-kids-white-blue/1.jpg",
+          "r2Key": "products/hk-concept-store/adidas-samba-kids-white-blue/351eb333713a51bf6eaae9959e8343af6b0d9c8f3a72918e38199578c6f58bc0.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Adidas Samba Kids White/Blue product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_3axysyymew8edvhcgb9t6deztf",
+          "sku": "HKC-ADIDAS-SAMBA-KIDS-WHITE-BLUE-01",
+          "name": "Хэмжээ 22",
+          "options": {
+            "Хэмжээ": "22"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_2p06rhn2g794s8qgyhw7eyws2x",
+      "slug": "adidas-samba-kids-white-red",
+      "categorySlug": "kids-sneakers",
+      "name": "Adidas Samba Kids White/Red",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_1k0gk0wffn9yg9x58865561p6v",
+          "source": "data/images/catalog/adidas-samba-kids-white-red/1.jpg",
+          "r2Key": "products/hk-concept-store/adidas-samba-kids-white-red/2c8f24f0b186fbe5972854fcb673bae74de197dd532e43209111edb9eaca763d.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Adidas Samba Kids White/Red product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_5v51j1hf0b89h8q5f30c0c13vr",
+          "sku": "HKC-ADIDAS-SAMBA-KIDS-WHITE-RED-01",
+          "name": "white/red / Хэмжээ 26",
+          "options": {
+            "Өнгө": "white/red",
+            "Хэмжээ": "26"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_62qz2tcg0e9s29vkyn7qxcb5x2",
+          "sku": "HKC-ADIDAS-SAMBA-KIDS-WHITE-RED-02",
+          "name": "white/red / Хэмжээ 27",
+          "options": {
+            "Өнгө": "white/red",
+            "Хэмжээ": "27"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5942c2ktdv81f8433shdgmewds",
+          "sku": "HKC-ADIDAS-SAMBA-KIDS-WHITE-RED-03",
+          "name": "white/red / Хэмжээ 28",
+          "options": {
+            "Өнгө": "white/red",
+            "Хэмжээ": "28"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_31b9tp72ty9a3b07zfzb861tdt",
+          "sku": "HKC-ADIDAS-SAMBA-KIDS-WHITE-RED-04",
+          "name": "white/red / Хэмжээ 29",
+          "options": {
+            "Өнгө": "white/red",
+            "Хэмжээ": "29"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1ake0fnawg9hpr8m4fs4150dce",
+          "sku": "HKC-ADIDAS-SAMBA-KIDS-WHITE-RED-05",
+          "name": "white/red / Хэмжээ 30",
+          "options": {
+            "Өнгө": "white/red",
+            "Хэмжээ": "30"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_45vpcr26bb8hz95an02bmxrjpa",
+          "sku": "HKC-ADIDAS-SAMBA-KIDS-WHITE-RED-06",
+          "name": "white/red / Хэмжээ 31",
+          "options": {
+            "Өнгө": "white/red",
+            "Хэмжээ": "31"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2j3btdsm0p9pzvcxmjhdv4fjxt",
+          "sku": "HKC-ADIDAS-SAMBA-KIDS-WHITE-RED-07",
+          "name": "white/red / Хэмжээ 32",
+          "options": {
+            "Өнгө": "white/red",
+            "Хэмжээ": "32"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 70,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_5mzsnrhjgh8rv9tvnwdz4rghym",
+      "slug": "corteiz-royale-superior-tracksuit",
+      "categorySlug": "tracksuits",
+      "name": "Corteiz Royale Superior Tracksuit",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2wf5arn99s8sqraeptjsvyrabt",
+          "source": "data/images/catalog/corteiz-royale-superior-tracksuit/1.jpg",
+          "r2Key": "products/hk-concept-store/corteiz-royale-superior-tracksuit/759fbbcb2d0d472534cf8a3edc071df42d251117a1c26c504730f84dd547ab7a.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Corteiz Royale Superior Tracksuit product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_35bxwpbg4f83zta6p4pczxhznf",
+          "sku": "HKC-CORTEIZ-ROYALE-SUPERIOR-TRACKSUIT-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 229000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_4914jdhbpr8x78rerrxjbjast0",
+      "slug": "corteiz-royale-superior-tracksuit-and-tee",
+      "categorySlug": "sets",
+      "name": "Corteiz Royale Superior Tracksuit and Tee",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2nwp2ax96m8ha9wjzgrx1wyf6g",
+          "source": "data/images/catalog/corteiz-royale-superior-tracksuit-and-tee/1.jpg",
+          "r2Key": "products/hk-concept-store/corteiz-royale-superior-tracksuit-and-tee/19f94eb0f1f50cf1b8fb9fbb389a497acf1fc3dffe8abea118cf6e22e70b0217.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Corteiz Royale Superior Tracksuit and Tee product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_13ctyeyd8t899rrrd5hk4tf6y2",
+          "sku": "HKC-CORTEIZ-ROYALE-SUPERIOR-TRACKSUIT-AND-TEE-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 279000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1s1a7135ky9fbrkps2hwadkyd6",
+      "slug": "jordan-1-low-travis-scott-shy-pink-tropical-pink",
+      "categorySlug": "sneakers",
+      "name": "Jordan 1 Low Travis Scott Shy Pink / Tropical Pink",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5hcf4mnyxg8dq8kfsw8tr0k9g5",
+          "source": "data/images/catalog/jordan-1-low-travis-scott-shy-pink-tropical-pink/1.jpg",
+          "r2Key": "products/hk-concept-store/jordan-1-low-travis-scott-shy-pink-tropical-pink/8d18c434b2562f35da6e204fa53641ad21aed918ba0c062ade2fab51da098a39.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Jordan 1 Low Travis Scott Shy Pink / Tropical Pink product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7majneqr099zpsn2yjn44nvcm7",
+          "sku": "HKC-JORDAN-1-LOW-TRAVIS-SCOTT-SHY-PINK-TROPICAL-PINK-01",
+          "name": "Shy Pink",
+          "options": {
+            "Өнгө": "Shy Pink"
+          },
+          "priceMnt": 269000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2napc74gsr8era4m3w1ay70akf",
+          "sku": "HKC-JORDAN-1-LOW-TRAVIS-SCOTT-SHY-PINK-TROPICAL-PINK-02",
+          "name": "Tropical Pink",
+          "options": {
+            "Өнгө": "Tropical Pink"
+          },
+          "priceMnt": 269000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_7mbdq4x1ry9rqt9cr1xed0z6r7",
+      "slug": "new-balance-1906r-silver",
+      "categorySlug": "sneakers",
+      "name": "New Balance 1906R Silver",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5sx7sc324d8zy88bkxqdrh9j0a",
+          "source": "data/images/catalog/new-balance-1906r-silver/1.jpg",
+          "r2Key": "products/hk-concept-store/new-balance-1906r-silver/b97374c87b03dd06108ed4c4f723d6a438c6fa35fd9d0b757715c4f6c8ff1e4e.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "New Balance 1906R Silver product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_4g6cz91wr984rb6ypt51esq8ty",
+          "sku": "HKC-NEW-BALANCE-1906R-SILVER-01",
+          "name": "silver",
+          "options": {
+            "Өнгө": "silver"
+          },
+          "priceMnt": 209000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1qv0fq603m8zesy7ctdb8k4a04",
+      "slug": "new-balance-530",
+      "categorySlug": "sneakers",
+      "name": "New Balance 530",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_0060hgx9kz904b8np00qkpysc3",
+          "source": "data/images/catalog/new-balance-530/1.jpg",
+          "r2Key": "products/hk-concept-store/new-balance-530/9bd00543f8eb931e59eb8c63a4a1c91214f972d65bb37a1452c37a411ca71ee6.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "New Balance 530 product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_1q8c634dv88sk9fk37wavgkdz3",
+          "source": "data/images/catalog/new-balance-530/2.jpg",
+          "r2Key": "products/hk-concept-store/new-balance-530/684298c33ee75dd0368dfc541e01c76072eb22d712e6c18164c9e5db5e2761e0.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "New Balance 530 product image 2",
+          "sortOrder": 20
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1djwgt530t99wvhzj52y3fdyv7",
+          "sku": "HKC-NEW-BALANCE-530-01",
+          "name": "Silver Metallic",
+          "options": {
+            "Өнгө": "Silver Metallic"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7sdxp69b5x856tr1k2b01crgjv",
+          "sku": "HKC-NEW-BALANCE-530-02",
+          "name": "Silver Polka Dot",
+          "options": {
+            "Өнгө": "Silver Polka Dot"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_5fq5rd2d8c9m3r8cpg13xpkw68",
+      "slug": "new-balance-kids-white-black",
+      "categorySlug": "kids-sneakers",
+      "name": "New Balance Kids White/Black",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_7e62vrma9h9rab424zpx8n2ht1",
+          "source": "data/images/catalog/new-balance-kids-white-black/1.jpg",
+          "r2Key": "products/hk-concept-store/new-balance-kids-white-black/68573e76dd28616ecee60a03c758f912ac71885ade26b96dc2aad324f8663a8f.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "New Balance Kids White/Black product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7qmqkaa32k9fna6h8ws349zxzx",
+          "sku": "HKC-NEW-BALANCE-KIDS-WHITE-BLACK-01",
+          "name": "Хэмжээ 26",
+          "options": {
+            "Хэмжээ": "26"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4k73yv5gbm84kbc8dggzdjjye7",
+          "sku": "HKC-NEW-BALANCE-KIDS-WHITE-BLACK-02",
+          "name": "Хэмжээ 27",
+          "options": {
+            "Хэмжээ": "27"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_51j9yydyfn9vbbch44npwc03mz",
+          "sku": "HKC-NEW-BALANCE-KIDS-WHITE-BLACK-03",
+          "name": "Хэмжээ 28",
+          "options": {
+            "Хэмжээ": "28"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6avfy0bxdy9afa8wg5hzygdy17",
+          "sku": "HKC-NEW-BALANCE-KIDS-WHITE-BLACK-04",
+          "name": "Хэмжээ 29",
+          "options": {
+            "Хэмжээ": "29"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4pgmvddcnr96vt62n3aq80f8dn",
+          "sku": "HKC-NEW-BALANCE-KIDS-WHITE-BLACK-05",
+          "name": "Хэмжээ 30",
+          "options": {
+            "Хэмжээ": "30"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4srn4aydgc9a7bh4nzysxetv84",
+          "sku": "HKC-NEW-BALANCE-KIDS-WHITE-BLACK-06",
+          "name": "Хэмжээ 31",
+          "options": {
+            "Хэмжээ": "31"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0r45z6sfar9w386v9nbgjg9kvq",
+          "sku": "HKC-NEW-BALANCE-KIDS-WHITE-BLACK-07",
+          "name": "Хэмжээ 32",
+          "options": {
+            "Хэмжээ": "32"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 70,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5gvrwmfztx97c9vndrnn3r4qk1",
+          "sku": "HKC-NEW-BALANCE-KIDS-WHITE-BLACK-08",
+          "name": "Хэмжээ 33",
+          "options": {
+            "Хэмжээ": "33"
+          },
+          "priceMnt": 140000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 80,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_7yb0npgq2t8658mhays4a3jpex",
+      "slug": "nike-air-force-1-low-triple-white-black",
+      "categorySlug": "sneakers",
+      "name": "Nike Air Force 1 Low Triple White & Black",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_4p79szhz5z9f29vhyh1fctv3bz",
+          "source": "data/images/catalog/nike-air-force-1-low-triple-white-black/1.jpg",
+          "r2Key": "products/hk-concept-store/nike-air-force-1-low-triple-white-black/42506090091cf76aa19bffc2195416730895794fbd7ba39944d3ef14a972fae2.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Nike Air Force 1 Low Triple White & Black product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_4bjj20gy6d89ytmha6reb8twp2",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-01",
+          "name": "white / Хэмжээ 36",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "36"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_235jbw0pcw9cqr4admq7r0fqx4",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-02",
+          "name": "white / Хэмжээ 37.5",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "37.5"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4fkthssakq9838ta5gysme3gxj",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-03",
+          "name": "white / Хэмжээ 38",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4s7wn0ttxt9xxbfpddc46d4c0d",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-04",
+          "name": "white / Хэмжээ 39",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "39"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3g5fjmdb909f5ac10dmn3t11zz",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-05",
+          "name": "white / Хэмжээ 40",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3m20jr93za81w80jkb100ephre",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-06",
+          "name": "white / Хэмжээ 41",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6zza5983y08v88wwm4axn68k0c",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-07",
+          "name": "white / Хэмжээ 42",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 70,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4tvd7m7jd49gjvrstkhvxyrkh1",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-08",
+          "name": "white / Хэмжээ 43",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 80,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2wc47ze4c99dcrmph9z099gmxk",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-09",
+          "name": "white / Хэмжээ 44",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 90,
+          "imageKeys": []
+        },
+        {
+          "id": "var_04n92g1w7q8nbbkwcm6dym7bec",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-10",
+          "name": "white / Хэмжээ 45",
+          "options": {
+            "Өнгө": "white",
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 100,
+          "imageKeys": []
+        },
+        {
+          "id": "var_71dtznysbw9jdtct6qa1bamc5e",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-11",
+          "name": "black / Хэмжээ 36",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "36"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 110,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4kwnysjzd98efbezp3yefvryac",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-12",
+          "name": "black / Хэмжээ 37.5",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "37.5"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 120,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3vjqcex2nr8r2s7f1dh9wfc9z7",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-13",
+          "name": "black / Хэмжээ 38",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 130,
+          "imageKeys": []
+        },
+        {
+          "id": "var_26sa7tb4tf9rxacavh24ep2xv6",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-14",
+          "name": "black / Хэмжээ 39",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "39"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 140,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3vg2cnhvq786jsk7ce8w0pgjbg",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-15",
+          "name": "black / Хэмжээ 40",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 150,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2xztaw0qhr8zkvacdtsd09zhwg",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-16",
+          "name": "black / Хэмжээ 41",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 160,
+          "imageKeys": []
+        },
+        {
+          "id": "var_485hpre1j58mdrbt9vqf5ntenm",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-17",
+          "name": "black / Хэмжээ 42",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 170,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5km300f7k39xr9v29gt2r2h6k3",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-18",
+          "name": "black / Хэмжээ 43",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 180,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0zbpdtepbs8gvsnb4t1vdd6yyr",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-19",
+          "name": "black / Хэмжээ 44",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 190,
+          "imageKeys": []
+        },
+        {
+          "id": "var_49j1awfc2k8xjs5k50wbfvw52k",
+          "sku": "HKC-NIKE-AIR-FORCE-1-LOW-TRIPLE-WHITE-BLACK-20",
+          "name": "black / Хэмжээ 45",
+          "options": {
+            "Өнгө": "black",
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 200,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_5cr3yz107c9f2stbp8zqbgz60f",
+      "slug": "nike-shox-z-se-rose-burgundy-crush",
+      "categorySlug": "sneakers",
+      "name": "Nike Shox Z SE Rose Burgundy Crush",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2mgj2jy1zz81qvz33e8mtv7h4w",
+          "source": "data/images/catalog/nike-shox-z-se-rose-burgundy-crush/1.jpg",
+          "r2Key": "products/hk-concept-store/nike-shox-z-se-rose-burgundy-crush/2a72b4644bb8882dcc4310fc7a58d04eb1db136309e1797fcaf213a4f0e51d1b.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Nike Shox Z SE Rose Burgundy Crush product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_0af33xj2v895ttyzehvykeeh8w",
+          "sku": "HKC-NIKE-SHOX-Z-SE-ROSE-BURGUNDY-CRUSH-01",
+          "name": "Rose Burgundy Crush / Хэмжээ 37.5",
+          "options": {
+            "Өнгө": "Rose Burgundy Crush",
+            "Хэмжээ": "37.5"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_79wg0bj4xb9vb9rsy383c7z2rw",
+          "sku": "HKC-NIKE-SHOX-Z-SE-ROSE-BURGUNDY-CRUSH-02",
+          "name": "Rose Burgundy Crush / Хэмжээ 38",
+          "options": {
+            "Өнгө": "Rose Burgundy Crush",
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_37bdhfva9q9h8rk12wan7n0m33",
+      "slug": "salomon-xt-whisper",
+      "categorySlug": "sneakers",
+      "name": "Salomon XT-Whisper",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2kjzbj4m6m9tvthmaa7k8ete5k",
+          "source": "data/images/catalog/salomon-xt-whisper/1.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/aef7a5ade4fa48f09855557be8a5bd2e28bdfe26336dc0719daf48142844ee44.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Salomon XT-Whisper product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_6wy1tfcwy29c6v646hzg5qj17w",
+          "source": "data/images/catalog/salomon-xt-whisper/2.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/5cf31673f915f26f6691d0deba23f8b5d33816d0bce738a8d909966877e4cae4.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Salomon XT-Whisper product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_0j93vmc07v999rkeqfhrr97nm1",
+          "source": "data/images/catalog/salomon-xt-whisper/3.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/186ffef82d4052cfea99818e2f31f85f058a52f8078eaf8c5ad64d78e08db1c1.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-Whisper product image 3",
+          "sortOrder": 30
+        },
+        {
+          "id": "img_7k4vvr1m2r8qarxn4z75h48q30",
+          "source": "data/images/catalog/salomon-xt-whisper/4.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/cc4e2d0f93343d515ad1151d3d532b9ab7c8f084d7e5e90ebac2e2e4fde5a239.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-Whisper product image 4",
+          "sortOrder": 40
+        },
+        {
+          "id": "img_12bydasvd99j5b8p3j96pcbkjp",
+          "source": "data/images/catalog/salomon-xt-whisper/5.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/5e58afaadf9044eee249c833d33993f9ff0f6c35b65c89ed6a37c5f87eef8721.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-Whisper product image 5",
+          "sortOrder": 50
+        },
+        {
+          "id": "img_52v73m403y9pmr1tjtc7z3779p",
+          "source": "data/images/catalog/salomon-xt-whisper/6.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/6bdd0d5df4e68f6d9de9a8da14f84e524857970027c5d792ae74850eda45cd21.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-Whisper product image 6",
+          "sortOrder": 60
+        },
+        {
+          "id": "img_1rqfasy2dt89495g1d86sp00yp",
+          "source": "data/images/catalog/salomon-xt-whisper/7.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/597445063e535ff23f1ace3d5dac919ca54928c49513ab322586243df5af6a04.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-Whisper product image 7",
+          "sortOrder": 70
+        },
+        {
+          "id": "img_3kvwv3zc7a8cy8smtg33qkb1yc",
+          "source": "data/images/catalog/salomon-xt-whisper/8.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/0c4b52e374cdf231edd4a2c4a011bb1f25d8ffa07fec049bafa723a6e36de180.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-Whisper product image 8",
+          "sortOrder": 80
+        },
+        {
+          "id": "img_5kt0ptep6d8fc86ere3tntmjx8",
+          "source": "data/images/catalog/salomon-xt-whisper/9.jpg",
+          "r2Key": "products/hk-concept-store/salomon-xt-whisper/d2106f911a8b3ff8b649122f250bee59401f6b816148b5a50c8fad7540ecd6bd.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-Whisper product image 9",
+          "sortOrder": 90
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_612zaknn2k8e3953mfq7ep9vvj",
+          "sku": "HKC-SALOMON-XT-WHISPER-01",
+          "name": "Void Green/Black",
+          "options": {
+            "Өнгө": "Void Green/Black"
+          },
+          "priceMnt": 229000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_791kradxc48stb3r0c3m18h6kj",
+          "sku": "HKC-SALOMON-XT-WHISPER-02",
+          "name": "Pink/Orange/Black",
+          "options": {
+            "Өнгө": "Pink/Orange/Black"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7hjnda7wh69fga92z6vp1hd96s",
+          "sku": "HKC-SALOMON-XT-WHISPER-03",
+          "name": "Sandy Liang Pink/Silver",
+          "options": {
+            "Өнгө": "Sandy Liang Pink/Silver"
+          },
+          "priceMnt": 249000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6xbxgdzn0882xvx9zqwjvsbr03",
+          "sku": "HKC-SALOMON-XT-WHISPER-04",
+          "name": "White/Pink/Black",
+          "options": {
+            "Өнгө": "White/Pink/Black"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2zhtp89aar9n19v4krg9354w2e",
+          "sku": "HKC-SALOMON-XT-WHISPER-05",
+          "name": "Gray/Blue",
+          "options": {
+            "Өнгө": "Gray/Blue"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0s59ef8p7k9d8vtj7nnyzm95v1",
+          "sku": "HKC-SALOMON-XT-WHISPER-06",
+          "name": "Orange/White",
+          "options": {
+            "Өнгө": "Orange/White"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6jf7m730k28zwtj1vf4t7fcybk",
+          "sku": "HKC-SALOMON-XT-WHISPER-07",
+          "name": "Black/Neon Green",
+          "options": {
+            "Өнгө": "Black/Neon Green"
+          },
+          "priceMnt": 229000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 70,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7tchhysx4w85htt5czpa5wnwz5",
+          "sku": "HKC-SALOMON-XT-WHISPER-08",
+          "name": "Void Silver/Gray",
+          "options": {
+            "Өнгө": "Void Silver/Gray"
+          },
+          "priceMnt": 229000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 80,
+          "imageKeys": []
+        }
+      ]
+    }
+  ]
+}

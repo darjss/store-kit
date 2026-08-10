@@ -1,0 +1,84 @@
+---
+import { commerce } from '@store-kit/commerce'
+
+import { PurchasePanel } from '~/components/PurchasePanel'
+import Layout from '~/layouts/Layout.astro'
+import { categoryLabel } from '~/lib/catalog-links'
+import { toPublicImage } from '~/public-image'
+
+const result = await commerce.catalog.getProduct(Astro.params.slug ?? '')
+if (result.status === 'error') return new Response(null, { status: 404 })
+
+const product = result.value
+const purchaseProduct = { ...product, images: product.images.map(toPublicImage) }
+const detailLabels: Record<string, string> = {
+  material: 'Материал',
+  fabric: 'Даавуу',
+  fit: 'Загвар',
+  care: 'Арчлал',
+  madeIn: 'Үйлдвэрлэсэн',
+  weightGrams: 'Жин',
+}
+const detailEntries = Object.entries(product.details ?? {}).filter(
+  ([, value]) => value !== null && value !== undefined && value !== '',
+)
+const formatDetail = (value: unknown) => {
+  if (Array.isArray(value)) return value.join(' · ')
+  if (typeof value === 'boolean') return value ? 'Тийм' : 'Үгүй'
+  return String(value)
+}
+const categoryName = product.category ? categoryLabel(product.category) : 'Бүх бараа'
+---
+
+<Layout
+  title={product.name}
+  description={product.shortDescription ?? `${product.name} — HK Concept Store`}
+  imagePath={product.images[0] ? toPublicImage(product.images[0]).url : undefined}
+>
+  <div class="mx-auto max-w-[90rem] px-gutter pt-5">
+    <nav class="border-ink mb-7 border-b-2 pb-4 text-sm" aria-label="Зам">
+      <a class="hover:bg-lime inline-flex min-h-11 items-center px-2 font-black no-underline" href={product.category ? `/products?category=${product.category.slug}` : '/products'}>
+        ← {categoryName}
+      </a>
+    </nav>
+
+    <PurchasePanel product={purchaseProduct} client:only="solid-js" />
+
+    <section class="mt-16 grid gap-8 border-ink border-t-2 pt-10 md:grid-cols-[minmax(0,1fr)_390px] md:gap-14" aria-label="Дэлгэрэнгүй">
+      <div>
+        <h2 class="m-0 text-3xl font-black tracking-[-0.03em]">Барааны тухай</h2>
+        {product.shortDescription ? (
+          <p class="mt-5 max-w-[58ch] text-lg leading-relaxed font-semibold text-pretty">{product.shortDescription}</p>
+        ) : (
+          <p class="text-muted mt-5 max-w-[58ch] text-lg leading-relaxed font-semibold text-pretty">
+            Сонгосон өнгө, размераа сагсанд нэмээд демо захиалгын дүнгээ хараарай.
+          </p>
+        )}
+        {product.description && <p class="text-muted mt-4 max-w-[68ch] leading-relaxed text-pretty">{product.description}</p>}
+        {
+          detailEntries.length > 0 && (
+            <dl class="border-ink mt-8 divide-y-2 divide-ink border-2 bg-panel px-5 py-1">
+              {detailEntries.map(([key, value]) => (
+                <div class="grid grid-cols-[130px_minmax(0,1fr)] gap-4 py-3 text-sm">
+                  <dt class="text-muted font-bold">{detailLabels[key] ?? key}</dt>
+                  <dd class="m-0 font-semibold">{formatDetail(value)}</dd>
+                </div>
+              ))}
+            </dl>
+          )
+        }
+      </div>
+      <aside class="bg-lime border-ink street-shadow h-fit border-2 p-5 md:sticky md:top-28">
+        <h2 class="m-0 text-xl font-black">Захиалгын мэдээлэл</h2>
+        <ul class="m-0 mt-4 space-y-3 pl-5 text-sm leading-relaxed font-semibold">
+          <li>Бэлэн үлдэгдлийг сонголт бүрээр харуулна.</li>
+          <li>Зарим размер 7–14 хоногт захиалгаар ирнэ.</li>
+          <li>Энэ хувийн демо төлбөр авахгүй.</li>
+        </ul>
+        <a class="bg-ink text-white mt-5 inline-flex min-h-11 items-center px-4 text-sm font-black no-underline" href="https://www.instagram.com/hkstoremongolia/" target="_blank" rel="noopener noreferrer">
+          Instagram-аар холбогдох ↗
+        </a>
+      </aside>
+    </section>
+  </div>
+</Layout>

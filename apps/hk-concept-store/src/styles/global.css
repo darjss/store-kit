@@ -1,0 +1,99 @@
+@import '@store-kit/ui/styles.css';
+@import '@fontsource-variable/golos-text';
+
+@theme inline {
+  --color-accent: var(--store-accent);
+  --color-on-accent: var(--store-on-accent);
+  --color-ink: var(--store-ink);
+  --color-surface: var(--store-surface);
+  --color-panel: #ffffff;
+  --color-line: color-mix(in oklch, var(--store-ink) 82%, transparent);
+  --color-muted: color-mix(in oklch, var(--store-ink) 66%, var(--store-surface));
+  --color-accent-strong: color-mix(in oklch, var(--store-accent) 82%, var(--store-ink));
+  --color-lime: #caff33;
+  --color-lime-soft: #eaff9f;
+  --color-pink-soft: #ffd4e9;
+
+  --radius-action: var(--store-radius);
+
+  --font-body: 'Golos Text Variable', 'Arial Narrow', Arial, sans-serif;
+
+  --spacing-gutter: clamp(1rem, 3.2vw, 2.5rem);
+  --spacing-nav-clear: calc(4.5rem + env(safe-area-inset-bottom));
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--store-surface);
+    color: var(--store-ink);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 3px solid var(--store-ink);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: #caff33;
+    color: var(--store-ink);
+  }
+}
+
+@utility font-number {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum';
+}
+
+@utility street-shadow {
+  box-shadow: 4px 4px 0 var(--store-ink);
+}
+
+@utility street-shadow-pink {
+  box-shadow: 5px 5px 0 var(--store-accent);
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@utility rise-in {
+  animation: rise-in 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(var(--reveal-index, 0) * 32ms);
+}
+
+[data-sheet-content] {
+  animation: sheet-in 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

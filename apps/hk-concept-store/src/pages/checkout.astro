@@ -1,0 +1,15 @@
+---
+import { CheckoutView } from '~/components/CheckoutView'
+import Layout from '~/layouts/Layout.astro'
+---
+
+<Layout
+  title="Хувийн демо захиалга"
+  description="HK Concept Store-ийн хувийн захиалгын демо. Бодит төлбөр идэвхгүй."
+  cacheHeader="private"
+  noIndex
+>
+  <div class="mx-auto max-w-[90rem] px-gutter pt-8 pb-24">
+    <CheckoutView client:only="solid-js" />
+  </div>
+</Layout>

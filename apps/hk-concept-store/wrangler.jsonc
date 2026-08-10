@@ -1,0 +1,44 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "compatibility_date": "2026-07-21",
+  "compatibility_flags": ["global_fetch_strictly_public", "nodejs_compat"],
+  "name": "hk-concept-store-demo",
+  "main": "@astrojs/cloudflare/entrypoints/server",
+  "cache": {
+    "enabled": true,
+  },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "hk-concept-store-development",
+      "migrations_dir": "../../packages/db/migrations",
+      "migrations_pattern": "../../packages/db/migrations/*/migration.sql",
+    },
+  ],
+  "kv_namespaces": [
+    { "binding": "CACHE" },
+    { "binding": "AUTH_KV" },
+    { "binding": "SESSION" },
+  ],
+  "r2_buckets": [{ "binding": "MEDIA", "bucket_name": "hk-concept-store-development-media" }],
+  "images": { "binding": "IMAGES" },
+  "vars": {
+    "DEPLOYMENT_ENV": "development",
+    "PUBLIC_APP_URL": "https://hk-concept-store-demo.storekit.darjs.dev",
+    "PUBLIC_MEDIA_BASE_URL": "https://hk-concept-store.storekitcdn.darjs.dev/",
+    "QPAY_BASE_URL": "https://merchant.qpay.mn",
+  },
+  "routes": [
+    {
+      "pattern": "hk-concept-store-demo.storekit.darjs.dev",
+      "custom_domain": true,
+    },
+  ],
+  "observability": {
+    "enabled": true,
+  },
+}
