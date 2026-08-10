@@ -1,0 +1,20 @@
+{
+  "id": "huurhun-clothes",
+  "name": "Huurhun Clothes",
+  "publicBaseUrl": "https://huurhun-clothes-demo.storekit.darjs.dev",
+  "brand": {
+    "wordmark": "huurhun clothes"
+  },
+  "theme": {
+    "accent": "#1e3a8a",
+    "ink": "#0a1535",
+    "surface": "#f7f5ec",
+    "radius": "sm"
+  },
+  "contact": {
+    "instagram": "https://www.instagram.com/huurhun_clothes/"
+  },
+  "footer": {
+    "tagline": "Хичээл, хотын өдөр тутмын сонголт"
+  }
+}

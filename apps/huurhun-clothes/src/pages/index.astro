@@ -1,0 +1,190 @@
+---
+import { commerce } from '@store-kit/commerce'
+import { formatMnt } from '@store-kit/storefront/format'
+
+import ProductCard from '~/components/ProductCard.astro'
+import ProductImage from '~/components/ProductImage.astro'
+import Layout from '~/layouts/Layout.astro'
+import { categoryName } from '~/lib/catalog-copy'
+import { store } from '~/lib/store'
+import { toPublicImage } from '~/public-image'
+
+const [productsResult, categories] = await Promise.all([
+  commerce.catalog.listProducts({ limit: 12, sort: 'recent' }),
+  commerce.catalog.listCategories(),
+])
+if (productsResult.status === 'error') throw new Error('Catalog could not be loaded.')
+
+const products = productsResult.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const hero = products.find(product => product.slug === 'salomon-xt-6') ?? products[0]
+const collageSlugs = ['new-balance-backpack', 'compact-digital-camera', 'salomon-logo-t-shirt']
+const collage = collageSlugs.flatMap(slug => {
+  const product = products.find(item => item.slug === slug)
+  return product ? [product] : []
+})
+const picks = products.filter(product =>
+  ['new-balance-9060-pink-gray', 'printed-backpack', 'bow-ballerina-flats'].includes(product.slug),
+)
+const priceOf = (product: (typeof products)[number]) => product.variants[0]?.priceMnt ?? 0
+const collageClasses = [
+  'left-0 top-8 w-[52%] -rotate-3 md:top-12',
+  'right-0 top-0 w-[48%] rotate-2',
+  'right-[10%] bottom-0 w-[45%] -rotate-2',
+]
+---
+
+<Layout title={store.name} description="Хичээл болон хотын өдөр тутмын пүүз, цүнх, хувцас.">
+  {
+    hero ? (
+      <section class="navy-grid text-surface overflow-hidden border-b-2 border-ink">
+        <div class="mx-auto grid min-h-[42rem] max-w-7xl gap-12 px-gutter py-12 md:min-h-[44rem] md:grid-cols-[0.9fr_1.1fr] md:items-center md:py-16">
+          <div class="relative z-10 max-w-xl">
+            <p class="m-0 inline-block -rotate-2 bg-surface px-3 py-2 text-sm font-black text-ink">
+              UB · SCHOOL / STREET
+            </p>
+            <h1 class="mt-7 mb-0 text-[clamp(3.3rem,8vw,6rem)] leading-[0.9] font-black tracking-[-0.04em] text-balance">
+              Хичээлээс хойших шинэ сонголт.
+            </h1>
+            <p class="mt-7 max-w-[48ch] text-base leading-relaxed font-medium text-surface/80 md:text-lg">
+              Пүүз, цүнх, камер, хувцсыг нэг дороос үзээрэй. Өдөр бүр өмсөхөд амар, өөрийнхөөрөө хослуулахад бэлэн.
+            </p>
+            <div class="mt-8 flex flex-wrap items-center gap-3">
+              <a
+                href="/products"
+                class="hard-shadow inline-flex min-h-12 items-center bg-surface px-6 py-3 font-extrabold text-ink no-underline transition-transform hover:-translate-y-0.5 motion-reduce:transition-none"
+              >
+                Бүх бараа үзэх →
+              </a>
+              <a
+                href={`/products/${hero.slug}`}
+                class="inline-flex min-h-12 items-center border-2 border-surface/55 px-5 py-3 font-bold text-surface no-underline hover:border-surface"
+              >
+                {hero.name}
+              </a>
+            </div>
+          </div>
+
+          <div class="relative mx-auto h-[31rem] w-full max-w-xl md:h-[36rem]" aria-label="Шинэ барааны эвлүүлэг">
+            {collage.map((product, index) => {
+              const image = product.images[0]
+              return image ? (
+                <a
+                  href={`/products/${product.slug}`}
+                  class={`hard-shadow absolute block border-4 border-surface bg-surface p-2 text-ink no-underline ${collageClasses[index]}`}
+                >
+                  <ProductImage
+                    image={image}
+                    layout="card"
+                    class="aspect-[4/5] w-full object-cover"
+                    priority={index === 0}
+                  />
+                  <span class="mt-2 flex items-center justify-between gap-2 text-xs font-extrabold">
+                    <span class="truncate">{product.name}</span>
+                    <span class="font-number shrink-0">{formatMnt(priceOf(product))}</span>
+                  </span>
+                </a>
+              ) : null
+            })}
+            <a
+              href={`/products/${hero.slug}`}
+              class="absolute bottom-6 left-[4%] z-10 -rotate-3 bg-stamp px-4 py-3 text-sm font-black text-white no-underline hard-shadow"
+            >
+              XT-6 · {formatMnt(priceOf(hero))}
+            </a>
+          </div>
+        </div>
+      </section>
+    ) : (
+      <section class="bg-ink text-surface px-gutter py-24 text-center">
+        <h1 class="m-0 text-4xl font-black">huurhun clothes</h1>
+        <p class="mt-3 text-surface/75">Каталог удахгүй нэмэгдэнэ.</p>
+      </section>
+    )
+  }
+
+  {
+    categories.length > 0 && (
+      <nav class="border-ink flex gap-2 overflow-x-auto border-b-2 px-gutter py-4 [scrollbar-width:none]" aria-label="Ангилал">
+        <a href="/products" class="shrink-0 bg-ink px-4 py-2.5 text-sm font-extrabold text-surface no-underline">
+          Бүгд
+        </a>
+        {categories.map(category => (
+          <a
+            href={`/products?category=${category.slug}`}
+            class="border-ink bg-panel hover:bg-ink hover:text-surface shrink-0 border-2 px-4 py-2 text-sm font-extrabold no-underline"
+          >
+            {categoryName(category.slug, category.name)}
+          </a>
+        ))}
+      </nav>
+    )
+  }
+
+  {
+    picks.length > 0 && (
+      <section class="mx-auto max-w-7xl px-gutter py-16 md:py-24" aria-labelledby="picks-title">
+        <div class="grid gap-8 md:grid-cols-[0.75fr_1.25fr] md:items-end">
+          <div>
+            <p class="m-0 text-sm font-extrabold text-accent">ЭНЭ ДОЛОО ХОНОГТ</p>
+            <h2 id="picks-title" class="mt-3 mb-0 max-w-[12ch] text-4xl leading-[0.98] font-black tracking-[-0.04em] text-balance md:text-6xl">
+              Цүнхээ аваад, гарахад бэлэн.
+            </h2>
+          </div>
+          <p class="text-muted m-0 max-w-[52ch] text-base leading-relaxed md:justify-self-end md:text-lg">
+            Хичээл, уулзалт, хот дотор явах өдрийн хэрэгцээнд таарах гурван сонголт.
+          </p>
+        </div>
+        <div class="mt-10 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 md:gap-7">
+          {picks.map((product, index) => (
+            <ProductCard product={product} index={index} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    products.length > 0 && (
+      <section class="border-ink border-y-2 bg-panel py-16 md:py-24" aria-labelledby="latest-title">
+        <div class="mx-auto max-w-7xl px-gutter">
+          <div class="flex items-end justify-between gap-5">
+            <div>
+              <h2 id="latest-title" class="m-0 text-3xl font-black tracking-[-0.03em] md:text-5xl">Шинэ бараа</h2>
+              <p class="text-muted mt-2 mb-0">Одоо каталогт байгаа бүх сонголт.</p>
+            </div>
+            <a href="/products" class="shrink-0 font-extrabold text-accent underline decoration-2 underline-offset-4">
+              Бүгдийг үзэх
+            </a>
+          </div>
+          <div class="mt-9 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-3 md:gap-x-6 lg:grid-cols-4">
+            {products.slice(0, 8).map((product, index) => (
+              <ProductCard product={product} index={index} />
+            ))}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <section class="mx-auto max-w-7xl px-gutter py-16 md:py-24">
+    <div class="grid border-2 border-ink bg-surface md:grid-cols-[1fr_auto]">
+      <div class="p-6 md:p-10">
+        <h2 class="m-0 text-3xl font-black tracking-[-0.03em]">Instagram дээр дагаарай.</h2>
+        <p class="text-muted mt-3 mb-0 max-w-[52ch] leading-relaxed">
+          Шинээр ирсэн бараа, хэмжээ болон бэлэн үлдэгдлийн мэдээллийг @huurhun_clothes хаягаас авна уу.
+        </p>
+      </div>
+      <a
+        href={store.contact?.instagram ?? '/'}
+        rel="noopener noreferrer"
+        target="_blank"
+        class="bg-accent text-on-accent flex min-h-16 items-center justify-center px-8 py-5 font-black no-underline hover:bg-accent-strong"
+      >
+        Instagram нээх →
+      </a>
+    </div>
+  </section>
+</Layout>

@@ -1,0 +1,71 @@
+---
+import type { PublicImage } from '@store-kit/contracts'
+import { formatMnt } from '@store-kit/storefront/format'
+
+import { categoryName } from '~/lib/catalog-copy'
+
+import ProductImage from './ProductImage.astro'
+
+interface Props {
+  product: {
+    slug: string
+    name: string
+    shortDescription?: string | null
+    images: (PublicImage & { id: string })[]
+    variants: { priceMnt: number; stockQuantity: number; compareAtPriceMnt?: number | null }[]
+    category?: { slug: string; name: string } | null
+  }
+  index?: number
+}
+
+const { product, index = 0 } = Astro.props
+const image = product.images[0]
+const price = product.variants[0]?.priceMnt ?? 0
+const compareAt = product.variants.find(variant => variant.compareAtPriceMnt)?.compareAtPriceMnt
+const totalStock = product.variants.reduce((sum, variant) => sum + variant.stockQuantity, 0)
+const lowStock = totalStock > 0 && totalStock <= 3
+const tilt = index % 4 === 1 ? 'md:rotate-[0.5deg]' : index % 4 === 3 ? 'md:-rotate-[0.5deg]' : ''
+---
+
+<a href={`/products/${product.slug}`} class={`group block no-underline ${tilt}`}>
+  <div class="relative border-2 border-ink bg-surface p-1.5 transition-transform duration-200 group-hover:-translate-y-1 group-hover:hard-shadow motion-reduce:transition-none">
+    {
+      image ? (
+        <ProductImage
+          image={image}
+          layout="card"
+          class="aspect-[4/5] w-full object-cover"
+        />
+      ) : (
+        <div class="bg-panel aspect-[4/5]" aria-hidden="true" />
+      )
+    }
+    {
+      product.category && (
+        <span class="absolute top-3 left-3 bg-surface px-2 py-1 text-[0.7rem] font-extrabold text-ink">
+          {categoryName(product.category.slug, product.category.name)}
+        </span>
+      )
+    }
+    <span class="font-number absolute right-3 bottom-3 bg-ink px-2.5 py-1.5 text-sm font-extrabold text-surface">
+      {formatMnt(price)}
+    </span>
+  </div>
+  <div class="mt-3">
+    <h3 class="text-ink m-0 text-[0.95rem] leading-snug font-extrabold wrap-break-word md:text-base">
+      {product.name}
+    </h3>
+    {
+      compareAt && compareAt > price ? (
+        <s class="text-muted font-number mt-1 block text-xs">{formatMnt(compareAt)}</s>
+      ) : null
+    }
+    {
+      totalStock === 0 ? (
+        <p class="text-muted m-0 mt-1 text-xs font-bold">Дууссан</p>
+      ) : lowStock ? (
+        <p class="text-stamp m-0 mt-1 text-xs font-extrabold">Сүүлийн {totalStock}</p>
+      ) : null
+    }
+  </div>
+</a>

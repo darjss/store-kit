@@ -1,0 +1,1081 @@
+{
+  "brands": [],
+  "categories": [
+    {
+      "id": "cat_6gvfmeaqrc8bg8gf8jer7ymx5s",
+      "slug": "backpacks",
+      "name": "Backpacks",
+      "description": null,
+      "sortOrder": 10,
+      "active": true
+    },
+    {
+      "id": "cat_6trqgfr3sw8s1anq32nt4yt4sv",
+      "slug": "handbags",
+      "name": "Handbags",
+      "description": null,
+      "sortOrder": 20,
+      "active": true
+    },
+    {
+      "id": "cat_7bre3afs23835ra7zmfvtsp4a3",
+      "slug": "cameras",
+      "name": "Cameras",
+      "description": null,
+      "sortOrder": 30,
+      "active": true
+    },
+    {
+      "id": "cat_69zeh0mek78jar2h0scg8nerc0",
+      "slug": "sneakers",
+      "name": "Sneakers",
+      "description": null,
+      "sortOrder": 40,
+      "active": true
+    },
+    {
+      "id": "cat_5n23vsbxc88xh89gzqny0j7nry",
+      "slug": "flats",
+      "name": "Flats",
+      "description": null,
+      "sortOrder": 50,
+      "active": true
+    },
+    {
+      "id": "cat_7mqwac7te28b2b20ja87d8ws26",
+      "slug": "boots",
+      "name": "Boots",
+      "description": null,
+      "sortOrder": 60,
+      "active": true
+    },
+    {
+      "id": "cat_6v0j4q1k4r9kna03tdcppgkeyt",
+      "slug": "tops",
+      "name": "Tops",
+      "description": null,
+      "sortOrder": 70,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_7saegcdyh09tdv3m8dehn2dphy",
+      "slug": "bow-ballerina-flats",
+      "categorySlug": "flats",
+      "name": "Bow Ballerina Flats",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5kv5e3e5yp98rvsv52tr004889",
+          "source": "data/images/catalog/bow-ballerina-flats/1.jpg",
+          "r2Key": "products/huurhun-clothes/bow-ballerina-flats/df92db64dfe2f48fc0dfaa05b8f3fcff4a921d9ded654b254fc119e295a93dbd.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Bow Ballerina Flats product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_313jcqxnz791avzv4h2dhqhbqt",
+          "source": "data/images/catalog/bow-ballerina-flats/2.jpg",
+          "r2Key": "products/huurhun-clothes/bow-ballerina-flats/efbc8d04a69bae56204c4ed22aef6808cc8a347cee5679fca1ef5c01200aa00a.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Bow Ballerina Flats product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_3a9q2jz62983rsqs0yf4w82pxh",
+          "source": "data/images/catalog/bow-ballerina-flats/3.jpg",
+          "r2Key": "products/huurhun-clothes/bow-ballerina-flats/7569a4824b4d00c816f70b93a98326a0db3230eb3204f73e022f1dafc59a7bd0.jpg",
+          "contentType": "image/jpeg",
+          "width": 3072,
+          "height": 4096,
+          "alt": "Bow Ballerina Flats product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_6asbs62y5s8h4vfndm3dgmgffj",
+          "sku": "HUR-BOW-BALLERINA-FLATS-01",
+          "name": "Хэмжээ 36",
+          "options": {
+            "Хэмжээ": "36"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_494rd5s3gq9yk83vdbmt3yz0w5",
+          "sku": "HUR-BOW-BALLERINA-FLATS-02",
+          "name": "Хэмжээ 37",
+          "options": {
+            "Хэмжээ": "37"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3gc1xfket19kcbd5tfjvq91ew4",
+          "sku": "HUR-BOW-BALLERINA-FLATS-03",
+          "name": "Хэмжээ 38",
+          "options": {
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1gq379c87h9j3skdqmava8yz2d",
+          "sku": "HUR-BOW-BALLERINA-FLATS-04",
+          "name": "Хэмжээ 39",
+          "options": {
+            "Хэмжээ": "39"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4cyvmy5kyt828vdcfhvvm8v082",
+          "sku": "HUR-BOW-BALLERINA-FLATS-05",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 75000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_38qv4060x09z6bvtmwxp3jbb24",
+      "slug": "burberry-check-rain-boots",
+      "categorySlug": "boots",
+      "name": "Burberry-Check Rain Boots",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_13gp8e45gp8309prvfx39ynpex",
+          "source": "data/images/catalog/burberry-check-rain-boots/1.jpg",
+          "r2Key": "products/huurhun-clothes/burberry-check-rain-boots/adadaa41faadf7ab15317fe2e1dfdd76a2e808a074362ec008fb382c41f4d4c6.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 1549,
+          "alt": "Burberry-Check Rain Boots product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_2qcj69mwpy85b8k4zp46wc1wcp",
+          "source": "data/images/catalog/burberry-check-rain-boots/2.jpg",
+          "r2Key": "products/huurhun-clothes/burberry-check-rain-boots/1eb04dccb229cdb393fb35cdb2d01e03dc567110d09df83c129ed1f967dc4cbf.jpg",
+          "contentType": "image/jpeg",
+          "width": 1000,
+          "height": 1314,
+          "alt": "Burberry-Check Rain Boots product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_7dzgq0avdx8nbt4hpk783kft1y",
+          "source": "data/images/catalog/burberry-check-rain-boots/3.jpg",
+          "r2Key": "products/huurhun-clothes/burberry-check-rain-boots/ca6b16040429dbe37a6be3a26fa552218c570230b015e707dc1a736d34dcb78a.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 1549,
+          "alt": "Burberry-Check Rain Boots product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_0qkknzphf39kt9wpzqyc3c6rpy",
+          "sku": "HUR-BURBERRY-CHECK-RAIN-BOOTS-01",
+          "name": "Хэмжээ 36",
+          "options": {
+            "Хэмжээ": "36"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_53dkntdte08xk8ehp90kdh0w8t",
+          "sku": "HUR-BURBERRY-CHECK-RAIN-BOOTS-02",
+          "name": "Хэмжээ 37",
+          "options": {
+            "Хэмжээ": "37"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_659pdv2yrd84kbwr5qtp640vf2",
+          "sku": "HUR-BURBERRY-CHECK-RAIN-BOOTS-03",
+          "name": "Хэмжээ 38",
+          "options": {
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0nr7fkgq7292nvfa5pk8k6tt88",
+          "sku": "HUR-BURBERRY-CHECK-RAIN-BOOTS-04",
+          "name": "Хэмжээ 39",
+          "options": {
+            "Хэмжээ": "39"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_559kxxj8dy9bnbk95a0s573tvp",
+      "slug": "chanel-style-bow-ballerina-flats",
+      "categorySlug": "flats",
+      "name": "Chanel-Style Bow Ballerina Flats",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2tcdcgek5p9e8bdeeqxxrhkcnn",
+          "source": "data/images/catalog/chanel-style-bow-ballerina-flats/1.jpg",
+          "r2Key": "products/huurhun-clothes/chanel-style-bow-ballerina-flats/2ee74d14d78cbc09b2b26b2ac00cbe5c0ea5ed805b63a73bebfda50f582c1f26.jpg",
+          "contentType": "image/jpeg",
+          "width": 1080,
+          "height": 1350,
+          "alt": "Chanel-Style Bow Ballerina Flats product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_4yq9atfkfn8aybgb8mxkyg40nv",
+          "source": "data/images/catalog/chanel-style-bow-ballerina-flats/2.jpg",
+          "r2Key": "products/huurhun-clothes/chanel-style-bow-ballerina-flats/5fca803a8346fb91dbca294b9c15e7bed9e93d16f7344dce88b3218fadc8df01.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Chanel-Style Bow Ballerina Flats product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_4x3zhax9p3818aa8a14pgta46v",
+          "source": "data/images/catalog/chanel-style-bow-ballerina-flats/3.jpg",
+          "r2Key": "products/huurhun-clothes/chanel-style-bow-ballerina-flats/d2995eaaec39fb4e8c9f1e87649d3c0f8cb311de4a524a19a818f27d865445fc.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 1473,
+          "alt": "Chanel-Style Bow Ballerina Flats product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_2begrs536z8qm8twphw4h3nbwm",
+          "sku": "HUR-CHANEL-STYLE-BOW-BALLERINA-FLATS-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_0azczqkxkg8hd8g5df262gg7bg",
+      "slug": "compact-digital-camera",
+      "categorySlug": "cameras",
+      "name": "Compact Digital Camera",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_7tn08d44rc8qjs0vawmmm20g5y",
+          "source": "data/images/catalog/compact-digital-camera/1.jpg",
+          "r2Key": "products/huurhun-clothes/compact-digital-camera/f2ea3a7e1166960350ccf87f00f268c67b495fca52b51917fbcc894ea2125647.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1595,
+          "alt": "Compact Digital Camera product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_1pbkghecxz9spaktzrt6vfc2fm",
+          "source": "data/images/catalog/compact-digital-camera/2.jpg",
+          "r2Key": "products/huurhun-clothes/compact-digital-camera/9153f6e89c69e9f577e8ac9f249eafbe2248f959ec665dc05a27d44ae9aaa640.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 870,
+          "alt": "Compact Digital Camera product image 2",
+          "sortOrder": 20
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7e2cdbbe5h824sr8yk38rn28f8",
+          "sku": "HUR-COMPACT-DIGITAL-CAMERA-01",
+          "name": "16 GB",
+          "options": {
+            "Багтаамж": "16 GB"
+          },
+          "priceMnt": 385000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_08s2v575cy8am81n5d06epp4eb",
+          "sku": "HUR-COMPACT-DIGITAL-CAMERA-02",
+          "name": "32 GB",
+          "options": {
+            "Багтаамж": "32 GB"
+          },
+          "priceMnt": 450000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6ztq891w5g901b39b7pqcnxxad",
+          "sku": "HUR-COMPACT-DIGITAL-CAMERA-03",
+          "name": "64 GB",
+          "options": {
+            "Багтаамж": "64 GB"
+          },
+          "priceMnt": 530000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_6b9xxa5p449jmverhkzhwrpb0z",
+      "slug": "dior-style-oblique-canvas-sneakers",
+      "categorySlug": "sneakers",
+      "name": "Dior-Style Oblique Canvas Sneakers",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5g1mcxzej18pstpwmg89wq0zhj",
+          "source": "data/images/catalog/dior-style-oblique-canvas-sneakers/1.jpg",
+          "r2Key": "products/huurhun-clothes/dior-style-oblique-canvas-sneakers/633e9393abe91d331277447cc2008b58d49ff3427a8d1429fb6fe6960db809d5.jpg",
+          "contentType": "image/jpeg",
+          "width": 1080,
+          "height": 1080,
+          "alt": "Dior-Style Oblique Canvas Sneakers product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_5hmve1rz619tf8g66qw0fx7kb9",
+          "source": "data/images/catalog/dior-style-oblique-canvas-sneakers/2.jpg",
+          "r2Key": "products/huurhun-clothes/dior-style-oblique-canvas-sneakers/601b3bd15ff6339838bbca5eccafe7e04f862f199cae4b7e070df97464044a01.jpg",
+          "contentType": "image/jpeg",
+          "width": 1080,
+          "height": 1080,
+          "alt": "Dior-Style Oblique Canvas Sneakers product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_5rdxajqbhv9639yvpn2z1mbgef",
+          "source": "data/images/catalog/dior-style-oblique-canvas-sneakers/3.jpg",
+          "r2Key": "products/huurhun-clothes/dior-style-oblique-canvas-sneakers/90457a765d9cf0334406872dc0e90c3635b20c10d707270825c47db1f2d88183.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1200,
+          "alt": "Dior-Style Oblique Canvas Sneakers product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_2zp0gs4xx09s9tfq9z0cdz33ff",
+          "sku": "HUR-DIOR-STYLE-OBLIQUE-CANVAS-SNEAKERS-01",
+          "name": "Хэмжээ 36",
+          "options": {
+            "Хэмжээ": "36"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_67ejm1xwsj9gfa3tapkwpg04xy",
+          "sku": "HUR-DIOR-STYLE-OBLIQUE-CANVAS-SNEAKERS-02",
+          "name": "Хэмжээ 37",
+          "options": {
+            "Хэмжээ": "37"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_05f0bdj9kx8v3bhkcvqepjzg6f",
+          "sku": "HUR-DIOR-STYLE-OBLIQUE-CANVAS-SNEAKERS-03",
+          "name": "Хэмжээ 38",
+          "options": {
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4nq6gb2hx19ektqn9cz3q6fmpw",
+          "sku": "HUR-DIOR-STYLE-OBLIQUE-CANVAS-SNEAKERS-04",
+          "name": "Хэмжээ 39",
+          "options": {
+            "Хэмжээ": "39"
+          },
+          "priceMnt": 180000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_2qaksb0fkx8fwbvr1wdjyzvcgm",
+      "slug": "new-balance-9060-pink-gray",
+      "categorySlug": "sneakers",
+      "name": "New Balance 9060 Pink/Gray",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_33vyz3h0gt8rdam3tsd86nd8zt",
+          "source": "data/images/catalog/new-balance-9060-pink-gray/1.jpg",
+          "r2Key": "products/huurhun-clothes/new-balance-9060-pink-gray/bd8c29897369f8f14c92b677f727353b51a7223f784b7cdd989d346c1e0c9a45.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "New Balance 9060 Pink/Gray product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_1216h1p45k8p9t3qjn24yanzwj",
+          "source": "data/images/catalog/new-balance-9060-pink-gray/2.jpg",
+          "r2Key": "products/huurhun-clothes/new-balance-9060-pink-gray/a245397999693a12eaf0d0dc38116f46f872cb3b0f053c738b3859e2997a6f47.jpg",
+          "contentType": "image/jpeg",
+          "width": 1255,
+          "height": 1194,
+          "alt": "New Balance 9060 Pink/Gray product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_72dqc56kdq99s8mq3c80dg21dd",
+          "source": "data/images/catalog/new-balance-9060-pink-gray/3.jpg",
+          "r2Key": "products/huurhun-clothes/new-balance-9060-pink-gray/f0e9630d3ece5de7fc333d423da69798eb32792abca77ef7cfa102c9329505c4.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1145,
+          "alt": "New Balance 9060 Pink/Gray product image 3",
+          "sortOrder": 30
+        },
+        {
+          "id": "img_15ybbr5rrb84xrzdkp8h63c8es",
+          "source": "data/images/catalog/new-balance-9060-pink-gray/4.jpg",
+          "r2Key": "products/huurhun-clothes/new-balance-9060-pink-gray/63ca9e4edd0e9b3e6f9cf60195e8c2dfeb012fc3f3feabd67129f064f362c4db.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1145,
+          "alt": "New Balance 9060 Pink/Gray product image 4",
+          "sortOrder": 40
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_5981w77khh9egbp9afajj1wddb",
+          "sku": "HUR-NEW-BALANCE-9060-PINK-GRAY-01",
+          "name": "Pink/Gray",
+          "options": {
+            "Өнгө": "Pink/Gray"
+          },
+          "priceMnt": 158000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_7xh18n3v9986wakerw0vr66m7q",
+      "slug": "new-balance-backpack",
+      "categorySlug": "backpacks",
+      "name": "New Balance backpack",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_3y4qtcn1s98ydayz0bmeswb0mt",
+          "source": "data/images/catalog/new-balance-backpack/1.jpg",
+          "r2Key": "products/huurhun-clothes/new-balance-backpack/6e38943196c54d8b4565ed6b2511cdfbb56a2501ac405442a69396f4fb610f3b.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "New Balance backpack product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_437030pntv8k88cb4cv81gyj59",
+          "source": "data/images/catalog/new-balance-backpack/2.jpg",
+          "r2Key": "products/huurhun-clothes/new-balance-backpack/89016a8f72815a6c7857f98764034300b9892e11e6e15d1d925fc53c558fd8ba.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "New Balance backpack product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_4yzc0j568g926rbt53gfgwrta2",
+          "source": "data/images/catalog/new-balance-backpack/3.jpg",
+          "r2Key": "products/huurhun-clothes/new-balance-backpack/dacc973515967185c28fc93f4ccd8ab0be383677d0b35d115a53e36c82a1aa68.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "New Balance backpack product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1jee30a0n997trwqc5rkdv3nm9",
+          "sku": "HUR-NEW-BALANCE-BACKPACK-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 79000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_7c2q66z2h69wxr2q1kmvyx5j9h",
+      "slug": "printed-backpack",
+      "categorySlug": "backpacks",
+      "name": "Printed backpack",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5mn1xxeft09bt85azvt0rp0y23",
+          "source": "data/images/catalog/printed-backpack/1.jpg",
+          "r2Key": "products/huurhun-clothes/printed-backpack/a53e7f2c384276d86b71085be3e7aa6dca9577599338b9736670d24badc7e0f6.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Printed backpack product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_4gxa74sqk68f7as0nz6xa1085j",
+          "source": "data/images/catalog/printed-backpack/2.jpg",
+          "r2Key": "products/huurhun-clothes/printed-backpack/e643ef1ac50bcc929ba11e92f12506a440deb9552db1e2d9f44636d3967ec08e.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Printed backpack product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_6a689yxw628e28de0jaesz9bya",
+          "source": "data/images/catalog/printed-backpack/3.jpg",
+          "r2Key": "products/huurhun-clothes/printed-backpack/99ec5d827b206621c65211cef60b2798b0f4440699ccdc329b1ba4a6de674b49.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1440,
+          "alt": "Printed backpack product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1cw64c4bz18c49zvh56q2tq6p0",
+          "sku": "HUR-PRINTED-BACKPACK-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 79000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_2twvn9b4b78pbtezdk949dmpxk",
+      "slug": "quilted-double-c-tote-bag",
+      "categorySlug": "handbags",
+      "name": "Quilted Double-C Tote Bag",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2mtxzeajxe9hjbpqfzh9jbeb2x",
+          "source": "data/images/catalog/quilted-double-c-tote-bag/1.jpg",
+          "r2Key": "products/huurhun-clothes/quilted-double-c-tote-bag/2ee74d14d78cbc09b2b26b2ac00cbe5c0ea5ed805b63a73bebfda50f582c1f26.jpg",
+          "contentType": "image/jpeg",
+          "width": 1080,
+          "height": 1350,
+          "alt": "Quilted Double-C Tote Bag product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_1g15h17cj98bbrwex3dk82d6ve",
+          "source": "data/images/catalog/quilted-double-c-tote-bag/2.jpg",
+          "r2Key": "products/huurhun-clothes/quilted-double-c-tote-bag/5fca803a8346fb91dbca294b9c15e7bed9e93d16f7344dce88b3218fadc8df01.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1500,
+          "alt": "Quilted Double-C Tote Bag product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_4axt7m8dsm818t2p1s0sffdjsn",
+          "source": "data/images/catalog/quilted-double-c-tote-bag/3.jpg",
+          "r2Key": "products/huurhun-clothes/quilted-double-c-tote-bag/d2995eaaec39fb4e8c9f1e87649d3c0f8cb311de4a524a19a818f27d865445fc.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 1473,
+          "alt": "Quilted Double-C Tote Bag product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_74xc03ssew8899rdvrkv71jxba",
+          "sku": "HUR-QUILTED-DOUBLE-C-TOTE-BAG-01",
+          "name": "Үндсэн",
+          "options": {},
+          "priceMnt": 95000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_0mf7y062kh9h9rvc3nbc9ngfcw",
+      "slug": "salomon-logo-t-shirt",
+      "categorySlug": "tops",
+      "name": "Salomon Logo T-Shirt",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_4btt8adn1g98cs1swp3wpybx1a",
+          "source": "data/images/catalog/salomon-logo-t-shirt/1.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-logo-t-shirt/3aa489bbce831f724b7e3def8a518245232c7d4a5afad9759255102bd3690503.jpg",
+          "contentType": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "alt": "Salomon Logo T-Shirt product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_002e57xvk49bbbbqt0q683exf7",
+          "source": "data/images/catalog/salomon-logo-t-shirt/2.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-logo-t-shirt/1772dc7f86d22f62acd88b211851ecd5a1995c5907cba9cd816fc066e7af175b.jpg",
+          "contentType": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "alt": "Salomon Logo T-Shirt product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_5dehh50tft8gr85zah2vqfnksk",
+          "source": "data/images/catalog/salomon-logo-t-shirt/3.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-logo-t-shirt/1b04a49b09f9766e9e7e27fa61949424dec48d305906d6a3691207585156196f.jpg",
+          "contentType": "image/jpeg",
+          "width": 1086,
+          "height": 1448,
+          "alt": "Salomon Logo T-Shirt product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1cbk5cxhw29dzsafrw0genc6nk",
+          "sku": "HUR-SALOMON-LOGO-T-SHIRT-01",
+          "name": "Хэмжээ M",
+          "options": {
+            "Хэмжээ": "M"
+          },
+          "priceMnt": 69000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3f1jwem0d09c5t6frw2n3ve36z",
+          "sku": "HUR-SALOMON-LOGO-T-SHIRT-02",
+          "name": "Хэмжээ L",
+          "options": {
+            "Хэмжээ": "L"
+          },
+          "priceMnt": 69000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4ebkmwpzj69eebn21qrky7gsfm",
+          "sku": "HUR-SALOMON-LOGO-T-SHIRT-03",
+          "name": "Хэмжээ XL",
+          "options": {
+            "Хэмжээ": "XL"
+          },
+          "priceMnt": 69000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2tk710mp369jj8cmfd96yew6y5",
+          "sku": "HUR-SALOMON-LOGO-T-SHIRT-04",
+          "name": "Хэмжээ 2XL",
+          "options": {
+            "Хэмжээ": "2XL"
+          },
+          "priceMnt": 69000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_0dy6w1wmy98d5tv7fy7fh38zmf",
+      "slug": "salomon-xt-6",
+      "categorySlug": "sneakers",
+      "name": "Salomon XT-6",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_64f62082wd9wg8aw446cnmc0v1",
+          "source": "data/images/catalog/salomon-xt-6/1.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/9cb08fd4ff8e38ba66983c015bfbe3c1d06998476d7223af74c1fd6c99c272a2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1270,
+          "height": 1595,
+          "alt": "Salomon XT-6 product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_3ryyyp3sne87fvwh7119yxvnae",
+          "source": "data/images/catalog/salomon-xt-6/2.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/b12ab0233c226d2a8625d106a9b1b23b5b062a59a8a41c03c718d6dd18f689dd.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1650,
+          "alt": "Salomon XT-6 product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_4jzek47hnj8z49z4meq1ynha2c",
+          "source": "data/images/catalog/salomon-xt-6/3.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/78c3da461343e9ee531ee2979d2885ea94cfa79280767429d9e01ac3a35e2dbd.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-6 product image 3",
+          "sortOrder": 30
+        },
+        {
+          "id": "img_58yhwnrwxg8xc8883naf7pyjyb",
+          "source": "data/images/catalog/salomon-xt-6/4.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/166f456888bce6fc987a9589fe1319b47a6a719b525af7ed59ef816396a35977.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-6 product image 4",
+          "sortOrder": 40
+        },
+        {
+          "id": "img_4825hntq1q82ftsbtjpwq96tqf",
+          "source": "data/images/catalog/salomon-xt-6/5.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/6cbbd8e79df76e74b100f6309b9cf98f58200e2f5cbfe74e01138e8e7cdf379d.jpg",
+          "contentType": "image/jpeg",
+          "width": 675,
+          "height": 900,
+          "alt": "Salomon XT-6 product image 5",
+          "sortOrder": 50
+        },
+        {
+          "id": "img_778wyp6j1v9attv5py14gc9ryd",
+          "source": "data/images/catalog/salomon-xt-6/6.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/24190abd84d4bc3a8fdf76f66d4f6ffd30bda57716259227bbd1c219c3d1bf4a.jpg",
+          "contentType": "image/jpeg",
+          "width": 828,
+          "height": 1104,
+          "alt": "Salomon XT-6 product image 6",
+          "sortOrder": 60
+        },
+        {
+          "id": "img_1m6hg9gfhs96av8rn4kem3mh9m",
+          "source": "data/images/catalog/salomon-xt-6/7.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/5b0a24b057ecac74d3c399a7836c741f354197c39caaf0c0205746a1d9f538c7.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1320,
+          "alt": "Salomon XT-6 product image 7",
+          "sortOrder": 70
+        },
+        {
+          "id": "img_526bfyhqea8tgteg32nhh972jf",
+          "source": "data/images/catalog/salomon-xt-6/8.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/50dc1ef895167dbffbe760fd253a0f88cf537d011987e21a4b7a958b153f2fb7.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1320,
+          "alt": "Salomon XT-6 product image 8",
+          "sortOrder": 80
+        },
+        {
+          "id": "img_6ykh7ds48g914v1yx2wxakfap3",
+          "source": "data/images/catalog/salomon-xt-6/9.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/4f3d8557c3a35271fea7e4fbb15d5185cdfb58e32326622cb725b93bde222ca4.jpg",
+          "contentType": "image/jpeg",
+          "width": 1320,
+          "height": 1319,
+          "alt": "Salomon XT-6 product image 9",
+          "sortOrder": 90
+        },
+        {
+          "id": "img_3ykhmwtp1s9b6rh5mypw5awhcg",
+          "source": "data/images/catalog/salomon-xt-6/10.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/a8f865ee8fe9e599ac7eb6be5cc2bde9a09473bc5429c7ce67666ebddd99bf65.jpg",
+          "contentType": "image/jpeg",
+          "width": 1061,
+          "height": 1349,
+          "alt": "Salomon XT-6 product image 10",
+          "sortOrder": 100
+        },
+        {
+          "id": "img_0nwh0se7dy9d4t6xz55nntmxev",
+          "source": "data/images/catalog/salomon-xt-6/11.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/da93b3e593060010f3783cc40a25e74bb25d5acba32648aa9027cf315f8c273f.jpg",
+          "contentType": "image/jpeg",
+          "width": 736,
+          "height": 935,
+          "alt": "Salomon XT-6 product image 11",
+          "sortOrder": 110
+        },
+        {
+          "id": "img_5p45y8r7a69kmv53p794dr9hjp",
+          "source": "data/images/catalog/salomon-xt-6/12.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/14e42d5d8e4a6e401d903ee43534163a0c9d54d2a29bbf36784fc25dcafb2136.jpg",
+          "contentType": "image/jpeg",
+          "width": 1200,
+          "height": 1530,
+          "alt": "Salomon XT-6 product image 12",
+          "sortOrder": 120
+        },
+        {
+          "id": "img_3d0tf4929a8ttrbanpek7zn4xp",
+          "source": "data/images/catalog/salomon-xt-6/13.jpg",
+          "r2Key": "products/huurhun-clothes/salomon-xt-6/a736f5c2629895055836e2b73a21e649e2963f15b669de50841acf07984f2919.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-6 product image 13",
+          "sortOrder": 130
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_5df8dxxkac9a1vrw4javj6q67n",
+          "sku": "HUR-SALOMON-XT-6-01",
+          "name": "Black/Silver",
+          "options": {
+            "Өнгө": "Black/Silver"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0n1bt092189v39we6y97j7azxr",
+          "sku": "HUR-SALOMON-XT-6-02",
+          "name": "Black/White",
+          "options": {
+            "Өнгө": "Black/White"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1edwh009bd96psfnfrsagf513q",
+          "sku": "HUR-SALOMON-XT-6-03",
+          "name": "Black/Brown",
+          "options": {
+            "Өнгө": "Black/Brown"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1bn2tjqk3k8qfbxpxdbqa6193p",
+          "sku": "HUR-SALOMON-XT-6-04",
+          "name": "White/Green",
+          "options": {
+            "Өнгө": "White/Green"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4ecr3v2rvj8dxtvmwpv7kezqzn",
+          "sku": "HUR-SALOMON-XT-6-05",
+          "name": "Light Blue/Silver",
+          "options": {
+            "Өнгө": "Light Blue/Silver"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        }
+      ]
+    }
+  ]
+}
