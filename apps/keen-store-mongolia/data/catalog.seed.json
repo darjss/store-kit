@@ -1,0 +1,1610 @@
+{
+  "brands": [],
+  "categories": [
+    {
+      "id": "cat_6j427pxa9k9g0r8qhzea31pyn1",
+      "slug": "sneakers",
+      "name": "Sneakers",
+      "description": null,
+      "sortOrder": 10,
+      "active": true
+    },
+    {
+      "id": "cat_4ejpdmd9e48559ambkgcjjxxjt",
+      "slug": "running-shoes",
+      "name": "Running Shoes",
+      "description": null,
+      "sortOrder": 20,
+      "active": true
+    }
+  ],
+  "products": [
+    {
+      "id": "prod_2q7w48dbrm8hfa17649vq9qvpe",
+      "slug": "adidas-samba-atmos-tuxedo",
+      "categorySlug": "sneakers",
+      "name": "Adidas Samba Atmos Tuxedo",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_56ewr6qysm9yqbt1bvp01cth6y",
+          "source": "data/images/catalog/adidas-samba-atmos-tuxedo/1.jpg",
+          "r2Key": "products/keen-store-mongolia/adidas-samba-atmos-tuxedo/efc50e1b699ef1b56126b4b749be5a2475a97db302d1eed88710776f9570abee.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Adidas Samba Atmos Tuxedo product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_0btz12qza69nbbp562sfkmd607",
+          "sku": "KEN-ADIDAS-SAMBA-ATMOS-TUXEDO-01",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3gxgzpcdaw9tjskw12tsrm64r6",
+          "sku": "KEN-ADIDAS-SAMBA-ATMOS-TUXEDO-02",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2saqyh0ct79p6vnv9f6rk0db8r",
+          "sku": "KEN-ADIDAS-SAMBA-ATMOS-TUXEDO-03",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5bwn81hvq392jab345hp6k678p",
+          "sku": "KEN-ADIDAS-SAMBA-ATMOS-TUXEDO-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4nzxw7wmzb9tt9m9mpjev5jy4g",
+          "sku": "KEN-ADIDAS-SAMBA-ATMOS-TUXEDO-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3dbjtcwxrk8g48rwrac481ghdw",
+          "sku": "KEN-ADIDAS-SAMBA-ATMOS-TUXEDO-06",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_0zkwtan4b68a3tjb2w86j5ppam",
+      "slug": "asics-gel-nyc-gray",
+      "categorySlug": "sneakers",
+      "name": "ASICS Gel-NYC Gray",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2ww50ak8dd9m5tmpw420g7vg66",
+          "source": "data/images/catalog/asics-gel-nyc-gray/1.jpg",
+          "r2Key": "products/keen-store-mongolia/asics-gel-nyc-gray/34b264f111d909c2e3989d30e081c91065649d32ff99a0989027e6f2ccc63508.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "ASICS Gel-NYC Gray product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_16y6d2mn4g8dqbc9279fks620v",
+          "sku": "KEN-ASICS-GEL-NYC-GRAY-01",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0zanb90e2n97c9cdfvhfjwfcc7",
+          "sku": "KEN-ASICS-GEL-NYC-GRAY-02",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7kanz4bzwx9j6td4cvd3r5x6ba",
+          "sku": "KEN-ASICS-GEL-NYC-GRAY-03",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_19ta2h4bxa8g0sn8jc5sh361sa",
+          "sku": "KEN-ASICS-GEL-NYC-GRAY-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_61ndfjvv509dy936wr5kv4yg9s",
+          "sku": "KEN-ASICS-GEL-NYC-GRAY-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0bq407pdvm8fashq7nxhtxqx7z",
+          "sku": "KEN-ASICS-GEL-NYC-GRAY-06",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1gvfhgrb4q9hqtycmmq4d66hnp",
+      "slug": "converse-x-noritake",
+      "categorySlug": "sneakers",
+      "name": "Converse x Noritake",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5wh171txqd9hxbw807vrvaypdy",
+          "source": "data/images/catalog/converse-x-noritake/1.jpg",
+          "r2Key": "products/keen-store-mongolia/converse-x-noritake/d3c73c415ce4c81d4f4a874e7850dfc535c63a6a18e65635d24270a73ff2be85.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Converse x Noritake product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_3xq34g13sc9gmrh6ex2exjyy4b",
+          "sku": "KEN-CONVERSE-X-NORITAKE-01",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4jr28s3trw9sns8yhb1zwddbej",
+          "sku": "KEN-CONVERSE-X-NORITAKE-02",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1j0ab9452s9tv90bybgzjs9jvw",
+          "sku": "KEN-CONVERSE-X-NORITAKE-03",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3wkh35y78f8n7t139rc9ax3m40",
+          "sku": "KEN-CONVERSE-X-NORITAKE-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2jjykz8mkr9tzat83twkh45c8c",
+          "sku": "KEN-CONVERSE-X-NORITAKE-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 159000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_2g50za0fqd8rxby94aq23nsma2",
+      "slug": "golden-goose-ball-star",
+      "categorySlug": "sneakers",
+      "name": "Golden Goose Ball Star",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_0atgygpgcf813tkdms76t27xat",
+          "source": "data/images/catalog/golden-goose-ball-star/1.jpg",
+          "r2Key": "products/keen-store-mongolia/golden-goose-ball-star/a538cd9e6f9ef0863d39cc4a024c589d4119c9f93540801e2dfc0acc1e393a47.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Golden Goose Ball Star product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_1499pnt32y8qkvx9gqzq8m99m9",
+          "sku": "KEN-GOLDEN-GOOSE-BALL-STAR-01",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_75f88pztzm98q85cr68agxx16f",
+          "sku": "KEN-GOLDEN-GOOSE-BALL-STAR-02",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_16mqpxebn683aaps1cmxpn6rq7",
+          "sku": "KEN-GOLDEN-GOOSE-BALL-STAR-03",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0ks7xmra5g83p8rgacknphvmmq",
+          "sku": "KEN-GOLDEN-GOOSE-BALL-STAR-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4m4vwbpnmr8x6bp9p7fdrwvnyd",
+          "sku": "KEN-GOLDEN-GOOSE-BALL-STAR-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_58yweafre28csrsw2s08j8z6mx",
+          "sku": "KEN-GOLDEN-GOOSE-BALL-STAR-06",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1g00rqjhxq9e2sd9fh0mjen38s",
+      "slug": "golden-goose-super-star",
+      "categorySlug": "sneakers",
+      "name": "Golden Goose Super-Star",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_6d1b1k7ag19h4s72p4yjsckb0b",
+          "source": "data/images/catalog/golden-goose-super-star/1.jpg",
+          "r2Key": "products/keen-store-mongolia/golden-goose-super-star/f613ccdfab6f1ca73dba4d503de752d6eeebe52b4fce82a1603c802d17b5a2a3.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Golden Goose Super-Star product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_45m2bgw6j990e8n4mggqcd3t6r",
+          "source": "data/images/catalog/golden-goose-super-star/2.jpg",
+          "r2Key": "products/keen-store-mongolia/golden-goose-super-star/536c4001a64ae478c84a5560b2f13617f2ee35cc6d2c2db24b1d3fbcb31be6db.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Golden Goose Super-Star product image 2",
+          "sortOrder": 20
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_6sbz008yvd8xatzwhnnn8wva5s",
+          "sku": "KEN-GOLDEN-GOOSE-SUPER-STAR-01",
+          "name": "Gold Glitter Star",
+          "options": {
+            "Өнгө": "Gold Glitter Star"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_54rpq6qjkv99qsa5fcveqc5y4h",
+          "sku": "KEN-GOLDEN-GOOSE-SUPER-STAR-02",
+          "name": "White Star",
+          "options": {
+            "Өнгө": "White Star"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_58wcc260ve8d5revd8hknx2117",
+      "slug": "keen-jasper-beige-black",
+      "categorySlug": "sneakers",
+      "name": "KEEN Jasper Beige/Black",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_2f6y9qfq7w85h88tym6xmp4xcr",
+          "source": "data/images/catalog/keen-jasper-beige-black/1.jpg",
+          "r2Key": "products/keen-store-mongolia/keen-jasper-beige-black/ddfa7e13ac69275f20d79f977a0c25ebb25f3f78fd4954d5f55304dcedd0334f.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "KEEN Jasper Beige/Black product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7q0sehtnf99fjs5vecj787nhx7",
+          "sku": "KEN-KEEN-JASPER-BEIGE-BLACK-01",
+          "name": "beige/black / Хэмжээ 40",
+          "options": {
+            "Өнгө": "beige/black",
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5dpskya4168x1927hc4h9f9g6v",
+          "sku": "KEN-KEEN-JASPER-BEIGE-BLACK-02",
+          "name": "beige/black / Хэмжээ 41",
+          "options": {
+            "Өнгө": "beige/black",
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3ta2z4xmrh900vfw3rjrvh1y1t",
+          "sku": "KEN-KEEN-JASPER-BEIGE-BLACK-03",
+          "name": "beige/black / Хэмжээ 42",
+          "options": {
+            "Өнгө": "beige/black",
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1y0ppb98739wxakw5sff1qc3gb",
+          "sku": "KEN-KEEN-JASPER-BEIGE-BLACK-04",
+          "name": "beige/black / Хэмжээ 43",
+          "options": {
+            "Өнгө": "beige/black",
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6c360m3qt59hnb02ebtyk70v5v",
+          "sku": "KEN-KEEN-JASPER-BEIGE-BLACK-05",
+          "name": "beige/black / Хэмжээ 44",
+          "options": {
+            "Өнгө": "beige/black",
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4raqgn2ptq82cas9gww1yxfsdg",
+          "sku": "KEN-KEEN-JASPER-BEIGE-BLACK-06",
+          "name": "beige/black / Хэмжээ 45",
+          "options": {
+            "Өнгө": "beige/black",
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_7b9v09k5kd8wrsc0ktbpgwet58",
+      "slug": "new-balance-530-black-white-grey",
+      "categorySlug": "sneakers",
+      "name": "New Balance 530 Black White Grey",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_47h679g1c989yadckjfwfn66cr",
+          "source": "data/images/catalog/new-balance-530-black-white-grey/1.jpg",
+          "r2Key": "products/keen-store-mongolia/new-balance-530-black-white-grey/4d0e36b551146617fb7ec6f1f47b17db28029f082c54a26fa3677326eb16cf7d.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "New Balance 530 Black White Grey product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_4gf4yjyjm49x1sgd8qezhnhnqg",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-01",
+          "name": "Хэмжээ 36",
+          "options": {
+            "Хэмжээ": "36"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0tcnwvgyqb9dar72gq2fta53ya",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-02",
+          "name": "Хэмжээ 37",
+          "options": {
+            "Хэмжээ": "37"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0mvwqse5b697zb967g5j9whjq0",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-03",
+          "name": "Хэмжээ 38",
+          "options": {
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3bqcntf15t8q69rnw155dc8p8a",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-04",
+          "name": "Хэмжээ 39",
+          "options": {
+            "Хэмжээ": "39"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1m9mfbzp6n9ymv5r0bpgc3xw4y",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-05",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4a3jxw8t3r8ah86s35hwpnv6tt",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-06",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        },
+        {
+          "id": "var_466yejkneq9ddsedhnen5vfbr1",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-07",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 70,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1xjdwhm3zj9xqrbtde085nb783",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-08",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 80,
+          "imageKeys": []
+        },
+        {
+          "id": "var_78sykyr6wk9g5sy115z4p8acb7",
+          "sku": "KEN-NEW-BALANCE-530-BLACK-WHITE-GREY-09",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 90,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_645n6psak6881a5hcv7n29p7gz",
+      "slug": "new-balance-603-black-magnet",
+      "categorySlug": "sneakers",
+      "name": "New Balance 603 Black/Magnet",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_0ynjr9y90291dbdrg0c9x053kb",
+          "source": "data/images/catalog/new-balance-603-black-magnet/1.jpg",
+          "r2Key": "products/keen-store-mongolia/new-balance-603-black-magnet/401c0d6b13c20951723e0c2b40ea0292f2df39ab02a3365651b50eceea3c46e2.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "New Balance 603 Black/Magnet product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_7dsmq5w2hh98qsw9nj2n9p5v5z",
+          "sku": "KEN-NEW-BALANCE-603-BLACK-MAGNET-01",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7qy55a6dy39kfbhmyxachxzcaq",
+          "sku": "KEN-NEW-BALANCE-603-BLACK-MAGNET-02",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_591ebsptm581ta54nxk5atther",
+          "sku": "KEN-NEW-BALANCE-603-BLACK-MAGNET-03",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1810r6pgxv805t7d76hw7gxc9x",
+          "sku": "KEN-NEW-BALANCE-603-BLACK-MAGNET-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0st4h3deae8fe9d4ey6an5dg4h",
+          "sku": "KEN-NEW-BALANCE-603-BLACK-MAGNET-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0xm1v1txkb8ksa0sq0ccb0r5fq",
+          "sku": "KEN-NEW-BALANCE-603-BLACK-MAGNET-06",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_4csga2y56c8qbvbvgh1tcwd96g",
+      "slug": "nike-air-max-plus",
+      "categorySlug": "sneakers",
+      "name": "Nike Air Max Plus",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_37zee79cdv9pcszm4xy1asd0jt",
+          "source": "data/images/catalog/nike-air-max-plus/1.jpg",
+          "r2Key": "products/keen-store-mongolia/nike-air-max-plus/92288a671c364a0149a892fa055150c9d48f7cd6408bb7359de5b3e9edca0135.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Nike Air Max Plus product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_0591v63w7m8nr8sq0dttj7wys9",
+          "source": "data/images/catalog/nike-air-max-plus/2.jpg",
+          "r2Key": "products/keen-store-mongolia/nike-air-max-plus/3ab0835d19604e95cc11b4793e81b72d49bf8d4991c3f94421d2c947c38fec00.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Nike Air Max Plus product image 2",
+          "sortOrder": 20
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_6y5gf69dw19ckbk6fhrtvgkkar",
+          "sku": "KEN-NIKE-AIR-MAX-PLUS-01",
+          "name": "OG FFF Blue",
+          "options": {
+            "Өнгө": "OG FFF Blue"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_54jr8dpn6r9vc9h66vh8nt5qt3",
+          "sku": "KEN-NIKE-AIR-MAX-PLUS-02",
+          "name": "Black/Green",
+          "options": {
+            "Өнгө": "Black/Green"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_5ggfzchqr4957sa6ywfzvrjwr9",
+      "slug": "nike-dunk-low-brown-white",
+      "categorySlug": "sneakers",
+      "name": "Nike Dunk Low Brown/White",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_5znxe9k7nt8279d3fz667tjdg9",
+          "source": "data/images/catalog/nike-dunk-low-brown-white/1.jpg",
+          "r2Key": "products/keen-store-mongolia/nike-dunk-low-brown-white/3e5536f9782a6931f7df8fc0441f88949153016ab274d2064a96babbdbe27344.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Nike Dunk Low Brown/White product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_4p0qq3g71x9gmamr7d5nxfyvr5",
+          "sku": "KEN-NIKE-DUNK-LOW-BROWN-WHITE-01",
+          "name": "brown/white / Хэмжээ 36",
+          "options": {
+            "Өнгө": "brown/white",
+            "Хэмжээ": "36"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_29w1e7gp479mwsdp81cqct6spt",
+          "sku": "KEN-NIKE-DUNK-LOW-BROWN-WHITE-02",
+          "name": "brown/white / Хэмжээ 37",
+          "options": {
+            "Өнгө": "brown/white",
+            "Хэмжээ": "37"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7nfbrtbem39anra9ba9ca5ambn",
+          "sku": "KEN-NIKE-DUNK-LOW-BROWN-WHITE-03",
+          "name": "brown/white / Хэмжээ 38",
+          "options": {
+            "Өнгө": "brown/white",
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5yxnwj7agn8t19cxyj45h7433c",
+          "sku": "KEN-NIKE-DUNK-LOW-BROWN-WHITE-04",
+          "name": "brown/white / Хэмжээ 39",
+          "options": {
+            "Өнгө": "brown/white",
+            "Хэмжээ": "39"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2x468zttzj9zqsrka8h227mryg",
+          "sku": "KEN-NIKE-DUNK-LOW-BROWN-WHITE-05",
+          "name": "brown/white / Хэмжээ 40",
+          "options": {
+            "Өнгө": "brown/white",
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3hmjgahqyy8e6ak3nr760yv351",
+          "sku": "KEN-NIKE-DUNK-LOW-BROWN-WHITE-06",
+          "name": "brown/white / Хэмжээ 42",
+          "options": {
+            "Өнгө": "brown/white",
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5a6xsxr2ez9vbbh73k26xfrcpz",
+          "sku": "KEN-NIKE-DUNK-LOW-BROWN-WHITE-07",
+          "name": "brown/white / Хэмжээ 44",
+          "options": {
+            "Өнгө": "brown/white",
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 70,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_1ds7knn04980csxtvjsp5ddx15",
+      "slug": "nike-p-6000",
+      "categorySlug": "sneakers",
+      "name": "Nike P-6000",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_7m2pt9h2r9875tr157fw4kzapx",
+          "source": "data/images/catalog/nike-p-6000/1.jpg",
+          "r2Key": "products/keen-store-mongolia/nike-p-6000/0eba40104eb4b0e815549ac7dd0895c87503e23032a9ec2f17a5fcd7368afd09.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Nike P-6000 product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_4jw273z712931tdztkpw9nhpb3",
+          "source": "data/images/catalog/nike-p-6000/2.jpg",
+          "r2Key": "products/keen-store-mongolia/nike-p-6000/4b0e1b6e5e1635735bef5ee23f96cf793ba60277dc0ca540df57006d513a60ac.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Nike P-6000 product image 2",
+          "sortOrder": 20
+        },
+        {
+          "id": "img_7m703am6fj90dr5ed9xy4n92xd",
+          "source": "data/images/catalog/nike-p-6000/3.jpg",
+          "r2Key": "products/keen-store-mongolia/nike-p-6000/a99d14c7c3fca945f92a292de308fb9bf9edc2d92e92a77bdbd1b70631c484de.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Nike P-6000 product image 3",
+          "sortOrder": 30
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_3s99qcfc6j80dbh2g7cbt7s1r2",
+          "sku": "KEN-NIKE-P-6000-01",
+          "name": "Fauna Brown",
+          "options": {
+            "Өнгө": "Fauna Brown"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_0ad0kh301q8658qm18rgw19s9m",
+          "sku": "KEN-NIKE-P-6000-02",
+          "name": "Black/Brown",
+          "options": {
+            "Өнгө": "Black/Brown"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_4f9cx1zdmd9ngr3a96ty848bh5",
+          "sku": "KEN-NIKE-P-6000-03",
+          "name": "Thunder Blue",
+          "options": {
+            "Өнгө": "Thunder Blue"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_10k8fs0y65902t1rzpczwdw5rq",
+      "slug": "nike-sb-dunk-low-tightbooth",
+      "categorySlug": "sneakers",
+      "name": "Nike SB Dunk Low Tightbooth",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_4x6m0cxjhc96wv9c9xpgjj7bc9",
+          "source": "data/images/catalog/nike-sb-dunk-low-tightbooth/1.jpg",
+          "r2Key": "products/keen-store-mongolia/nike-sb-dunk-low-tightbooth/6f28ef248ad2b1c9b3b2537e28642ebd3b1ee82b76bbe7fe9c1f56121268d9fb.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Nike SB Dunk Low Tightbooth product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_5gseg9ht6g8wpazwyrn730mppg",
+          "sku": "KEN-NIKE-SB-DUNK-LOW-TIGHTBOOTH-01",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_129rzekxfs9gc8cbk84wj336vk",
+          "sku": "KEN-NIKE-SB-DUNK-LOW-TIGHTBOOTH-02",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_55rhmwe6sp8sb93ggrmjy97gzt",
+          "sku": "KEN-NIKE-SB-DUNK-LOW-TIGHTBOOTH-03",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3hjdpzaqj38cqspd3k7af3frfp",
+          "sku": "KEN-NIKE-SB-DUNK-LOW-TIGHTBOOTH-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_56mj2sa6b58v9vxs67vvdw2yys",
+          "sku": "KEN-NIKE-SB-DUNK-LOW-TIGHTBOOTH-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1asg3v3jdb9atth5p1jexjyps2",
+          "sku": "KEN-NIKE-SB-DUNK-LOW-TIGHTBOOTH-06",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_6khgqsvrt48k8vaythaby5dr0n",
+      "slug": "nike-vomero-18",
+      "categorySlug": "running-shoes",
+      "name": "Nike Vomero 18",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": true,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_1a8pgbadzr8t5afwssr89mbcrr",
+          "source": "data/images/catalog/nike-vomero-18/1.jpg",
+          "r2Key": "products/keen-store-mongolia/nike-vomero-18/279911dc2d29ddea90d52acdb7ade01dd0f056632f2a64dc687e111e3ef26e56.jpg",
+          "contentType": "image/jpeg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Nike Vomero 18 product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_2x2nc5g2w388d8kgpjrv4v3g4y",
+          "sku": "KEN-NIKE-VOMERO-18-01",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5gdm5219aj8kg81dscevqktg6a",
+          "sku": "KEN-NIKE-VOMERO-18-02",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_2ynapsakdz90tae6hat89m95nc",
+          "sku": "KEN-NIKE-VOMERO-18-03",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_16988tvn6h9gms6tevsgpfkryj",
+          "sku": "KEN-NIKE-VOMERO-18-04",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1ex8zwfds59ngswx3y0rx8gk07",
+          "sku": "KEN-NIKE-VOMERO-18-05",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6832f51wje923vakzhh5zj14gy",
+          "sku": "KEN-NIKE-VOMERO-18-06",
+          "name": "Хэмжээ 45",
+          "options": {
+            "Хэмжээ": "45"
+          },
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_32mhxtpjx597bt322cppkftv99",
+      "slug": "onitsuka-tiger-mexico-66-white-blue",
+      "categorySlug": "sneakers",
+      "name": "Onitsuka Tiger Mexico 66 White Blue",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_34tadmbxwj8z888c2ck4n314j9",
+          "source": "data/images/catalog/onitsuka-tiger-mexico-66-white-blue/1.jpg",
+          "r2Key": "products/keen-store-mongolia/onitsuka-tiger-mexico-66-white-blue/d68add3cc4b5bc43e5526a714f6a659f8fb82ba95a3112a1fb851cba9ce6e242.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Onitsuka Tiger Mexico 66 White Blue product image 1",
+          "sortOrder": 10
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_2cdw6pw3568rtvv2gatmd5c7p5",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-01",
+          "name": "Хэмжээ 36",
+          "options": {
+            "Хэмжээ": "36"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_1wksksadnb97t923qsfjqwjkkx",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-02",
+          "name": "Хэмжээ 37",
+          "options": {
+            "Хэмжээ": "37"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        },
+        {
+          "id": "var_5n1x06emzd9119xhd3mtq5k6az",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-03",
+          "name": "Хэмжээ 38",
+          "options": {
+            "Хэмжээ": "38"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 30,
+          "imageKeys": []
+        },
+        {
+          "id": "var_02pamq0y269zmrn8g1y8e9nwrh",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-04",
+          "name": "Хэмжээ 39",
+          "options": {
+            "Хэмжээ": "39"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 40,
+          "imageKeys": []
+        },
+        {
+          "id": "var_142p1aremc9gqsv1eh2fajdqex",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-05",
+          "name": "Хэмжээ 40",
+          "options": {
+            "Хэмжээ": "40"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 50,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6assngn8yq915szmhe2m8dhkp6",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-06",
+          "name": "Хэмжээ 41",
+          "options": {
+            "Хэмжээ": "41"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 60,
+          "imageKeys": []
+        },
+        {
+          "id": "var_6tpfnax45v99bab4msd28hx5jb",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-07",
+          "name": "Хэмжээ 42",
+          "options": {
+            "Хэмжээ": "42"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 70,
+          "imageKeys": []
+        },
+        {
+          "id": "var_7n69xnb56z89srybbt03c0chrj",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-08",
+          "name": "Хэмжээ 43",
+          "options": {
+            "Хэмжээ": "43"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 80,
+          "imageKeys": []
+        },
+        {
+          "id": "var_3bgqyvfpyh8j5tn8wh00tg3g5t",
+          "sku": "KEN-ONITSUKA-TIGER-MEXICO-66-WHITE-BLUE-09",
+          "name": "Хэмжээ 44",
+          "options": {
+            "Хэмжээ": "44"
+          },
+          "priceMnt": 169000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 90,
+          "imageKeys": []
+        }
+      ]
+    },
+    {
+      "id": "prod_5gszdyzpgn82dbkjd4qsnc8edf",
+      "slug": "salomon-xt-6",
+      "categorySlug": "sneakers",
+      "name": "Salomon XT-6",
+      "shortDescription": null,
+      "description": null,
+      "status": "active",
+      "featured": false,
+      "useCases": [],
+      "details": null,
+      "images": [
+        {
+          "id": "img_1tv2ng6d5988a86f8ndtb9ksk0",
+          "source": "data/images/catalog/salomon-xt-6/1.jpg",
+          "r2Key": "products/keen-store-mongolia/salomon-xt-6/5266c9c4c068033236b9ef28bba383a6c663dfefe78635c2cbd7ca848c41e7d6.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-6 product image 1",
+          "sortOrder": 10
+        },
+        {
+          "id": "img_7pkea14dtr94tsymw48rpahn1q",
+          "source": "data/images/catalog/salomon-xt-6/2.jpg",
+          "r2Key": "products/keen-store-mongolia/salomon-xt-6/7bbc89b9f8dd27296fa2b618464a58ff1c8c23079193466296815711abbe47bf.jpg",
+          "contentType": "image/jpeg",
+          "width": 640,
+          "height": 1136,
+          "alt": "Salomon XT-6 product image 2",
+          "sortOrder": 20
+        }
+      ],
+      "variants": [
+        {
+          "id": "var_5t3qnx36xv9bgv7qz993nrg8as",
+          "sku": "KEN-SALOMON-XT-6-01",
+          "name": "Goodbai White/Blue",
+          "options": {
+            "Өнгө": "Goodbai White/Blue"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 10,
+          "imageKeys": []
+        },
+        {
+          "id": "var_02ky04g6pg8wdbkrbrbrqc5t3p",
+          "sku": "KEN-SALOMON-XT-6-02",
+          "name": "Gore-Tex White/Gray",
+          "options": {
+            "Өнгө": "Gore-Tex White/Gray"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null,
+          "stockQuantity": 10,
+          "active": true,
+          "sortOrder": 20,
+          "imageKeys": []
+        }
+      ]
+    }
+  ]
+}

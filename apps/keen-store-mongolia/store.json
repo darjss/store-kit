@@ -1,0 +1,20 @@
+{
+  "id": "keen-store-mongolia",
+  "name": "Keen Store Mongolia",
+  "publicBaseUrl": "https://keen-store-mongolia-demo.storekit.darjs.dev",
+  "brand": {
+    "wordmark": "KEEN STORE"
+  },
+  "theme": {
+    "accent": "#4b7cff",
+    "ink": "#f4f7fb",
+    "surface": "#0b0d10",
+    "radius": "sm"
+  },
+  "contact": {
+    "instagram": "https://www.instagram.com/keenstoremongolia/"
+  },
+  "footer": {
+    "tagline": "Өдөр тутмын болон гүйлтийн пүүзийг нэг дор харьцуул."
+  }
+}
