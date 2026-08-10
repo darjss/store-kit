@@ -1,0 +1,125 @@
+---
+import { commerce } from '@store-kit/commerce'
+import type { ProductListFilters } from '@store-kit/contracts/catalog'
+import { cn } from '@store-kit/ui/utils'
+
+import ProductCard from '~/components/ProductCard.astro'
+import Layout from '~/layouts/Layout.astro'
+import { catalogHref } from '~/lib/catalog-links'
+import { toPublicImage } from '~/public-image'
+
+const params = Astro.url.searchParams
+const filters: ProductListFilters = {
+  ...(params.get('category') ? { category: params.get('category')! } : {}),
+  ...(params.get('query')?.trim() ? { query: params.get('query')!.trim() } : {}),
+  limit: 50,
+}
+const [result, categories] = await Promise.all([
+  commerce.catalog.listProducts(filters),
+  commerce.catalog.listCategories(),
+])
+if (result.status === 'error') throw new Error('Catalog could not be loaded.')
+const products = result.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const activeCategory = filters.category
+  ? categories.find(category => category.slug === filters.category)
+  : undefined
+---
+
+<Layout
+  title={activeCategory ? activeCategory.name : 'Бүх бараа'}
+  description="BLCK STORE-ийн сагсан бөмбөгийн пүүз, lifestyle sneaker болон streetwear каталог."
+>
+  <header class="bg-ink text-white">
+    <div class="mx-auto max-w-7xl px-gutter py-10 md:py-16">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="m-0 text-sm font-black text-accent">BLCK CATALOG</p>
+          <h1 class="wordmark m-0 mt-2 max-w-[14ch] text-5xl text-balance md:text-7xl">
+            {activeCategory?.name ?? 'БҮХ БАРАА'}
+          </h1>
+        </div>
+        <p class="font-number m-0 border-2 border-white/30 px-4 py-2 text-sm font-black">{result.value.total} БАРАА</p>
+      </div>
+    </div>
+  </header>
+
+  <div class="mx-auto max-w-7xl px-gutter pt-7">
+    <form action="/products" method="get" role="search" class="grid grid-cols-[minmax(0,1fr)_auto] gap-2">
+      {filters.category && <input type="hidden" name="category" value={filters.category} />}
+      <label class="sr-only" for="catalog-search">Бараа хайх</label>
+      <input
+        class="border-ink bg-panel min-h-13 min-w-0 border-2 px-4 text-base font-bold placeholder:text-muted"
+        id="catalog-search"
+        name="query"
+        value={filters.query ?? ''}
+        placeholder="Пүүз, загвар, өнгөөр хайх…"
+        autocomplete="off"
+      />
+      <button
+        class="bg-accent text-on-accent hover:bg-ink min-h-13 cursor-pointer border-0 px-6 font-black"
+        type="submit"
+      >
+        ХАЙХ
+      </button>
+    </form>
+
+    <nav class="mt-4 flex gap-2 overflow-x-auto pb-2 [scrollbar-width:none]" aria-label="Ангиллаар шүүх">
+      <a
+        class={cn(
+          'shrink-0 border-2 border-ink px-4 py-2 text-sm font-black no-underline',
+          !filters.category ? 'bg-ink text-white' : 'bg-panel hover:bg-accent hover:text-on-accent',
+        )}
+        href={catalogHref(params, { category: undefined })}
+        aria-current={!filters.category ? 'page' : undefined}
+      >
+        Бүгд
+      </a>
+      {categories.map(category => (
+        <a
+          class={cn(
+            'shrink-0 border-2 border-ink px-4 py-2 text-sm font-black no-underline',
+            filters.category === category.slug
+              ? 'bg-ink text-white'
+              : 'bg-panel hover:bg-accent hover:text-on-accent',
+          )}
+          href={catalogHref(params, { category: category.slug })}
+          aria-current={filters.category === category.slug ? 'page' : undefined}
+        >
+          {category.name}
+        </a>
+      ))}
+    </nav>
+
+    {
+      filters.query && (
+        <p class="mt-5 text-sm font-bold text-muted">
+          {`“${filters.query}” хайлт · `}
+          <a class="font-black text-accent" href={catalogHref(params, { query: undefined })}>арилгах</a>
+        </p>
+      )
+    }
+
+    {
+      products.length === 0 ? (
+        <div class="mt-10 grid min-h-72 place-items-center border-2 border-ink bg-panel p-8 text-center">
+          <div>
+            <p class="m-0 text-xl font-black">Тохирох бараа олдсонгүй.</p>
+            <a href="/products" class="mt-5 inline-flex min-h-12 items-center bg-accent px-5 py-3 font-black text-on-accent no-underline">Бүх барааг үзэх</a>
+          </div>
+        </div>
+      ) : (
+        <div class="mt-8 grid grid-cols-2 gap-x-3 gap-y-9 md:grid-cols-3 md:gap-x-5 lg:grid-cols-4">
+          {products.map((product, index) => <ProductCard product={product} index={index} />)}
+        </div>
+      )
+    }
+
+    <aside class="mt-16 border-y-2 border-ink py-5 text-sm font-bold">
+      <strong class="text-accent">PRIVATE DEMO</strong>
+      <span class="ml-2 text-muted">Үнийг танилцуулгын зорилгоор тооцоолсон. Бодит төлбөр авахгүй.</span>
+    </aside>
+  </div>
+</Layout>

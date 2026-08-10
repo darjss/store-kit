@@ -1,0 +1,4 @@
+DEPLOYMENT_ENV=development
+PUBLIC_APP_URL=http://localhost:4321
+PUBLIC_MEDIA_BASE_URL=https://blck-store.storekitcdn.darjs.dev/
+QPAY_BASE_URL=https://merchant.qpay.mn

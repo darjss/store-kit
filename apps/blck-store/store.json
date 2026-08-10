@@ -1,0 +1,20 @@
+{
+  "id": "blck-store",
+  "name": "BLCK STORE",
+  "publicBaseUrl": "https://blck-store.storekit.darjs.dev",
+  "brand": {
+    "wordmark": "BLCK STORE"
+  },
+  "theme": {
+    "accent": "#e31b23",
+    "ink": "#090909",
+    "surface": "#f3f3ef",
+    "radius": "sm"
+  },
+  "contact": {
+    "instagram": "https://www.instagram.com/blck_fashion_mongol/"
+  },
+  "footer": {
+    "tagline": "Сагсан бөмбөгийн пүүз · Lifestyle sneaker · Streetwear"
+  }
+}

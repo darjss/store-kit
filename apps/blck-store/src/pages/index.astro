@@ -1,0 +1,153 @@
+---
+import { commerce } from '@store-kit/commerce'
+import { formatMnt } from '@store-kit/storefront/format'
+
+import ProductCard from '~/components/ProductCard.astro'
+import ProductImage from '~/components/ProductImage.astro'
+import Layout from '~/layouts/Layout.astro'
+import { store } from '~/lib/store'
+import { toPublicImage } from '~/public-image'
+
+const [featuredResult, latestResult, categories] = await Promise.all([
+  commerce.catalog.listProducts({ featured: true, limit: 4, sort: 'featured' }),
+  commerce.catalog.listProducts({ limit: 8, sort: 'recent' }),
+  commerce.catalog.listCategories(),
+])
+if (featuredResult.status === 'error' || latestResult.status === 'error') {
+  throw new Error('Catalog could not be loaded.')
+}
+const featured = featuredResult.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const latest = latestResult.value.items.map(product => ({
+  ...product,
+  images: product.images.map(toPublicImage),
+}))
+const hero = featured.find(product => product.slug === 'lining-way-of-wade-808-6-ultra') ?? featured[0]
+const spotlight = featured.find(product => product.id !== hero?.id)
+const priceOf = (product: (typeof featured)[number]) => product.variants[0]?.priceMnt ?? 0
+---
+
+<Layout title={store.name} description="Сагсан бөмбөгийн пүүз, lifestyle sneaker болон streetwear сонголт.">
+  {
+    hero ? (
+      <section class="bg-ink text-white overflow-hidden">
+        <div class="mx-auto grid min-h-[72svh] max-w-7xl md:grid-cols-[minmax(0,0.8fr)_minmax(360px,1.2fr)]">
+          <div class="relative z-10 flex flex-col justify-between px-gutter py-10 md:py-16">
+            <div>
+              <p class="bg-accent text-on-accent cut-corner m-0 inline-flex px-4 py-2 text-xs font-black tracking-[0.14em] uppercase">
+                Court / Street / Ulaanbaatar
+              </p>
+              <h1 class="wordmark mt-8 max-w-[9ch] text-[clamp(3.8rem,8vw,5.75rem)] text-white text-balance">
+                Талбайн хэмнэл. Хотын хэв маяг.
+              </h1>
+              <p class="mt-7 max-w-[34rem] text-base leading-relaxed text-white/70 md:text-lg">
+                Сагсан бөмбөгийн пүүз, тод өнгийн sneaker, өвлийн streetwear — BLCK-ийн шинэ сонголтууд нэг дор.
+              </p>
+            </div>
+            <div class="mt-10 flex flex-wrap items-center gap-3">
+              <a
+                href="/products"
+                class="bg-accent text-on-accent cut-corner inline-flex min-h-13 items-center px-7 py-3 font-black no-underline hover:bg-white hover:text-ink"
+              >
+                DROP ҮЗЭХ →
+              </a>
+              <a
+                href={`/products/${hero.slug}`}
+                class="inline-flex min-h-13 items-center border-2 border-white/35 px-6 py-3 font-black text-white no-underline hover:border-white"
+              >
+                Онцлох пүүз
+              </a>
+            </div>
+          </div>
+
+          <a href={`/products/${hero.slug}`} class="group relative min-h-[32rem] overflow-hidden bg-accent no-underline">
+            {hero.images[0] && (
+              <ProductImage
+                image={hero.images[0]}
+                layout="hero"
+                class="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.025] motion-reduce:transition-none"
+                priority
+              />
+            )}
+            <span class="absolute inset-x-0 bottom-0 bg-ink/92 p-5 text-white md:p-7">
+              <span class="flex items-end justify-between gap-5">
+                <strong class="max-w-[22ch] text-xl leading-tight font-black md:text-2xl">{hero.name}</strong>
+                <strong class="font-number shrink-0 text-lg font-black text-accent md:text-xl">{formatMnt(priceOf(hero))}</strong>
+              </span>
+            </span>
+          </a>
+        </div>
+      </section>
+    ) : (
+      <section class="bg-ink px-gutter py-24 text-center text-white">
+        <h1 class="wordmark m-0 text-6xl">BLCK STORE</h1>
+        <p class="mt-5 text-white/65">Каталог удахгүй нэмэгдэнэ.</p>
+      </section>
+    )
+  }
+
+  {
+    categories.length > 0 && (
+      <nav class="bg-accent text-on-accent" aria-label="Ангилал">
+        <div class="mx-auto flex max-w-7xl overflow-x-auto px-gutter [scrollbar-width:none]">
+          <a href="/products" class="shrink-0 border-r border-black/25 px-5 py-4 text-sm font-black no-underline hover:bg-ink hover:text-white">
+            БҮГД
+          </a>
+          {categories.map(category => (
+            <a
+              href={`/products?category=${category.slug}`}
+              class="shrink-0 border-r border-black/25 px-5 py-4 text-sm font-black no-underline hover:bg-ink hover:text-white"
+            >
+              {category.name}
+            </a>
+          ))}
+        </div>
+      </nav>
+    )
+  }
+
+  {
+    latest.length > 0 && (
+      <section class="mx-auto max-w-7xl px-gutter pt-16 md:pt-24" aria-labelledby="drop-title">
+        <div class="flex items-end justify-between gap-5 border-b-4 border-ink pb-4">
+          <div>
+            <p class="m-0 text-sm font-black text-accent">BLCK DROP</p>
+            <h2 id="drop-title" class="wordmark m-0 mt-2 text-4xl md:text-6xl">ШИНЭ СОНГОЛТ</h2>
+          </div>
+          <a href="/products" class="shrink-0 pb-1 text-sm font-black no-underline hover:text-accent">БҮХ БАРАА →</a>
+        </div>
+        <div class="mt-7 grid grid-cols-2 gap-x-3 gap-y-9 md:grid-cols-3 md:gap-x-5 lg:grid-cols-5">
+          {latest.map((product, index) => <ProductCard product={product} index={index} />)}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    spotlight && spotlight.images[0] && (
+      <section class="mx-auto mt-20 grid max-w-7xl bg-accent md:grid-cols-2">
+        <a href={`/products/${spotlight.slug}`} class="group block min-h-[28rem] overflow-hidden bg-ink no-underline md:min-h-[38rem]">
+          <ProductImage
+            image={spotlight.images[0]}
+            layout="hero"
+            class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.025] motion-reduce:transition-none"
+          />
+        </a>
+        <div class="flex flex-col justify-between px-gutter py-10 text-on-accent md:py-14">
+          <p class="m-0 text-sm font-black tracking-[0.12em] uppercase">BLCK PICK</p>
+          <div class="my-16">
+            <h2 class="wordmark m-0 max-w-[11ch] text-5xl text-balance md:text-6xl">ӨНГӨӨ СОНГО. ХЭМНЭЛЭЭ ӨӨРЧИЛ.</h2>
+            <p class="mt-6 max-w-md text-base leading-relaxed font-semibold">
+              Загвар болон өнгөний сонголтыг барааны хуудаснаас шалгаад сагсандаа нэмээрэй.
+            </p>
+          </div>
+          <a href={`/products/${spotlight.slug}`} class="inline-flex min-h-12 w-fit items-center border-2 border-ink px-5 py-3 font-black text-ink no-underline hover:bg-ink hover:text-white">
+            {spotlight.name} →
+          </a>
+        </div>
+      </section>
+    )
+  }
+</Layout>

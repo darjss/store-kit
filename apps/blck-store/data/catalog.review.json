@@ -1,0 +1,268 @@
+{
+  "store": {
+    "name": "BLCK STORE",
+    "instagram_url": "https://www.instagram.com/blck_fashion_mongol/"
+  },
+  "generatedAt": "2026-08-10T07:14:37.034Z",
+  "sourceCatalog": ".private/blck-store-catalog.json",
+  "imageDirectory": ".private/catalog-images/blck-store",
+  "pricingBasis": "Demo-only inferred price; no public single-product price was available.",
+  "categorySlugs": [
+    "lifestyle-sneakers",
+    "basketball-shoes",
+    "streetwear"
+  ],
+  "totalProducts": 5,
+  "seedReadyProducts": 5,
+  "needsReviewProducts": 0,
+  "products": [
+    {
+      "slug": "air-jordan-1-low-pink-white",
+      "name": "Air Jordan 1 Low Pink/White",
+      "categorySlug": "lifestyle-sneakers",
+      "sourceCodes": [
+        "DbiXt6dvoM-"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbiXt6dvoM-/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "pink/white"
+      ],
+      "notes": "Caption says new Jordan stock but gives no single-pair price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/blck-store/DbiXt6dvoM-/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1179,
+          "height": 2096,
+          "sha256": "0f650db68d8c557d2cda497583d98172d956c5fcc92ef789046f112069a4fda4"
+        }
+      ],
+      "variants": [
+        {
+          "name": "pink/white",
+          "options": {
+            "Color": "pink/white"
+          },
+          "priceMnt": 179000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "blck-winter-streetwear-collection",
+      "name": "BLCK Winter Streetwear Collection",
+      "categorySlug": "streetwear",
+      "sourceCodes": [
+        "CzaWdmrrtT5"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/CzaWdmrrtT5/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": "Carousel post says winter styles are ready; individual models and prices are not captioned.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/blck-store/CzaWdmrrtT5/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1800,
+          "sha256": "70486e73d1531cdd8beb9ed33afd49e295a8938fabc20e79a0dd1203672ca404"
+        },
+        {
+          "sourcePath": ".private/catalog-images/blck-store/CzaWdmrrtT5/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1800,
+          "sha256": "3326d8320af2173d4bd2d14cb7cbeb50d8858d1fac2d4b9f05b694dea803e7ad"
+        },
+        {
+          "sourcePath": ".private/catalog-images/blck-store/CzaWdmrrtT5/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1440,
+          "height": 1800,
+          "sha256": "e5a7dd11bd11a96a497d3f184097901c6b4759759007f5d26b945dbd2711c8d5"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 149000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "lining-way-of-wade-808-6-ultra",
+      "name": "Li-Ning Way of Wade 808 6 Ultra",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "Dbe2ZxsP0oJ"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/Dbe2ZxsP0oJ/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "Red",
+        "Black",
+        "White/Purple"
+      ],
+      "notes": null,
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/blck-store/Dbe2ZxsP0oJ/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 960,
+          "height": 1707,
+          "sha256": "824268ce005c3fe16cc34073c0c907cc0baf78f3b0a7f8a5325d7dddbdc6d20f"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Red",
+          "options": {
+            "Color": "Red"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "Black",
+          "options": {
+            "Color": "Black"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "White/Purple",
+          "options": {
+            "Color": "White/Purple"
+          },
+          "priceMnt": 219000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "li-ning-way-of-wade-pink-red-collection",
+      "name": "Li-Ning Way of Wade Pink/Red Collection",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbhlsJtGUpX"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/p/DbhlsJtGUpX/"
+      ],
+      "publicSizes": [],
+      "publicColors": [
+        "pink",
+        "red"
+      ],
+      "notes": "Caption says Li-Ning Wade model arrived but gives no single-pair price.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/blck-store/DbhlsJtGUpX/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 1620,
+          "height": 2138,
+          "sha256": "4ef641114a953993f7426395c672c4116716cc44c878bad67202164a8802cf5a"
+        },
+        {
+          "sourcePath": ".private/catalog-images/blck-store/DbhlsJtGUpX/2.jpg",
+          "contentType": "image/jpeg",
+          "width": 1620,
+          "height": 2138,
+          "sha256": "553621f24017620cebeafec1edefb116a6ca38396fe1c7ca1cb79e8795a8cf9d"
+        },
+        {
+          "sourcePath": ".private/catalog-images/blck-store/DbhlsJtGUpX/3.jpg",
+          "contentType": "image/jpeg",
+          "width": 1620,
+          "height": 2138,
+          "sha256": "f07dee488fc8ad8c8dc6164f1e64faec3032c5b04eaebdfe5b7dfe39ae9fdfd9"
+        }
+      ],
+      "variants": [
+        {
+          "name": "pink",
+          "options": {
+            "Color": "pink"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        },
+        {
+          "name": "red",
+          "options": {
+            "Color": "red"
+          },
+          "priceMnt": 199000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    },
+    {
+      "slug": "performance-basketball-shoe-colorway-collection",
+      "name": "Performance Basketball Shoe Colorway Collection",
+      "categorySlug": "basketball-shoes",
+      "sourceCodes": [
+        "DbYG60QPm6A"
+      ],
+      "sourceUrls": [
+        "https://www.instagram.com/reel/DbYG60QPm6A/"
+      ],
+      "publicSizes": [],
+      "publicColors": [],
+      "notes": "Caption says the item is only available from the store; model and price are not stated.",
+      "shortDescription": null,
+      "description": null,
+      "details": null,
+      "images": [
+        {
+          "sourcePath": ".private/catalog-images/blck-store/DbYG60QPm6A/1.jpg",
+          "contentType": "image/jpeg",
+          "width": 960,
+          "height": 1707,
+          "sha256": "e9a5d1ce690c08eaaaaa2846127eec803741082d6e7fdbd163fb2d13690a3f0c"
+        }
+      ],
+      "variants": [
+        {
+          "name": "Default",
+          "options": {},
+          "priceMnt": 189000,
+          "compareAtPriceMnt": null
+        }
+      ],
+      "seedReady": true,
+      "missing": []
+    }
+  ],
+  "excludedSourceItems": []
+}

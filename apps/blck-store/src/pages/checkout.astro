@@ -1,0 +1,33 @@
+---
+import Layout from '~/layouts/Layout.astro'
+---
+
+<Layout
+  title="Private demo checkout"
+  description="BLCK STORE-ийн хувийн демо. Бодит захиалга, төлбөр авахгүй."
+  cacheHeader="private"
+  noIndex
+>
+  <section class="mx-auto max-w-5xl px-gutter pt-10 pb-24 md:pt-16">
+    <div class="grid overflow-hidden border-2 border-ink md:grid-cols-[0.72fr_1.28fr]">
+      <div class="bg-accent p-8 text-on-accent md:p-12">
+        <p class="m-0 text-sm font-black tracking-[0.12em] uppercase">Private demo</p>
+        <p class="wordmark mt-10 text-6xl md:text-7xl">NO PAYMENT</p>
+      </div>
+      <div class="bg-panel p-8 md:p-12">
+        <h1 class="wordmark m-0 max-w-[10ch] text-5xl text-balance md:text-6xl">CHECKOUT ИДЭВХГҮЙ</h1>
+        <p class="mt-6 max-w-[55ch] text-base leading-relaxed text-muted md:text-lg">
+          Энэ бол зөвхөн танилцуулгад зориулсан хувийн демо. Энд оруулсан мэдээлэл захиалга болохгүй, QPay нэхэмжлэл үүсэхгүй, дансны төлбөр авахгүй.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="/products" class="inline-flex min-h-12 items-center bg-ink px-6 py-3 font-black text-white no-underline hover:bg-accent">
+            БАРАА РУУ БУЦАХ →
+          </a>
+          <a href="/" class="inline-flex min-h-12 items-center border-2 border-ink px-6 py-3 font-black no-underline hover:bg-accent hover:text-on-accent">
+            НҮҮР ХУУДАС
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

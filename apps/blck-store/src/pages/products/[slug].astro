@@ -1,0 +1,75 @@
+---
+import { commerce } from '@store-kit/commerce'
+
+import { PurchasePanel } from '~/components/PurchasePanel'
+import Layout from '~/layouts/Layout.astro'
+import { toPublicImage } from '~/public-image'
+
+const result = await commerce.catalog.getProduct(Astro.params.slug ?? '')
+if (result.status === 'error') return new Response(null, { status: 404 })
+
+const product = result.value
+const purchaseProduct = { ...product, images: product.images.map(toPublicImage) }
+const detailLabels: Record<string, string> = {
+  material: 'Материал',
+  fabric: 'Даавуу',
+  fit: 'Загвар',
+  care: 'Арчлал',
+  madeIn: 'Үйлдвэрлэсэн',
+  weightGrams: 'Жин',
+}
+const detailEntries = Object.entries(product.details ?? {}).filter(
+  ([, value]) => value !== null && value !== undefined && value !== '',
+)
+const formatDetail = (value: unknown) => {
+  if (Array.isArray(value)) return value.join(' · ')
+  if (typeof value === 'boolean') return value ? 'Тийм' : 'Үгүй'
+  return String(value)
+}
+---
+
+<Layout
+  title={product.name}
+  description={product.shortDescription ?? `${product.name} · BLCK STORE`}
+  imagePath={product.images[0] ? toPublicImage(product.images[0]).url : undefined}
+>
+  <div class="mx-auto max-w-7xl px-gutter pt-6">
+    <nav class="mb-6 flex flex-wrap items-center justify-between gap-4 text-sm" aria-label="Зам">
+      <a class="font-black no-underline hover:text-accent" href={product.category ? `/products?category=${product.category.slug}` : '/products'}>
+        ← {product.category?.name ?? 'Бүх бараа'}
+      </a>
+      <span class="font-black text-accent">PRIVATE DEMO</span>
+    </nav>
+
+    <PurchasePanel product={purchaseProduct} client:only="solid-js" />
+
+    <section class="mt-16 grid gap-8 border-t-4 border-ink pt-8 md:grid-cols-[minmax(0,1fr)_380px]" aria-label="Дэлгэрэнгүй">
+      <div>
+        <h2 class="wordmark m-0 text-4xl">БАРААНЫ ТУХАЙ</h2>
+        {product.shortDescription && <p class="mt-5 max-w-[58ch] text-lg leading-relaxed font-semibold text-pretty">{product.shortDescription}</p>}
+        {product.description && <p class="mt-4 max-w-[68ch] leading-relaxed text-muted text-pretty">{product.description}</p>}
+        {
+          detailEntries.length > 0 && (
+            <dl class="mt-8 divide-y divide-ink border-y-2 border-ink bg-panel px-5 py-2">
+              {detailEntries.map(([key, value]) => (
+                <div class="grid grid-cols-[130px_minmax(0,1fr)] gap-4 py-3 text-sm">
+                  <dt class="font-black text-muted">{detailLabels[key] ?? key}</dt>
+                  <dd class="m-0 font-semibold">{formatDetail(value)}</dd>
+                </div>
+              ))}
+            </dl>
+          )
+        }
+      </div>
+      <aside class="h-fit border-2 border-ink bg-accent p-6 text-on-accent md:sticky md:top-32">
+        <p class="m-0 text-xs font-black tracking-[0.12em] uppercase">Private demo</p>
+        <h2 class="m-0 mt-3 text-xl font-black">Бодит төлбөр авахгүй</h2>
+        <ul class="m-0 mt-4 space-y-2 pl-5 text-sm leading-relaxed font-semibold">
+          <li>Үнийг танилцуулгын зорилгоор тооцоолсон.</li>
+          <li>Сагсанд бараа нэмж үзэх боломжтой.</li>
+          <li>Checkout болон төлбөрийн үйлдэл идэвхгүй.</li>
+        </ul>
+      </aside>
+    </section>
+  </div>
+</Layout>
